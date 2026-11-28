@@ -336,6 +336,36 @@
   },
   {
     "source_type": "jobicy",
+    "company": "Consensys",
+    "title": "NOC Engineer",
+    "location": "EMEA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/164673-noc-engineer",
+    "external_id": "jobicy::164673",
+    "description_snippet": "Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years buildi",
+    "posted_at": "2026-11-28T14:40:51+00:00",
+    "collected_at_utc": "2026-11-28 19:32:45"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Cresta",
+    "title": "Infrastructure Engineer/SRE",
+    "location": "Canada",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/157619-infrastructure-engineer-sre",
+    "external_id": "jobicy::157619",
+    "description_snippet": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains",
+    "posted_at": "2026-11-28T03:30:55+00:00",
+    "collected_at_utc": "2026-11-28 19:32:45"
+  },
+  {
+    "source_type": "jobicy",
     "company": "Cyware",
     "title": "Sr. DevOps Engineer",
     "location": "USA",
@@ -347,7 +377,22 @@
     "external_id": "jobicy::157082",
     "description_snippet": "Job Title: Senior DevOps Engineer Location: USA (Remote or Regional Office) Reports To: SVP of Engineering About Cyware Cyware delivers an innovative approach to cybersecurity that unifies threat intelligence, automation, threat response, and vulnerability management with data insights gleaned from ",
     "posted_at": "2026-11-26T04:25:30+00:00",
-    "collected_at_utc": "2026-11-26 20:56:10"
+    "collected_at_utc": "2026-11-28 19:32:45"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Datadog",
+    "title": "Developer Advocate - Service Management",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/151723-developer-advocate-service-management",
+    "external_id": "jobicy::151723",
+    "description_snippet": "We are a team of engineers that translate our real-world experience to help our user communities solve problems. With a focus on service management, helping teams respond to incidents, run on-call, and automate their operations, you will work with practitioners and leaders across the industry and br",
+    "posted_at": "2026-11-28T03:20:15+00:00",
+    "collected_at_utc": "2026-11-28 19:32:45"
   },
   {
     "source_type": "remoteok",
@@ -612,6 +657,19 @@
     "collected_at_utc": "2026-11-27 20:41:25"
   },
   {
+    "source_type": "greenhouse",
+    "company": "gitlab",
+    "title": "Cloud Platform Engineer",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8889193002",
+    "external_id": "greenhouse::8889193002",
+    "description_snippet": "",
+    "posted_at": "2026-11-18T14:30:11-05:00",
+    "collected_at_utc": "2026-11-27 20:41:25"
+  },
+  {
     "source_type": "weworkremotely",
     "company": "GitLab",
     "title": "Cloud Platform Engineer",
@@ -622,7 +680,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer",
     "description_snippet": "Headquarters: Remote, Canada; Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 5",
     "posted_at": "Thu, 26 Nov 2026 18:33:16 +0000",
-    "collected_at_utc": "2026-11-26 20:56:10"
+    "collected_at_utc": "2026-11-28 19:32:45"
   },
   {
     "source_type": "jobicy",
@@ -637,35 +695,7 @@
     "external_id": "jobicy::157196",
     "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
     "posted_at": "2026-11-26T04:35:33+00:00",
-    "collected_at_utc": "2026-11-26 20:56:10"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "gitlab",
-    "title": "Cloud Platform Engineer",
-    "location": "",
-    "team": "",
-    "categories": [],
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8889193002",
-    "external_id": "greenhouse::8889193002",
-    "description_snippet": "",
-    "posted_at": "2026-11-18T14:30:11-05:00",
-    "collected_at_utc": "2026-11-27 20:41:25"
-  },
-  {
-    "source_type": "remoteok",
-    "company": "GitLab",
-    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-    "location": "US Only",
-    "team": "",
-    "categories": [
-      "devops"
-    ],
-    "url": "https://remoteOK.com/remote-jobs/remote-intermediate-security-engineer-security-incident-response-team-sirt-gitlab-1138104",
-    "external_id": "remoteok::1138104",
-    "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
-    "posted_at": "2026-11-25T00:20:28+00:00",
-    "collected_at_utc": "2026-11-26 20:56:10"
+    "collected_at_utc": "2026-11-28 19:32:45"
   },
   {
     "source_type": "greenhouse",
@@ -757,6 +787,21 @@
     "description_snippet": "",
     "posted_at": "2026-11-06T15:25:07-05:00",
     "collected_at_utc": "2026-11-27 20:41:25"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "GoDaddy",
+    "title": "Senior Ceph Storage Engineer- SRE",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/164643-senior-ceph-storage-engineer-sre",
+    "external_id": "jobicy::164643",
+    "description_snippet": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ This is a remote position, so you’ll be working remote",
+    "posted_at": "2026-11-28T12:45:58+00:00",
+    "collected_at_utc": "2026-11-28 19:32:45"
   },
   {
     "source_type": "weworkremotely",
@@ -1002,7 +1047,7 @@
     "external_id": "jobicy::164108",
     "description_snippet": "Oddball believes that we can bring change and improve the daily lives of millions by bringing quality software to the federal space. Our team is full of experienced engineering, product, and user experience professionals who love bringing scalable solutions to life as much as they love working with ",
     "posted_at": "2026-11-24T12:58:50+00:00",
-    "collected_at_utc": "2026-11-26 20:56:10"
+    "collected_at_utc": "2026-11-28 19:32:45"
   },
   {
     "source_type": "greenhouse",
@@ -1132,7 +1177,7 @@
     "external_id": "greenhouse::8255907",
     "description_snippet": "",
     "posted_at": "2026-11-24T00:58:17-05:00",
-    "collected_at_utc": "2026-11-26 20:56:10"
+    "collected_at_utc": "2026-11-28 19:32:45"
   },
   {
     "source_type": "greenhouse",
@@ -1243,21 +1288,6 @@
     "description_snippet": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role We're lo",
     "posted_at": "2026-11-23T03:40:24+00:00",
     "collected_at_utc": "2026-11-27 20:41:25"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "TRM Labs",
-    "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
-    "location": "Canada,  USA",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/164449-senior-software-engineer-data-infrastructure-rdbms",
-    "external_id": "jobicy::164449",
-    "description_snippet": "Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and ",
-    "posted_at": "2026-11-26T15:03:36+00:00",
-    "collected_at_utc": "2026-11-26 20:56:10"
   },
   {
     "source_type": "weworkremotely",

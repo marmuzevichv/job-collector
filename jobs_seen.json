@@ -1,46 +1,4 @@
 {
-  "remoteok::1138104": {
-    "company": "GitLab",
-    "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-    "url": "https://remoteOK.com/remote-jobs/remote-intermediate-security-engineer-security-incident-response-team-sirt-gitlab-1138104",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer": {
-    "company": "GitLab",
-    "title": "Cloud Platform Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
-  "jobicy::157082": {
-    "company": "Cyware",
-    "title": "Sr. DevOps Engineer",
-    "url": "https://jobicy.com/jobs/157082-sr-devops-engineer",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
-  "jobicy::164108": {
-    "company": "Oddball",
-    "title": "DevOps Engineer",
-    "url": "https://jobicy.com/jobs/164108-devops-engineer-8",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
-  "jobicy::164449": {
-    "company": "TRM Labs",
-    "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
-    "url": "https://jobicy.com/jobs/164449-senior-software-engineer-data-infrastructure-rdbms",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
-  "jobicy::157196": {
-    "company": "GitLab",
-    "title": "Cloud Platform Engineer",
-    "url": "https://jobicy.com/jobs/157196-cloud-platform-engineer-2",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
-  "greenhouse::8255907": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
-    "url": "https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907",
-    "first_seen_utc": "2026-11-26 20:56:10"
-  },
   "remoteok::1138096": {
     "company": "Dropbox",
     "title": "Security Engineer, Offensive Security",
@@ -580,5 +538,59 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-11-27 20:41:25"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer": {
+    "company": "GitLab",
+    "title": "Cloud Platform Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/gitlab-cloud-platform-engineer",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::164673": {
+    "company": "Consensys",
+    "title": "NOC Engineer",
+    "url": "https://jobicy.com/jobs/164673-noc-engineer",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::157619": {
+    "company": "Cresta",
+    "title": "Infrastructure Engineer/SRE",
+    "url": "https://jobicy.com/jobs/157619-infrastructure-engineer-sre",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::151723": {
+    "company": "Datadog",
+    "title": "Developer Advocate - Service Management",
+    "url": "https://jobicy.com/jobs/151723-developer-advocate-service-management",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::157082": {
+    "company": "Cyware",
+    "title": "Sr. DevOps Engineer",
+    "url": "https://jobicy.com/jobs/157082-sr-devops-engineer",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::164643": {
+    "company": "GoDaddy",
+    "title": "Senior Ceph Storage Engineer- SRE",
+    "url": "https://jobicy.com/jobs/164643-senior-ceph-storage-engineer-sre",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::157196": {
+    "company": "GitLab",
+    "title": "Cloud Platform Engineer",
+    "url": "https://jobicy.com/jobs/157196-cloud-platform-engineer-2",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "jobicy::164108": {
+    "company": "Oddball",
+    "title": "DevOps Engineer",
+    "url": "https://jobicy.com/jobs/164108-devops-engineer-8",
+    "first_seen_utc": "2026-11-28 19:32:45"
+  },
+  "greenhouse::8255907": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
+    "url": "https://www.okta.com/company/careers/opportunity/8255907?gh_jid=8255907",
+    "first_seen_utc": "2026-11-28 19:32:45"
   }
 }

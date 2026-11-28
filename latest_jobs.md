@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-11-27 20:42 UTC
+Generated: 2026-11-28 19:33 UTC
 
-Total new jobs: 97
+Total new jobs: 99
 
 ## greenhouse
 
@@ -301,14 +301,34 @@ Total new jobs: 97
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [NOC Engineer](https://jobicy.com/jobs/164673-noc-engineer)
+  - Company: Consensys
+  - Location: EMEA
+  - Level/Team: DevOps & Infrastructure
+
+- [Infrastructure Engineer/SRE](https://jobicy.com/jobs/157619-infrastructure-engineer-sre)
+  - Company: Cresta
+  - Location: Canada
+  - Level/Team: DevOps & Infrastructure
+
 - [Sr. DevOps Engineer](https://jobicy.com/jobs/157082-sr-devops-engineer)
   - Company: Cyware
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Developer Advocate - Service Management](https://jobicy.com/jobs/151723-developer-advocate-service-management)
+  - Company: Datadog
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Cloud Platform Engineer](https://jobicy.com/jobs/157196-cloud-platform-engineer-2)
   - Company: GitLab
   - Location: Canada,  USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Ceph Storage Engineer- SRE](https://jobicy.com/jobs/164643-senior-ceph-storage-engineer-sre)
+  - Company: GoDaddy
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Forward Deployed Engineer - DevOps/SRE](https://jobicy.com/jobs/164235-forward-deployed-engineer-devops-sre)
@@ -351,11 +371,6 @@ Total new jobs: 97
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Software Engineer, Data Infrastructure (RDBMS)](https://jobicy.com/jobs/164449-senior-software-engineer-data-infrastructure-rdbms)
-  - Company: TRM Labs
-  - Location: Canada,  USA
-  - Level/Team: DevOps & Infrastructure
-
 ## lever
 
 - [Senior SRE/DevOps Engineer](https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee)
@@ -368,10 +383,6 @@ Total new jobs: 97
 - [Security Engineer, Offensive Security](https://remoteOK.com/remote-jobs/remote-security-engineer-offensive-security-dropbox-1138096)
   - Company: Dropbox
   - Location: North America
-
-- [Intermediate Security Engineer, Security Incident Response Team (SIRT)](https://remoteOK.com/remote-jobs/remote-intermediate-security-engineer-security-incident-response-team-sirt-gitlab-1138104)
-  - Company: GitLab
-  - Location: US Only
 
 ## weworkremotely
 
