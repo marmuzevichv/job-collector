@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-11-28 19:33 UTC
+Generated: 2026-11-29 19:56 UTC
 
-Total new jobs: 99
+Total new jobs: 89
 
 ## greenhouse
 
@@ -110,11 +110,7 @@ Total new jobs: 99
   - Company: dropbox
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -122,15 +118,19 @@ Total new jobs: 99
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
-  - Company: elastic
-  - Location: Remote
-
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
   - Company: elastic
   - Location: Remote
 
@@ -226,7 +226,7 @@ Total new jobs: 99
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950)
   - Company: okta
   - Location: Remote
 
@@ -234,19 +234,15 @@ Total new jobs: 99
   - Company: okta
   - Location: Remote
 
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
+  - Company: okta
+  - Location: Remote
+
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271)
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950)
-  - Company: okta
-  - Location: Remote
-
 - [Senior Site Reliability Engineer (Auth0)](https://www.okta.com/company/careers/opportunity/7418982?gh_jid=7418982)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer (K8s, Terraform, Python)](https://www.okta.com/company/careers/opportunity/8255904?gh_jid=8255904)
   - Company: okta
   - Location: Remote
 
@@ -262,7 +258,7 @@ Total new jobs: 99
   - Company: okta
   - Location: Remote
 
-- [Database Reliability Engineer/Database Engineer (Rubrik Security Cloud Platform)](https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018)
+- [Database Reliability Engineer](https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018)
   - Company: rubrik
   - Location: Remote
 
@@ -275,31 +271,6 @@ Total new jobs: 99
   - Location: Remote
 
 ## jobicy
-
-- [Senior Site Reliability / Gitops Engineer](https://jobicy.com/jobs/149544-senior-site-reliability-gitops-engineer)
-  - Company: Canonical
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Senior Site Reliability Engineer](https://jobicy.com/jobs/149557-senior-site-reliability-engineer-5)
-  - Company: Canonical
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Site Reliability / Gitops Engineer](https://jobicy.com/jobs/149553-site-reliability-gitops-engineer)
-  - Company: Canonical
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Site Reliability Engineer](https://jobicy.com/jobs/149547-site-reliability-engineer)
-  - Company: Canonical
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [IT Lead](https://jobicy.com/jobs/156646-it-lead)
-  - Company: ClassDojo
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
 
 - [NOC Engineer](https://jobicy.com/jobs/164673-noc-engineer)
   - Company: Consensys
@@ -321,6 +292,11 @@ Total new jobs: 99
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [ML Ops Infrastructure Engineer](https://jobicy.com/jobs/157868-ml-ops-infrastructure-engineer)
+  - Company: Deepgram
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Cloud Platform Engineer](https://jobicy.com/jobs/157196-cloud-platform-engineer-2)
   - Company: GitLab
   - Location: Canada,  USA
@@ -336,37 +312,12 @@ Total new jobs: 99
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Site Reliability Engineer II](https://jobicy.com/jobs/156598-senior-site-reliability-engineer-ii)
-  - Company: Juniper Square
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [IT Systems Administrator](https://jobicy.com/jobs/164115-it-systems-administrator)
-  - Company: Kairos Power
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Senior Azure Platform / DevOps Engineer](https://jobicy.com/jobs/163925-senior-azure-platform-devops-engineer)
-  - Company: Makai Labs
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [DevOps Engineer](https://jobicy.com/jobs/164108-devops-engineer-8)
-  - Company: Oddball
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [DevOps - Remote (Only Mexico)](https://jobicy.com/jobs/164497-devops-remote-only-mexico-2)
   - Company: Orion Innovation
   - Location: Mexico
   - Level/Team: DevOps & Infrastructure
 
 - [Platform Engineer - Compute Capacity](https://jobicy.com/jobs/156946-platform-engineer-compute-capacity)
-  - Company: Supabase
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Release Engineer](https://jobicy.com/jobs/156579-release-engineer)
   - Company: Supabase
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
@@ -380,9 +331,9 @@ Total new jobs: 99
 
 ## remoteok
 
-- [Security Engineer, Offensive Security](https://remoteOK.com/remote-jobs/remote-security-engineer-offensive-security-dropbox-1138096)
-  - Company: Dropbox
-  - Location: North America
+- [Senior Software Engineer, Cloud Networking](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239)
+  - Company: Vultr
+  - Location: US Only
 
 ## weworkremotely
 
