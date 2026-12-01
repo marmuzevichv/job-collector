@@ -1,6 +1,6 @@
 # Jobs via SerpAPI (Google Search)
 
-Generated: 2026-11-29 19:39 UTC
+Generated: 2026-12-01 00:33 UTC
 Total jobs (24h window): 0
 
 No matching jobs found.
