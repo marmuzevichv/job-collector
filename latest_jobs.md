@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-11-29 19:56 UTC
+Generated: 2026-12-01 01:06 UTC
 
-Total new jobs: 89
+Total new jobs: 92
 
 ## greenhouse
 
@@ -94,11 +94,15 @@ Total new jobs: 89
   - Company: dropbox
   - Location: Remote
 
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
+  - Company: dropbox
+  - Location: Remote
+
 - [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
+- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093)
   - Company: dropbox
   - Location: Remote
 
@@ -106,8 +110,12 @@ Total new jobs: 89
   - Company: dropbox
   - Location: Remote
 
-- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093)
-  - Company: dropbox
+- [Site Reliability Engineer - Platform Infrastructure](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+  - Company: elastic
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
@@ -122,19 +130,11 @@ Total new jobs: 89
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
-  - Company: elastic
-  - Location: Remote
-
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
   - Company: elastic
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
-  - Company: elastic
-  - Location: Remote
-
-- [Sr. Salesforce DevOps Engineer](https://jobs.elastic.co/jobs?gh_jid=8207939&gh_jid=8207939)
   - Company: elastic
   - Location: Remote
 
@@ -150,10 +150,6 @@ Total new jobs: 89
   - Company: fivetran
   - Location: Remote
 
-- [Cloud Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8889193002)
-  - Company: gitlab
-  - Location: Remote
-
 - [Release Engineer, Salesforce](https://job-boards.greenhouse.io/gitlab/jobs/8730125002)
   - Company: gitlab
   - Location: Remote
@@ -166,11 +162,11 @@ Total new jobs: 89
   - Company: gitlab
   - Location: Remote
 
-- [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8871406002)
+- [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8957066002)
   - Company: gitlab
   - Location: Remote
 
-- [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8957066002)
+- [Senior CX Platform Engineer](https://job-boards.greenhouse.io/gitlab/jobs/8871406002)
   - Company: gitlab
   - Location: Remote
 
@@ -226,7 +222,11 @@ Total new jobs: 89
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
+  - Company: okta
+  - Location: Remote
+
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271)
   - Company: okta
   - Location: Remote
 
@@ -234,11 +234,7 @@ Total new jobs: 89
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950)
   - Company: okta
   - Location: Remote
 
@@ -302,6 +298,11 @@ Total new jobs: 89
   - Location: Canada,  USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Backend Engineer, Core DevOps](https://jobicy.com/jobs/158061-senior-backend-engineer-core-devops)
+  - Company: GitLab
+  - Location: UK
+  - Level/Team: Software Engineering
+
 - [Senior Ceph Storage Engineer- SRE](https://jobicy.com/jobs/164643-senior-ceph-storage-engineer-sre)
   - Company: GoDaddy
   - Location: USA
@@ -312,14 +313,29 @@ Total new jobs: 89
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Sr. Reliability Engineer](https://jobicy.com/jobs/158046-sr-reliability-engineer)
+  - Company: hims &#038; hers
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Site Reliability Engineer](https://jobicy.com/jobs/158114-site-reliability-engineer-5)
+  - Company: MaintainX
+  - Location: Canada
+  - Level/Team: DevOps & Infrastructure
+
+- [TechOps Platform Specialist](https://jobicy.com/jobs/164996-techops-platform-specialist)
+  - Company: Monzo
+  - Location: UK
+  - Level/Team: DevOps & Infrastructure
+
 - [DevOps - Remote (Only Mexico)](https://jobicy.com/jobs/164497-devops-remote-only-mexico-2)
   - Company: Orion Innovation
   - Location: Mexico
   - Level/Team: DevOps & Infrastructure
 
-- [Platform Engineer - Compute Capacity](https://jobicy.com/jobs/156946-platform-engineer-compute-capacity)
-  - Company: Supabase
-  - Location: Anywhere
+- [GPU Solutions Engineer](https://jobicy.com/jobs/158092-gpu-solutions-engineer)
+  - Company: Vultr
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 ## lever
