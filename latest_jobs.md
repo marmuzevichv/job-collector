@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-03 14:30 UTC
+Generated: 2026-12-04 20:19 UTC
 
-Total new jobs: 95
+Total new jobs: 98
 
 ## greenhouse
 
@@ -94,11 +94,11 @@ Total new jobs: 95
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
   - Company: dropbox
   - Location: Remote
 
@@ -134,6 +134,10 @@ Total new jobs: 95
   - Company: elastic
   - Location: Remote
 
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+  - Company: elastic
+  - Location: Remote
+
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
   - Company: elastic
   - Location: Remote
@@ -143,10 +147,6 @@ Total new jobs: 95
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
   - Company: elastic
   - Location: Remote
 
@@ -222,7 +222,11 @@ Total new jobs: 95
   - Company: okta
   - Location: Remote
 
-- [Senior Platform Engineer (Auth0)](https://www.okta.com/company/careers/opportunity/8286405?gh_jid=8286405)
+- [Senior DevSecOps Engineer, Enterprise Technology](https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056)
+  - Company: okta
+  - Location: Remote
+
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
   - Company: okta
   - Location: Remote
 
@@ -231,10 +235,6 @@ Total new jobs: 95
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/7963271?gh_jid=7963271)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
   - Company: okta
   - Location: Remote
 
@@ -282,19 +282,14 @@ Total new jobs: 95
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Software Engineer | Cloud](https://jobicy.com/jobs/158238-senior-software-engineer-cloud)
-  - Company: ExtraHop
-  - Location: USA
+- [NOC Operator](https://jobicy.com/jobs/158723-noc-operator)
+  - Company: Getty Images
+  - Location: Ireland
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Site Reliability Engineer](https://jobicy.com/jobs/165357-senior-site-reliability-engineer-8)
   - Company: GoDaddy
   - Location: UK
-  - Level/Team: DevOps & Infrastructure
-
-- [Sr. Reliability Engineer](https://jobicy.com/jobs/158046-sr-reliability-engineer)
-  - Company: hims &#038; hers
-  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Platform Automation and Infrastructure Engineer](https://jobicy.com/jobs/165568-platform-automation-and-infrastructure-engineer)
@@ -307,19 +302,29 @@ Total new jobs: 95
   - Location: Canada
   - Level/Team: DevOps & Infrastructure
 
+- [AWS DevOps Engineer (Freelancer)](https://jobicy.com/jobs/152278-aws-devops-engineer-freelancer)
+  - Company: Mactores
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Site Reliability Engineer](https://jobicy.com/jobs/158114-site-reliability-engineer-5)
   - Company: MaintainX
   - Location: Canada
   - Level/Team: DevOps & Infrastructure
 
-- [TechOps Platform Specialist](https://jobicy.com/jobs/164996-techops-platform-specialist)
-  - Company: Monzo
-  - Location: UK
-  - Level/Team: DevOps & Infrastructure
-
 - [Software Engineer, Platform Engineering](https://jobicy.com/jobs/154333-software-engineer-platform-engineering)
   - Company: Mural
   - Location: Argentina
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior IT System Administrator](https://jobicy.com/jobs/166332-senior-it-system-administrator)
+  - Company: NerdWallet
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Site Reliability Engineer](https://jobicy.com/jobs/166417-senior-site-reliability-engineer-10)
+  - Company: Nextiva
+  - Location: Mexico
   - Level/Team: DevOps & Infrastructure
 
 - [Infrastructure Engineer](https://jobicy.com/jobs/158274-infrastructure-engineer-6)
@@ -337,11 +342,6 @@ Total new jobs: 95
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [GPU Solutions Engineer](https://jobicy.com/jobs/158092-gpu-solutions-engineer)
-  - Company: Vultr
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 ## lever
 
 - [Senior SRE/DevOps Engineer](https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee)
@@ -351,9 +351,9 @@ Total new jobs: 95
 
 ## remoteok
 
-- [Senior Software Engineer, Cloud Networking](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239)
-  - Company: Vultr
-  - Location: US Only
+- [AI Marketer](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497)
+  - Company: Sermo
+  - Location: Worldwide
 
 ## weworkremotely
 
@@ -362,6 +362,14 @@ Total new jobs: 95
   - Location: Remote
 
 - [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-chromeos)
+  - Company: Anthropic
+  - Location: Remote
+
+- [IT Systems Engineer, Client Platform Engineer, macOS](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-macos)
+  - Company: Anthropic
+  - Location: Remote
+
+- [IT Systems Engineer, Mobile Client Platform Engineer](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer)
   - Company: Anthropic
   - Location: Remote
 
@@ -379,6 +387,10 @@ Total new jobs: 95
 
 - [Senior Backend Cloud Engineer](https://weworkremotely.com/remote-jobs/halcyon-senior-backend-cloud-engineer)
   - Company: Halcyon
+  - Location: Remote
+
+- [Sales Engineer, DevOps](https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-devops)
+  - Company: Keeper Security
   - Location: Remote
 
 - [Cloud Engineer](https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1)
