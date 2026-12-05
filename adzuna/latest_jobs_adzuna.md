@@ -1,7 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-04 20:30 UTC
-Total jobs (24h window): 542
+Generated: 2026-12-05 20:05 UTC
+Total jobs (24h window): 593
 
 - [Mobile DevOps Engineer](https://www.adzuna.com/details/5989981117?utm_medium=api&utm_source=632a28fd)
   - Company: Talent Groups | US
@@ -2170,3 +2170,207 @@ Total jobs (24h window): 542
 - [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941107000?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=D4001D5DB1DA0CADE15B01B5F57DF5109D47C29A)
   - Company: CrowdStrike | Archer, Laramie County
   - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+
+- [Sr. IT DevOps Engineer](https://www.adzuna.com/details/5990952240?utm_medium=api&utm_source=632a28fd)
+  - Company: Precision System Design Inc. | Newburgh Heights, Cuyahoga County
+  - Our direct, F100 client is looking to hire a REMOTE Sr. DevOps Engineer for an 8-month, extendable contract position. Th...
+
+- [Senior DevOps / Data Platform Engineer – GitHub & Databricks - Remote Independent Candidate](https://www.adzuna.com/details/5990439432?utm_medium=api&utm_source=632a28fd)
+  - Company: Nexiva Inc | New York City, New York
+  - Title: Senior DevOps / Data Platform Engineer GitHub & Databricks Location: REMOTE Duration: 6 Months Contract Experienc...
+
+- [Azure DevOps Engineer](https://www.adzuna.com/details/5990076290?utm_medium=api&utm_source=632a28fd)
+  - Company: Apex Systems | Textile Finance, Los Angeles County
+  - Job: 3061148 Job Description: Azure DevOps Engineer Location: REMOTE Duration: projected 6 months contract (40 hours/wee...
+
+- [DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5980693259?se=RhxHK-fw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=FAA553241F7C957A023D47FF25061F32B6E2FED9)
+  - Company: CrowdStrike | Sacramento, Sacramento County
+  - USA - Remote, CA Full time R30874 As a global leader in cybersecurity, CrowdStrike protects the people, processes and te...
+
+- [DevOps Engineer (Remote)](https://www.adzuna.com/details/5980361073?utm_medium=api&utm_source=632a28fd)
+  - Company: CrowdStrike | US
+  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
+
+- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093085?se=AHydLufw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=77BCDA9E230E6BA1DEC140BDBDFB012AC421C0FD)
+  - Company: SoftServe | Elkins Park, Montgomery County
+  - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
+
+- [Engineer II - Site Reliability, Kubernetes (Remote, CST)](https://www.adzuna.com/details/5990961344?utm_medium=api&utm_source=632a28fd)
+  - Company: CrowdStrike | US
+  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
+
+- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990926967?utm_medium=api&utm_source=632a28fd)
+  - Company: Harris | Boston, Thomas County
+  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
+
+- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990243210?utm_medium=api&utm_source=632a28fd)
+  - Company: Altera Digital Health Inc. | Lenox Square Finance, Fulton County
+  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
+
+- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990067123?utm_medium=api&utm_source=632a28fd)
+  - Company: Harris | Georgia, US
+  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/details/5955669341?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Tallahassee, Leon County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/details/5955600001?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Capitol, Richmond
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955276868?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8E858A6C766D920B0EECD1A4B542921694A33304)
+  - Company: SitusAMC | Montpelier, Washington County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955227520?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=401F9EB954511EADB83E69336A9037419CF51687)
+  - Company: SitusAMC | Pierre, Hughes County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955227006?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=3A49269711C10F5AD35D69FF45813C9570D4A2F0)
+  - Company: SitusAMC | Providence, Providence County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955219618?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=B59C78246BCA023346CA11B140E9A4BA59F93B08)
+  - Company: SitusAMC | Bismarck, Burleigh County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955219376?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=69E7D47A4E70689D5BB1E5C209CA0FE2C1A08499)
+  - Company: SitusAMC | Wyoming, Kent County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955048213?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=7634C60DC824D4A509767E718BF27510BB20CAFE)
+  - Company: SitusAMC | Augusta, Kennebec County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955046134?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=93EEA24C93F595CEF46FB0FF62EB3FBF9B585E1E)
+  - Company: SitusAMC | Helena, Lewis and Clark County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954397683?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=F0F5B8AD09DD621F1AD45196AB3DA54188DEEA6F)
+  - Company: SitusAMC | Grandview Heights, Franklin County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/details/5954387655?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Penbrook, Dauphin County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954382267?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5E824A502CA711953CD376583B735CB4AC82C986)
+  - Company: SitusAMC | Five Points, Wake County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/details/5954381436?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Springfield, Sangamon County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954362267?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E6D780FE16374A01F3F4152D1EFBB622DB1A3D94)
+  - Company: SitusAMC | Atlanta, Fulton County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954352869?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=11C0D79650863311618E2BA0DE05EC37D6B33C57)
+  - Company: SitusAMC | Cedar, Cole County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954352628?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=EE8C78716B79444DF65C4727EBDAA68EBBD406B2)
+  - Company: SitusAMC | Tumwater, Thurston County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954346778?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5913C25A99058EA2BF50DEC6239A1B60D60E1BFE)
+  - Company: SitusAMC | Nashville, Davidson County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954336117?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=FBE3E49A35460AFE64A6E3DE57B7F5AF5CBB5ADC)
+  - Company: SitusAMC | Lansing, Ingham County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954335746?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=92973A2B2DA9DE68567001369B2D6DA515E934A7)
+  - Company: SitusAMC | Uptown, Marion County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954333874?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8A03D5C8BBF0CD3DA7B3615EE858C071F8238E46)
+  - Company: SitusAMC | Trenton, Mercer County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954299990?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=50C809242699CF9683236DBADBFCC75CBFC218F1)
+  - Company: SitusAMC | Madison, Dane County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954295304?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=595A32DCDB9ADDBC789EE330DA8F61CF7F67CC3A)
+  - Company: SitusAMC | Saint Paul, Ramsey County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954295253?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E04C16B66AD9EECF2DDA80C2BCCF7B84AF36D5C3)
+  - Company: SitusAMC | Phoenix, Maricopa County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954293243?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5BF3452E3106F8BBFD5016601125A693508A6D9A)
+  - Company: SitusAMC | Annapolis, Anne Arundel County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954293092?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=0598BF48AA82E1A461B07D4B1D9674934EF22016)
+  - Company: SitusAMC | Ny State Campus, Albany County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954292827?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=967695B719902169A387F4128679AC74E33B124D)
+  - Company: SitusAMC | Edgewood, Richland County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954289864?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=D51182BE2550FA42F2D2A270B6A1C75FED515D0C)
+  - Company: SitusAMC | Frankfort, Franklin County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954284014?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E5B49099788A47D4DF9F3ABFF6C35039A06AD550)
+  - Company: SitusAMC | Chisolm, Montgomery County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954281555?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=A1EA459F913D82CB37CEA283BF6859FF1DE1EAEB)
+  - Company: SitusAMC | Jackson, Hinds County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954276841?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=ADA8EB866C5194CE2D031619E3C99070D5AB0B6D)
+  - Company: SitusAMC | Charleston, Kanawha County
+  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961636014?se=rBn-OOfw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=F80CB52B36012117EF221B047F7B6A9D89A720E9)
+  - Company: CrowdStrike | Cedar, Cole County
+  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+
+- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961634285?se=rBn-OOfw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=21167F776F8E58C4AFBF23CCFC7A10074B1F6B7C)
+  - Company: CrowdStrike | Atlanta, Fulton County
+  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+
+- [Infrastructure Cloud Engineer (Local Remote) - NJ or CT](https://www.adzuna.com/details/5990973217?utm_medium=api&utm_source=632a28fd)
+  - Company: Arch Capital Group | Farmington, Hartford County
+  - With a company culture rooted in collaboration, expertise and innovation, we aim to promote progress and inspire our cli...
+
+- [Cloud Infrastructure Platform Engineer](https://www.adzuna.com/details/5990566669?utm_medium=api&utm_source=632a28fd)
+  - Company: 1mind | US
+  - Cloud Infrastructure Platform Engineer This is a fully remote opportunity and can be worked from any location in the Uni...
+
+- [Senior Cloud Linux Infrastructure Engineer - Google Cloud Platform](https://www.adzuna.com/details/5990067143?utm_medium=api&utm_source=632a28fd)
+  - Company: Involgix | US
+  - Senior Cloud Linux Infrastructure Engineer Remote Duties: We are seeking an experienced Senior Cloud Linux Infrastructur...
+
+- [Cloud Engineer (Cloud Engineer 4) 31353](https://www.adzuna.com/details/5991068912?utm_medium=api&utm_source=632a28fd)
+  - Company: Huntington Ingalls Industries | Fairfax, Fairfax County
+  - Requisition Number: 31353 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: ...
+
+- [Junior DevSecOps Engineer — Federal Programs](https://www.adzuna.com/details/5990695631?utm_medium=api&utm_source=632a28fd)
+  - Company: RapidFort | US
+  - Junior DevSecOps Engineer — Federal Programs Full-Time | Remote — United States Preferred qualifications Active U.S. sec...
+
+- [Cloud DevSecOps Engineer III](https://www.adzuna.com/details/5990120499?utm_medium=api&utm_source=632a28fd)
+  - Company: Pinnacle Technical Resources | Birmingham, Jefferson County
+  - Position: Cloud DevSecOps Engineer III Location: Remote (EST and CST) Duration: Contract Job ID: 181500 Pay Range: $60-7...
+
+- [Monitoring/SRE Engineer (REMOTE)](https://www.adzuna.com/land/ad/5991124456?se=fpM0Q-fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=549F51961975DCE2C342E59B4272E298D9E7F930)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Koniag IT Systems, LLC, a Koniag Government Services company , is seeking a Monitoring / SRE Engineer to support KITS an...
+
+- [DevOps Engineer III](https://www.adzuna.com/details/5990120521?utm_medium=api&utm_source=632a28fd)
+  - Company: Pinnacle Technical Resources | Queen Anne, King County
+  - Job Title: Devops/ SRE Engineer (AI/ML) Location: Seattle, WA (Remote) Duration: 12 months Job Id: 171076 Job Descriptio...
+
+- [Kubernetes Engineer](https://www.adzuna.com/details/5727641551?utm_medium=api&utm_source=632a28fd)
+  - Company: Ascension Federal Services | Orlando, Orange County
+  - Kubernetes Engineer (Remote) Location: Orlando, FL, 32801 Job Description: We are seeking a highly skilled Kubernetes En...
