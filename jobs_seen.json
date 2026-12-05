@@ -586,5 +586,47 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-04 20:18:58"
+  },
+  "remoteok::1138532": {
+    "company": "Maximum Technologies, Inc.",
+    "title": "Infrastructure Engineer",
+    "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+    "first_seen_utc": "2026-12-05 19:52:59"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer": {
+    "company": "Keeper Security",
+    "title": "Senior Demo Platform Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer",
+    "first_seen_utc": "2026-12-05 19:52:59"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops": {
+    "company": "Jibble Group",
+    "title": "Site Reliability Engineer (DevOps)",
+    "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
+    "first_seen_utc": "2026-12-05 19:52:59"
+  },
+  "jobicy::167504": {
+    "company": "Aker Systems",
+    "title": "Lead Data Platform Engineer - SC cleared",
+    "url": "https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared",
+    "first_seen_utc": "2026-12-05 19:52:59"
+  },
+  "jobicy::158996": {
+    "company": "Varicent",
+    "title": "Cloud Operations Engineer",
+    "url": "https://jobicy.com/jobs/158996-cloud-operations-engineer-3",
+    "first_seen_utc": "2026-12-05 19:52:59"
+  },
+  "jobicy::167514": {
+    "company": "GovSignals",
+    "title": "Platform Engineer",
+    "url": "https://jobicy.com/jobs/167514-platform-engineer-4",
+    "first_seen_utc": "2026-12-05 19:52:59"
+  },
+  "greenhouse::8973337002": {
+    "company": "gitlab",
+    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002",
+    "first_seen_utc": "2026-12-05 19:52:59"
   }
 }

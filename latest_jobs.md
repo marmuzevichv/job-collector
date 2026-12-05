@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-04 20:19 UTC
+Generated: 2026-12-05 19:53 UTC
 
-Total new jobs: 98
+Total new jobs: 105
 
 ## greenhouse
 
@@ -178,6 +178,10 @@ Total new jobs: 98
   - Company: gitlab
   - Location: Remote
 
+- [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8973337002)
+  - Company: gitlab
+  - Location: Remote
+
 - [Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8623389002)
   - Company: gitlab
   - Location: Remote
@@ -272,6 +276,11 @@ Total new jobs: 98
 
 ## jobicy
 
+- [Lead Data Platform Engineer - SC cleared](https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared)
+  - Company: Aker Systems
+  - Location: UK
+  - Level/Team: Software Engineering
+
 - [Platform Software Engineer](https://jobicy.com/jobs/165350-platform-software-engineer)
   - Company: BlackCloak
   - Location: USA
@@ -290,6 +299,11 @@ Total new jobs: 98
 - [Senior Site Reliability Engineer](https://jobicy.com/jobs/165357-senior-site-reliability-engineer-8)
   - Company: GoDaddy
   - Location: UK
+  - Level/Team: DevOps & Infrastructure
+
+- [Platform Engineer](https://jobicy.com/jobs/167514-platform-engineer-4)
+  - Company: GovSignals
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Platform Automation and Infrastructure Engineer](https://jobicy.com/jobs/165568-platform-automation-and-infrastructure-engineer)
@@ -337,6 +351,11 @@ Total new jobs: 98
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
+- [Cloud Operations Engineer](https://jobicy.com/jobs/158996-cloud-operations-engineer-3)
+  - Company: Varicent
+  - Location: Mexico
+  - Level/Team: DevOps & Infrastructure
+
 - [Software Engineer - Infrastructure](https://jobicy.com/jobs/165183-software-engineer-infrastructure)
   - Company: Vesta Innovations Inc.
   - Location: USA
@@ -350,6 +369,10 @@ Total new jobs: 98
   - Level/Team: Engineering
 
 ## remoteok
+
+- [Infrastructure Engineer](https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532)
+  - Company: Maximum Technologies, Inc.
+  - Location: Toronto
 
 - [AI Marketer](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497)
   - Company: Sermo
@@ -389,7 +412,15 @@ Total new jobs: 98
   - Company: Halcyon
   - Location: Remote
 
+- [Site Reliability Engineer (DevOps)](https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops)
+  - Company: Jibble Group
+  - Location: Remote
+
 - [Sales Engineer, DevOps](https://weworkremotely.com/remote-jobs/keeper-security-sales-engineer-devops)
+  - Company: Keeper Security
+  - Location: Remote
+
+- [Senior Demo Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer)
   - Company: Keeper Security
   - Location: Remote
 

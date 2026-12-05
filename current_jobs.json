@@ -13,6 +13,21 @@
     "collected_at_utc": "2026-12-04 20:18:58"
   },
   {
+    "source_type": "jobicy",
+    "company": "Aker Systems",
+    "title": "Lead Data Platform Engineer - SC cleared",
+    "location": "UK",
+    "team": "Software Engineering",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/167504-lead-data-platform-engineer-sc-cleared",
+    "external_id": "jobicy::167504",
+    "description_snippet": "Aker Systems was founded in 2017 by a team of experienced technology professionals who recognised an opportunity to provide highly secure enterprise data platforms to large organisations. We build and operate ground-breaking, ultra-secure, high performance, cloud-based data infrastructure for the en",
+    "posted_at": "2026-12-05T10:36:53+00:00",
+    "collected_at_utc": "2026-12-05 19:52:59"
+  },
+  {
     "source_type": "greenhouse",
     "company": "anthropic",
     "title": "DevOps / AgentOps Engineer, GTM Systems",
@@ -684,6 +699,19 @@
   {
     "source_type": "greenhouse",
     "company": "gitlab",
+    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002",
+    "external_id": "greenhouse::8973337002",
+    "description_snippet": "",
+    "posted_at": "2026-12-04T17:25:47-05:00",
+    "collected_at_utc": "2026-12-05 19:52:59"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "gitlab",
     "title": "Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)",
     "location": "",
     "team": "",
@@ -723,6 +751,21 @@
     "collected_at_utc": "2026-12-04 20:18:58"
   },
   {
+    "source_type": "jobicy",
+    "company": "GovSignals",
+    "title": "Platform Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/167514-platform-engineer-4",
+    "external_id": "jobicy::167514",
+    "description_snippet": "GovSignals is next-gen acquisition for the Department of War. It can take the government longer to buy a capability than an adversary takes to field one, and we exist to close that gap. We're the only startup managing government contract data with AI in both FedRAMP High and DoW Impact Level 5 envir",
+    "posted_at": "2026-12-05T10:52:23+00:00",
+    "collected_at_utc": "2026-12-05 19:52:59"
+  },
+  {
     "source_type": "weworkremotely",
     "company": "Gusto, Inc.",
     "title": "Site Reliability Engineer",
@@ -747,6 +790,19 @@
     "description_snippet": "Headquarters: United States URL: http://www.halcyon.ai What we do: Halcyon is the industry’s first dedicated, adaptive security platform that combines multiple proprietary advanced prevention engines along with AI models focused specifically on stopping ransomware. Who we are: Halcyon was formed in ",
     "posted_at": "Mon, 09 Nov 2026 01:53:23 +0000",
     "collected_at_utc": "2026-12-04 20:18:58"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "Jibble Group",
+    "title": "Site Reliability Engineer (DevOps)",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
+    "description_snippet": "Headquarters: Worldwide Our Mission To help businesses save time and money, and unleash their human potential. Our vision is to power and empower millions of businesses with our software. About Jibble Group We’re a scale-up in the Workforce Management space that has fully embraced remote work since ",
+    "posted_at": "Sat, 05 Dec 2026 15:20:04 +0000",
+    "collected_at_utc": "2026-12-05 19:52:59"
   },
   {
     "source_type": "jobicy",
@@ -775,6 +831,19 @@
     "description_snippet": "Headquarters: Remote, US Description Keeper Security is hiring an experienced Sales Engineer, DevOps to join our B2B sales team. This is a 100% remote position from select locations, with an opportunity to work a hybrid schedule for candidates based in the Chicago, IL metro area. Keeper’s cybersecur",
     "posted_at": "Fri, 04 Dec 2026 06:03:06 +0000",
     "collected_at_utc": "2026-12-04 20:18:58"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "Keeper Security",
+    "title": "Senior Demo Platform Engineer",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-demo-platform-engineer",
+    "description_snippet": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Demo Platform Engineer to build and scale the platform that powers customer demonstrations, evaluations, and internal enablement. This is a 100% remote position, with the opportunity to work a hybrid schedule for candidates base",
+    "posted_at": "Sat, 05 Dec 2026 18:31:54 +0000",
+    "collected_at_utc": "2026-12-05 19:52:59"
   },
   {
     "source_type": "weworkremotely",
@@ -846,6 +915,41 @@
     "description_snippet": "Headquarters: United States URL: https://www.MANTECH.com Description &amp; Requirements Unlock the secrets of intelligence with MANTECH! Join a dynamic team at the forefront of national security, providing advanced solutions to government intelligence agencies. Since 1968, we’ve been solving the tou",
     "posted_at": "Tue, 01 Dec 2026 01:20:44 +0000",
     "collected_at_utc": "2026-12-04 20:18:58"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Maximum Technologies, Inc.",
+    "title": "Infrastructure Engineer",
+    "location": "Toronto",
+    "team": "",
+    "categories": [
+      "redis",
+      "grafana",
+      "sys admin",
+      "infosec",
+      "python",
+      "customer support",
+      "dev",
+      "testing",
+      "marketing",
+      "exec",
+      "devops",
+      "finance",
+      "cloud",
+      "postgres",
+      "typescript",
+      "ops",
+      "golang",
+      "medical",
+      "engineer",
+      "linux",
+      "digital nomad"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+    "external_id": "remoteok::1138532",
+    "description_snippet": "Maximum is AI infrastructure for banks, delivering an operating system purpose-built for the next century of banking. By embedding intelligence natively at the foundation, Maximum empowers banks to automate complex operations, surface real-time insights, and drive growth with innovative financial pr",
+    "posted_at": "2026-12-04T00:00:30+00:00",
+    "collected_at_utc": "2026-12-05 19:52:59"
   },
   {
     "source_type": "lever",
@@ -1293,6 +1397,21 @@
     "description_snippet": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forwa",
     "posted_at": "Tue, 01 Dec 2026 06:01:51 +0000",
     "collected_at_utc": "2026-12-04 20:18:58"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Varicent",
+    "title": "Cloud Operations Engineer",
+    "location": "Mexico",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/158996-cloud-operations-engineer-3",
+    "external_id": "jobicy::158996",
+    "description_snippet": "At Varicent, we’re not just transforming the Sales Performance Management (SPM) market—we’re redefining how organizations achieve revenue success. Our cutting-edge SaaS solutions empower revenue leaders globally to design smarter go-to-market strategies, maximize seller performance, and unlock untap",
+    "posted_at": "2026-12-05T03:09:09+00:00",
+    "collected_at_utc": "2026-12-05 19:52:59"
   },
   {
     "source_type": "jobicy",
