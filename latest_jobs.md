@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-05 19:53 UTC
+Generated: 2026-12-06 19:53 UTC
 
-Total new jobs: 105
+Total new jobs: 111
 
 ## greenhouse
 
@@ -86,15 +86,7 @@ Total new jobs: 105
   - Company: cloudflare
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
-  - Company: dropbox
-  - Location: Remote
-
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
-  - Company: dropbox
-  - Location: Remote
-
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
   - Company: dropbox
   - Location: Remote
 
@@ -102,7 +94,11 @@ Total new jobs: 105
   - Company: dropbox
   - Location: Remote
 
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
+  - Company: dropbox
+  - Location: Remote
+
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
   - Company: dropbox
   - Location: Remote
 
@@ -114,6 +110,10 @@ Total new jobs: 105
   - Company: dropbox
   - Location: Remote
 
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
+  - Company: dropbox
+  - Location: Remote
+
 - [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094)
   - Company: dropbox
   - Location: Remote
@@ -122,19 +122,15 @@ Total new jobs: 105
   - Company: dropbox
   - Location: Remote
 
+- [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060)
+  - Company: elastic
+  - Location: Remote
+
 - [Senior Site Reliability Engineer (Hosted Infra)](https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580)
   - Company: elastic
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Infrastructure](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
   - Company: elastic
   - Location: Remote
 
@@ -146,11 +142,19 @@ Total new jobs: 105
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
   - Company: elastic
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -182,11 +186,11 @@ Total new jobs: 105
   - Company: gitlab
   - Location: Remote
 
-- [Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8623389002)
+- [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002)
   - Company: gitlab
   - Location: Remote
 
-- [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002)
+- [Site Reliability Engineer, Infrastructure Platforms —(Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8623389002)
   - Company: gitlab
   - Location: Remote
 
@@ -230,10 +234,6 @@ Total new jobs: 105
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
-  - Company: okta
-  - Location: Remote
-
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8242984?gh_jid=8242984)
   - Company: okta
   - Location: Remote
@@ -243,6 +243,10 @@ Total new jobs: 105
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8260950?gh_jid=8260950)
+  - Company: okta
+  - Location: Remote
+
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8184826?gh_jid=8184826)
   - Company: okta
   - Location: Remote
 
@@ -291,9 +295,9 @@ Total new jobs: 105
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [NOC Operator](https://jobicy.com/jobs/158723-noc-operator)
-  - Company: Getty Images
-  - Location: Ireland
+- [Senior Infrastructure Engineer/SRE](https://jobicy.com/jobs/167746-senior-infrastructure-engineer-sre)
+  - Company: Cresta
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Site Reliability Engineer](https://jobicy.com/jobs/165357-senior-site-reliability-engineer-8)
@@ -311,6 +315,11 @@ Total new jobs: 105
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Site Reliability Engineer 2](https://jobicy.com/jobs/154637-site-reliability-engineer-2-3)
+  - Company: Kong Inc.
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Senior Site Reliability Engineer](https://jobicy.com/jobs/165461-senior-site-reliability-engineer-9)
   - Company: Lightspeed Commerce
   - Location: Canada
@@ -321,18 +330,13 @@ Total new jobs: 105
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Site Reliability Engineer](https://jobicy.com/jobs/158114-site-reliability-engineer-5)
-  - Company: MaintainX
-  - Location: Canada
-  - Level/Team: DevOps & Infrastructure
-
-- [Software Engineer, Platform Engineering](https://jobicy.com/jobs/154333-software-engineer-platform-engineering)
-  - Company: Mural
-  - Location: Argentina
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior IT System Administrator](https://jobicy.com/jobs/166332-senior-it-system-administrator)
   - Company: NerdWallet
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [IT Operations Specialist](https://jobicy.com/jobs/167682-it-operations-specialist)
+  - Company: Nex
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -341,24 +345,24 @@ Total new jobs: 105
   - Location: Mexico
   - Level/Team: DevOps & Infrastructure
 
-- [Infrastructure Engineer](https://jobicy.com/jobs/158274-infrastructure-engineer-6)
-  - Company: Roboflow
-  - Location: USA
+- [AI Platform Engineer](https://jobicy.com/jobs/167674-ai-platform-engineer-2)
+  - Company: Polygon Labs
+  - Location: EMEA,  USA
+  - Level/Team: Software Engineering
+
+- [Platform Engineer](https://jobicy.com/jobs/167667-platform-engineer-5)
+  - Company: Polygon Labs
+  - Location: EMEA
   - Level/Team: DevOps & Infrastructure
 
-- [Multigres Deployment Engineer](https://jobicy.com/jobs/165129-multigres-deployment-engineer-2)
-  - Company: Supabase
-  - Location: Anywhere
+- [Site Reliability Engineer (Forward Deployed)](https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed)
+  - Company: Teleport
+  - Location: UK,  USA
   - Level/Team: DevOps & Infrastructure
 
 - [Cloud Operations Engineer](https://jobicy.com/jobs/158996-cloud-operations-engineer-3)
   - Company: Varicent
   - Location: Mexico
-  - Level/Team: DevOps & Infrastructure
-
-- [Software Engineer - Infrastructure](https://jobicy.com/jobs/165183-software-engineer-infrastructure)
-  - Company: Vesta Innovations Inc.
-  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 ## lever
@@ -370,6 +374,10 @@ Total new jobs: 105
 
 ## remoteok
 
+- [Technology Operations Specialist](https://remoteOK.com/remote-jobs/remote-technology-operations-specialist-how-to-manage-a-small-law-firm-1138627)
+  - Company: How to Manage a Small Law Firm
+  - Location: US Only
+
 - [Infrastructure Engineer](https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532)
   - Company: Maximum Technologies, Inc.
   - Location: Toronto
@@ -377,6 +385,10 @@ Total new jobs: 105
 - [AI Marketer](https://remoteOK.com/remote-jobs/remote-ai-marketer-sermo-1138497)
   - Company: Sermo
   - Location: Worldwide
+
+- [QA Lead, AI Quality Engineering](https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629)
+  - Company: Urrly
+  - Location: US Only
 
 ## weworkremotely
 
@@ -424,12 +436,20 @@ Total new jobs: 105
   - Company: Keeper Security
   - Location: Remote
 
-- [Cloud Engineer](https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1)
-  - Company: Knack
+- [Senior DevOps Engineer (IL5 / FedRAMP High)](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high)
+  - Company: Keeper Security
   - Location: Remote
 
-- [DevOps Engineer](https://weworkremotely.com/remote-jobs/mantech-devops-engineer)
-  - Company: MANTECH
+- [Senior DevOps Engineer, EMEA](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea)
+  - Company: Keeper Security
+  - Location: Remote
+
+- [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer)
+  - Company: Keeper Security
+  - Location: Remote
+
+- [Cloud Engineer](https://weworkremotely.com/remote-jobs/knack-cloud-engineer-1)
+  - Company: Knack
   - Location: Remote
 
 - [Site Reliability Engineer, Sr. Site Reliability Engineer](https://weworkremotely.com/remote-jobs/prove-site-reliability-engineer-sr-site-reliability-engineer)
@@ -450,4 +470,8 @@ Total new jobs: 105
 
 - [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer)
   - Company: Upstart
+  - Location: Remote
+
+- [Senior DevSecOps Integration Engineer (Remote Opportunity)](https://weworkremotely.com/remote-jobs/vetsez-senior-devsecops-integration-engineer-remote-opportunity)
+  - Company: VetsEZ
   - Location: Remote
