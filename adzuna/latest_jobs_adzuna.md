@@ -1,7 +1,23 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-05 20:05 UTC
-Total jobs (24h window): 593
+Generated: 2026-12-06 20:06 UTC
+Total jobs (24h window): 468
+
+- [Junior Java DevOps Engineer / Python Developer (Remote)](https://www.adzuna.com/details/5991694134?utm_medium=api&utm_source=632a28fd)
+  - Company: SynergisticIT | The Gap, Chicago
+  - Degree on the Wall, Interview Inbox on Empty You did the coursework. Nobody taught you how hiring actually works. You wa...
+
+- [Sr. IT DevOps Engineer](https://www.adzuna.com/details/5990952240?utm_medium=api&utm_source=632a28fd)
+  - Company: Precision System Design Inc. | Newburgh Heights, Cuyahoga County
+  - Our direct, F100 client is looking to hire a REMOTE Sr. DevOps Engineer for an 8-month, extendable contract position. Th...
+
+- [Senior DevOps / Data Platform Engineer – GitHub & Databricks - Remote Independent Candidate](https://www.adzuna.com/details/5990439432?utm_medium=api&utm_source=632a28fd)
+  - Company: Nexiva Inc | New York City, New York
+  - Title: Senior DevOps / Data Platform Engineer GitHub & Databricks Location: REMOTE Duration: 6 Months Contract Experienc...
+
+- [Azure DevOps Engineer](https://www.adzuna.com/details/5990076290?utm_medium=api&utm_source=632a28fd)
+  - Company: Apex Systems | Textile Finance, Los Angeles County
+  - Job: 3061148 Job Description: Azure DevOps Engineer Location: REMOTE Duration: projected 6 months contract (40 hours/wee...
 
 - [Mobile DevOps Engineer](https://www.adzuna.com/details/5989981117?utm_medium=api&utm_source=632a28fd)
   - Company: Talent Groups | US
@@ -55,10 +71,6 @@ Total jobs (24h window): 593
   - Company: Yakshna Solutions, Inc. | US
   - Job Title: Senior Cloud Devops Engineer Location: Herndon, VA/Remote Yakshna Solutions, Inc., (YSI) is a CMMI Level 3 as...
 
-- [Senior Mainframe DevOps Migration Engineer (L3/L4)](https://www.adzuna.com/details/5989973619?utm_medium=api&utm_source=632a28fd)
-  - Company: Digitech Services | US
-  - Title: Senior Mainframe DevOps Migration Engineer (L3/L4) Remote Contract - C2C Job Summary : Seeking a Senior Mainframe...
-
 - [Azure DevOps Engineer with GitHub - Dallas, TX - Onsite / Remote - Should have Spanish and English language skills](https://www.adzuna.com/details/5989971924?utm_medium=api&utm_source=632a28fd)
   - Company: Saksoft | Highland Park, Dallas
   - Azure DevOps Engineer with GitHub Dallas, TX - Onsite / Remote Contract Note: Should have Spanish and English language s...
@@ -71,11 +83,7 @@ Total jobs (24h window): 593
   - Company: Innoppl, Inc | US
   - REQUIREMENT Title: Senior DevOps / Data Platform Engineer – GitHub & Databricks Location: REMOTE Duration: 6 Months Cont...
 
-- [GenAI DevOps Engineer /AI Engineer - Remote/Hybrid with Travel](https://www.adzuna.com/details/5989906650?utm_medium=api&utm_source=632a28fd)
-  - Company: Simple Solutions | Jacksonville, Duval County
-  - Senior GenAI DevOps Engineer /AI Engineer - Remote/Hybrid with Travel The key is time zone coverage and so we can expand...
-
-- [Lead Software/ DevOps Engineer - Remote (EST/CST)](https://www.adzuna.com/land/ad/5989649566?se=AM4VjyHw8RGMQKkilz8lyA&utm_medium=api&utm_source=632a28fd&v=E6415D822A6330B7D47FD5C38D1938C0D26D2988)
+- [Lead Software/ DevOps Engineer - Remote (EST/CST)](https://www.adzuna.com/land/ad/5989649566?se=dpqIWLDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=E6415D822A6330B7D47FD5C38D1938C0D26D2988)
   - Company: UnitedHealth Group | Basking Ridge, Somerset County
   - Requisition number: 2375215 Job category: Technology Optum is a global organization that delivers care, aided by technol...
 
@@ -86,10 +94,6 @@ Total jobs (24h window): 593
 - [Devops engineer](https://www.adzuna.com/details/5989003862?utm_medium=api&utm_source=632a28fd)
   - Company: VDart Inc | US
   - Role: DevOps Engineer Location: Tampa, FL Work Mode: Remote Skills Mandatory Skills : Azure DevOps, Azure Functions, Kub...
-
-- [Junior Java DevOps Engineer / Python Developer (Remote)](https://www.adzuna.com/details/5988759257?utm_medium=api&utm_source=632a28fd)
-  - Company: SynergisticIT | The Gap, Chicago
-  - Degree on the Wall, Interview Inbox on Empty You did the coursework. Nobody taught you how hiring actually works. You wa...
 
 - [Senior DevOps Engineer Remote (Boston)](https://www.adzuna.com/details/5987674310?utm_medium=api&utm_source=632a28fd)
   - Company: Jobgether | Boston, Suffolk County
@@ -115,7 +119,7 @@ Total jobs (24h window): 593
   - Company: Conquest Tech Solutions Inc | Texas, US
   - GCP DevOps Engineer Location: Remote (CST/EST) Key Skills: Google Cloud Platform (GCP) - GKE, BigQuery, Dataflow, Pub/Su...
 
-- [Remote Secret DevOps Engineer](https://www.adzuna.com/land/ad/5986274365?se=AM4VjyHw8RGMQKkilz8lyA&utm_medium=api&utm_source=632a28fd&v=A25A59FAC0A87DC927353A53357CB7EE7574FAD3)
+- [Remote Secret DevOps Engineer](https://www.adzuna.com/land/ad/5986274365?se=dpqIWLDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A25A59FAC0A87DC927353A53357CB7EE7574FAD3)
   - Company: Insight Global | Laurel Park, Harrison County
   - Job Description Insight Global is seeking a DevOps Engineer to support the modernization, automation, and ongoing operat...
 
@@ -135,23 +139,23 @@ Total jobs (24h window): 593
   - Company: Knowledge Management, Inc. | Woodbridge, Prince William County
   - Knowledge Management, Inc. (KMI) has the leadership and experience to deliver innovative technology, logistics and manag...
 
+- [DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5980693259?se=dpqIWLDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=FAA553241F7C957A023D47FF25061F32B6E2FED9)
+  - Company: CrowdStrike | Sacramento, Sacramento County
+  - USA - Remote, CA Full time R30874 As a global leader in cybersecurity, CrowdStrike protects the people, processes and te...
+
 - [DevOps Engineer, NSA TS/SCI with a Full Scope Polygraph Required, Onsite in Columbia, MD - M](https://www.adzuna.com/details/5980609161?utm_medium=api&utm_source=632a28fd)
   - Company: Next Step Systems | Simpsonville, Howard County
   - DevOps Engineer, NSA TS/SCI with a Full Scope Polygraph Required, Onsite in Columbia, MD We are seeking a motivated, car...
+
+- [DevOps Engineer (Remote)](https://www.adzuna.com/details/5980361073?utm_medium=api&utm_source=632a28fd)
+  - Company: CrowdStrike | US
+  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
 
 - [DevOps Engineer](https://www.adzuna.com/details/5979982550?utm_medium=api&utm_source=632a28fd)
   - Company: Auria Space | Colorado Springs, El Paso County
   - Position: DevOps Engineer Location: Colorado Springs, CO Remote Status: On-Site Job Id: 13905-TASD-Eric  of Openings: 1 ...
 
-- [Senior Azure DevOps Engineer](https://www.adzuna.com/details/5979040257?utm_medium=api&utm_source=632a28fd)
-  - Company: Nexiva Inc | US
-  - Senior Azure DevOps Engineer GIS Cloud Migration Remote Key responsibilities Design, build, secure, and maintain multi-s...
-
-- [Senior Azure DevOps Engineer (GIS) | Remote Contract](https://www.adzuna.com/details/5979037716?utm_medium=api&utm_source=632a28fd)
-  - Company: Vinsys Information Technology Inc | Texas, US
-  - State of Texas seeks a hands-on Senior Azure DevOps Engineer to support its migration of ArcGIS Enterprise from on-premi...
-
-- [Junior DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5978908226?se=AM4VjyHw8RGMQKkilz8lyA&utm_medium=api&utm_source=632a28fd&v=B2BF81626A867E31CB87F3F49AB9CEB84924FDE2)
+- [Junior DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5978908226?se=dpqIWLDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=B2BF81626A867E31CB87F3F49AB9CEB84924FDE2)
   - Company: Workada | Atlanta, Fulton County
   - Job Description Remote | Contract | Cloud Infrastructure \n Get paid to record about an hour of the real work you alread...
 
@@ -159,13 +163,13 @@ Total jobs (24h window): 593
   - Company: VetRamp | US
   - Senior Application Developer / AWS DevOps Engineer Location: Remote within the United States Client: Naval Postgraduate ...
 
-- [Azure DevOps Engineer](https://www.adzuna.com/details/5977371894?utm_medium=api&utm_source=632a28fd)
-  - Company: HAN IT Staffing Inc. | US
-  - Role: Azure DevOps Engineer Location: Remote Job Type: W2/1099 only Job Requirements • What You Will Do: Support the dev...
-
 - [Senior Full Stack Developer / Lead DevOps](https://www.adzuna.com/details/5977371896?utm_medium=api&utm_source=632a28fd)
   - Company: INSPYR Solutions | East Case, Baltimore
   -  NOW HIRING: Senior Full Stack / DevOps Engineer  Location: Baltimore, Maryland (Remote)  Employment Type: Full-Time We ...
+
+- [Azure DevOps Engineer](https://www.adzuna.com/details/5977371894?utm_medium=api&utm_source=632a28fd)
+  - Company: HAN IT Staffing Inc. | US
+  - Role: Azure DevOps Engineer Location: Remote Job Type: W2/1099 only Job Requirements • What You Will Do: Support the dev...
 
 - [Senior Cloud DevOps Engineer](https://www.adzuna.com/details/5976298030?utm_medium=api&utm_source=632a28fd)
   - Company: Strategic Staffing Solutions | Missouri, US
@@ -183,25 +187,17 @@ Total jobs (24h window): 593
   - Company: Pavago | US
   - Job Title: DevOps Engineer Position Type: Full-Time, Remote Working Hours: U.S. Client Business Hours (with flexibility ...
 
-- [DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5971596557?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=35FB8F80D6756878BF64CC1D2E86542B44D77901)
-  - Company: CrowdStrike | Sacramento, Sacramento County
-  - USA - Remote, CA Full time R30873 As a global leader in cybersecurity, CrowdStrike protects the people, processes and te...
-
-- [Senior Azure Engineer](https://www.adzuna.com/land/ad/5970309487?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=3AF08562678B2B682FF2689E9BAA1DCA6521EA73)
+- [Senior Azure Engineer](https://www.adzuna.com/land/ad/5970309487?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=3AF08562678B2B682FF2689E9BAA1DCA6521EA73)
   - Company: ManpowerGroup | Benson, Douglas County
   - Our client, a leading financial technology and payments company, is seeking a Senior Azure Engineer to join their team. ...
 
-- [DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5970300065?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=8D19D750F00D72CD007E523E60272ED94480A85D)
+- [DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5970300065?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8D19D750F00D72CD007E523E60272ED94480A85D)
   - Company: Koniag Government Services | Washington, D.C., US
   - Applications for this position will be accepted through December 16, 2026. Arlluk Technology Solutions, a Koniag Governm...
 
 - [DevOps Engineer (Remote)](https://www.adzuna.com/details/5970128320?utm_medium=api&utm_source=632a28fd)
   - Company: Koniag Government Services | Washington, Washington, D.C.
   - Applications for this position will be accepted through December 16, 2026. Arlluk Technology Solutions, a Koniag Governm...
-
-- [DevOps Engineer (Remote)](https://www.adzuna.com/details/5968975249?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | US
-  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
 
 - [Senior DevOps Engineer (Security)](https://www.adzuna.com/details/5967702422?utm_medium=api&utm_source=632a28fd)
   - Company: SunCore Digital | Scottsdale, Maricopa County
@@ -214,10 +210,6 @@ Total jobs (24h window): 593
 - [Senior Azure DevOps Engineer](https://www.adzuna.com/details/5967393686?utm_medium=api&utm_source=632a28fd)
   - Company: Cooperdyne Tech | US
   - No Third Parties Company Overview Cooperdyne Tech is a leading technology solutions provider, dedicated to delivering in...
-
-- [Senior DevOps Engineer, Azure](https://www.adzuna.com/details/5966766730?utm_medium=api&utm_source=632a28fd)
-  - Company: Motion Recruitment | Philadelphia, Philadelphia County
-  - Philadelphia, Pennsylvania 100% Remote Full Time $150k - $170k This smaller SaaS company is hiring a Senior DevOps Engin...
 
 - [DevOps Engineer - Remote, US](https://www.adzuna.com/details/5964470141?utm_medium=api&utm_source=632a28fd)
   - Company: Bowman | Reston, Fairfax County
@@ -287,7 +279,7 @@ Total jobs (24h window): 593
   - Company: Net Health | Pittsburgh, Allegheny County
   - About Net Healthâ¯â¯ Belong. Thrive. Make a Difference.â¯â¯ Are you looking for a meaningful and satisfying career w...
 
-- [Jr DevOps Engineer (100% Remote)](https://www.adzuna.com/land/ad/5945555571?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=E499A95A11CDBF6E5FDFD6C2B9ADBD57AF13D7CB)
+- [Jr DevOps Engineer (100% Remote)](https://www.adzuna.com/land/ad/5945555571?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E499A95A11CDBF6E5FDFD6C2B9ADBD57AF13D7CB)
   - Company: Vori Health | Berry Hill, Davidson County
   - Who We Are: Vori Health is an award-winning, nationwide, virtual-first, musculoskeletal medical practice focused on evid...
 
@@ -359,25 +351,53 @@ Total jobs (24h window): 593
   - Company: SSN Group LLC | US
   - Hi, Job Title: Azure DevOps Engineer Location: Remote Duration: Longterm Skills required: 8 Years experience with Azure ...
 
-- [Senior DevOps Engineer](https://www.adzuna.com/land/ad/5868877908?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=ABF6FA5380EBAA93C0AFD6D1C2B514A8F704794B)
+- [Senior DevOps Engineer](https://www.adzuna.com/land/ad/5868877908?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=ABF6FA5380EBAA93C0AFD6D1C2B514A8F704794B)
   - Company: Centric Software | US
   - About Centric Software: Centric Software® is a global leader, providing an innovative and AI-enabled product-concept-to-...
 
-- [DevOps Engineer, Infrastructure - Remote](https://www.adzuna.com/land/ad/5863093206?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=D2F5182E138F8CFC6B9CA20CF621EAB22ED3BCF8)
+- [DevOps Engineer, Infrastructure - Remote](https://www.adzuna.com/land/ad/5863093206?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=D2F5182E138F8CFC6B9CA20CF621EAB22ED3BCF8)
   - Company: Origami Risk | Highland Park, Dallas
   - As a DevOps Engineer, Infrastructure you will be responsible for deploying product updates, identifying production issue...
 
-- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093144?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=9EED4C8F72E90AA7BE97E7430E6F653DE1EA73C0)
+- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093144?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=9EED4C8F72E90AA7BE97E7430E6F653DE1EA73C0)
   - Company: SoftServe | Hayes Valley, San Francisco
   - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
 
-- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093152?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=6B9106845F075199AEBBDDABA128AD368850C667)
+- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093152?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=6B9106845F075199AEBBDDABA128AD368850C667)
   - Company: SoftServe | Northlake, DeKalb County
   - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
 
-- [DevOps Engineer, Infrastructure - Remote](https://www.adzuna.com/land/ad/5863093089?se=Tj_2jyHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=26D9AE89C1A41170D56F941AE5E93DCC9FEAD546)
+- [DevOps Engineer, Infrastructure - Remote](https://www.adzuna.com/land/ad/5863093089?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=26D9AE89C1A41170D56F941AE5E93DCC9FEAD546)
   - Company: Origami Risk | US
   - As a DevOps Engineer, Infrastructure you will be responsible for deploying product updates, identifying production issue...
+
+- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093085?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=77BCDA9E230E6BA1DEC140BDBDFB012AC421C0FD)
+  - Company: SoftServe | Elkins Park, Montgomery County
+  - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
+
+- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093065?se=cNHgW7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=17C8BAB4917A7575BB4AC6CC44C2CCC7728E8197)
+  - Company: SoftServe | Grand Central, Manhattan
+  - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
+
+- [Site Reliability Engineer - Remote, AUS](https://www.adzuna.com/details/5992076274?utm_medium=api&utm_source=632a28fd)
+  - Company: Akka | San Francisco, California
+  - Akka is the platform for building and running AI agents and distributed systems at scale. Our actor-model runtime powers...
+
+- [Engineer II - Site Reliability, Kubernetes (Remote, CST)](https://www.adzuna.com/details/5990961344?utm_medium=api&utm_source=632a28fd)
+  - Company: CrowdStrike | US
+  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
+
+- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990926967?utm_medium=api&utm_source=632a28fd)
+  - Company: Harris | Boston, Thomas County
+  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
+
+- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990243210?utm_medium=api&utm_source=632a28fd)
+  - Company: Altera Digital Health Inc. | Lenox Square Finance, Fulton County
+  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
+
+- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990067123?utm_medium=api&utm_source=632a28fd)
+  - Company: Harris | Georgia, US
+  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
 
 - [Site Reliability Engineer (SRE) - Snowflake Cortex AWS Bedrock](https://www.adzuna.com/details/5989974987?utm_medium=api&utm_source=632a28fd)
   - Company: Tekaccel, Inc | US
@@ -395,7 +415,7 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | Tarrytown, Travis County
   - USA - Remote, TX Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and te...
 
-- [Remote-Site Reliability Engineer](https://www.adzuna.com/land/ad/5986274221?se=wBQDkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=0FE0BF9E49FB000B753CA0F020963F94A95A4000)
+- [Remote-Site Reliability Engineer](https://www.adzuna.com/land/ad/5986274221?se=0JCkX7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=0FE0BF9E49FB000B753CA0F020963F94A95A4000)
   - Company: Cherokee Federal | Williams, Tulsa County
   - JOB DESCRIPTION A government contract requires that this position be restricted to U.S. citizens or legal permanent resi...
 
@@ -419,7 +439,7 @@ Total jobs (24h window): 593
   - Company: ICF | Reston, Fairfax County
   - The Work: We are seeking a Senior Site Reliability Engineer (SRE) to support the reliability, availability, performance,...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5967793198?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=D045F28AA0E4B4FEC8A7F7104262D17141214AE1)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5967793198?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=D045F28AA0E4B4FEC8A7F7104262D17141214AE1)
   - Company: UnitedHealth Group | Eden Prairie, Hennepin County
   - Requisition number: 2393708 Job category: Technology Optum Tech is a global leader in health care innovation. Our teams ...
 
@@ -427,15 +447,11 @@ Total jobs (24h window): 593
   - Company: Apex Systems | Saint Francis, Milwaukee County
   - Job: 3057568 Job Description: Associate Site Reliability Engineer Location: Milwaukee, Wisconsin (Remote) Role Overview ...
 
-- [Senior Site Reliability Engineer (Open for Remote)](https://www.adzuna.com/land/ad/5957097651?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=33725EBCFB42DF4CC2BE03E2C6B6DFBF53A17ABE)
-  - Company: Cognizant | Charlotte, Mecklenburg County
-  - About the role As a Senior Site Reliability Engineer, you will make an impact by strengthening the reliability, stabilit...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955792721?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=E1613285972B92A0F7746B7483FDA3F001185FB8)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955792721?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E1613285972B92A0F7746B7483FDA3F001185FB8)
   - Company: SitusAMC | Concord, Merrimack County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955743688?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=6622C18B84FCE675A18BE74BC7A4096007B70EF2)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955743688?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=6622C18B84FCE675A18BE74BC7A4096007B70EF2)
   - Company: SitusAMC | Grandview Heights, Franklin County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
@@ -443,7 +459,7 @@ Total jobs (24h window): 593
   - Company: SitusAMC | Penbrook, Dauphin County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955736457?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=6441219F89AA6A2E081587E5168AC5D5B5ABAE3B)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955736457?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=6441219F89AA6A2E081587E5168AC5D5B5ABAE3B)
   - Company: SitusAMC | Five Points, Wake County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
@@ -451,121 +467,93 @@ Total jobs (24h window): 593
   - Company: SitusAMC | Springfield, Sangamon County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955732217?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=A7E620C765A808FC0B451D2085528DA1B6CAA8FF)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955732217?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=A7E620C765A808FC0B451D2085528DA1B6CAA8FF)
   - Company: SitusAMC | Atlanta, Fulton County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955729733?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=60F786E145F0D945B566B06E8E4BD1F37182909F)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955729733?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=60F786E145F0D945B566B06E8E4BD1F37182909F)
   - Company: SitusAMC | Nashville, Davidson County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955728942?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=E8E4A49DB390DA60527F30BB5E7A466AA83BB316)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955728942?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E8E4A49DB390DA60527F30BB5E7A466AA83BB316)
   - Company: SitusAMC | Uptown, Marion County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955728461?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=E7E4C751D609528F2D0144118CA409139B477360)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955728461?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E7E4C751D609528F2D0144118CA409139B477360)
   - Company: SitusAMC | Lansing, Ingham County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955726810?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=EF19F3D7AC64E76106EEA63A9F648F6B50A74DA9)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955726810?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=EF19F3D7AC64E76106EEA63A9F648F6B50A74DA9)
   - Company: SitusAMC | Tumwater, Thurston County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955726515?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=9885CBF0D8DECC74C71A94E2D624362BE86A6022)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955726515?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=9885CBF0D8DECC74C71A94E2D624362BE86A6022)
   - Company: SitusAMC | Cedar, Cole County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955725999?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=CB5D5F586D8965776FFE9617DEB43D3EC38C4685)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955725999?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=CB5D5F586D8965776FFE9617DEB43D3EC38C4685)
   - Company: SitusAMC | Trenton, Mercer County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955723133?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=E99943F50522E1FD44FB19A67A43487DFA205E38)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955723133?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E99943F50522E1FD44FB19A67A43487DFA205E38)
   - Company: SitusAMC | Madison, Dane County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955722159?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=BBDD5EE9EEF9A37B00A91E2A2DDF3CC3C35259FC)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955722159?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=BBDD5EE9EEF9A37B00A91E2A2DDF3CC3C35259FC)
   - Company: SitusAMC | Saint Paul, Ramsey County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955721534?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=BD9C57197D75DAF1878DA7D22292C38EE001456B)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955721534?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=BD9C57197D75DAF1878DA7D22292C38EE001456B)
   - Company: SitusAMC | Annapolis, Anne Arundel County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955718779?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=D0E1FBD61260CC56EAA5CD8A7061FD20A32A6E89)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955718779?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=D0E1FBD61260CC56EAA5CD8A7061FD20A32A6E89)
   - Company: SitusAMC | Edgewood, Richland County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955718046?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=26758ED4B883E28193BD7876687B39CC933647AD)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955718046?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=26758ED4B883E28193BD7876687B39CC933647AD)
   - Company: SitusAMC | Phoenix, Maricopa County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955716678?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=FA2A29FD76F4530E36DA222A0E199667497DFC53)
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955716678?se=vOsOY7Dx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=FA2A29FD76F4530E36DA222A0E199667497DFC53)
   - Company: SitusAMC | Frankfort, Franklin County
   - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955715281?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=937776746AE41F9973AACEE001097DBEB6738C9B)
-  - Company: SitusAMC | Ny State Campus, Albany County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Senior Automotive Linux Platform & Container Engineer](https://www.adzuna.com/land/ad/5992527738?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=31308E6F352076087215F2FD8C36B0FB44CB46BF)
+  - Company: Yantran LLC | Lisle, DuPage County
+  - Job Description Job Description Job Title: Senior Automotive Linux Platform Container Engineer Location: Lisle, IL Onsit...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955710523?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=86A5B84E6D53D641656F8A14E8CF9A612F6E9AA8)
-  - Company: SitusAMC | Jackson, Hinds County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Senior Software Engineer, Agentic Platform Interfaces – ThousandEyes (Remote)](https://www.adzuna.com/details/5992346039?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | US
+  - The application window is expected to close on: 12/30/2026 As part of this role, you will be responsible for maintaining...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955709410?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=290A07F501FBCDEEEA1087F58495F28BFA625CC6)
-  - Company: SitusAMC | Chisolm, Montgomery County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Senior Systems Engineer - Platform Identity Engineering](https://www.adzuna.com/details/5992269670?utm_medium=api&utm_source=632a28fd)
+  - Company: Alteryx | US
+  - Meet the Moment with Alteryx We're living through a once-in-a-generation shift in how work gets done. Data, automation, ...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955708058?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=015FACDDBCE78062D7FA000AD9D520EB29EF077A)
-  - Company: SitusAMC | Salem, Marion County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Platform Engineer III - Remote](https://www.adzuna.com/details/5991717663?utm_medium=api&utm_source=632a28fd)
+  - Company: Genesis10 | North Hill, Summit County
+  - Genesis10 is currently seeking a Platform Engineer III - Remote position with a Major Utility Company located in Akron, ...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955707276?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=35FD3759153548CEF3058B35C17796D0C17AB3B3)
-  - Company: SitusAMC | Oklahoma City, Oklahoma County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Cloud Platform Engineer](https://www.adzuna.com/land/ad/5991175659?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=CD8A32D52BFF22C4FA79508DEEF3154A5B0090ED)
+  - Company: ManpowerGroup | Nashville, Davidson County
+  - Job Title: Cloud Platform Engineer Location: Atlanta, GA (Remote) Duration: Long Term Contract Pay Rate: $ 65/hr on W2 J...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955707126?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=F648D96B03B377D2B286D7A88EFA0BFD6659C432)
-  - Company: SitusAMC | Des Moines, Polk County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Platform Engineer](https://www.adzuna.com/land/ad/5991145680?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=442222044EAC1B5515F2C574DC703180A3A9C8EF)
+  - Company: Insight Global | Shoreview, Ramsey County
+  - Job Description Insight Global is looking for a mid-level Platform Engineer to join a growing, fully remote platform tea...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955706912?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=5CEDFA1AAAE5294B4563F63B56E5E2B5B570D576)
-  - Company: SitusAMC | Topeka, Shawnee County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Cloud Infrastructure Platform Engineer](https://www.adzuna.com/details/5990566669?utm_medium=api&utm_source=632a28fd)
+  - Company: 1mind | US
+  - Cloud Infrastructure Platform Engineer This is a fully remote opportunity and can be worked from any location in the Uni...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955706344?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=7C1EE5584030DA0E04941DB16FC624E888AF9B8F)
-  - Company: SitusAMC | Bonnie, Utah County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+- [Edifecs Platform & EDI Engineer](https://www.adzuna.com/details/5990435435?utm_medium=api&utm_source=632a28fd)
+  - Company: ReqRoute,Inc | US
+  - Edifecs Platform & EDI Engineer Location: Remote We are seeking an experienced Edifecs Platform & EDI Engineer with stro...
 
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955694721?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=7B2574EBA9C27FA50268A01A09B4B13BCF60CBE2)
-  - Company: SitusAMC | La Cienga, Santa Fe County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955694351?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=410E67132C9D3D1FF6594393E74E5894EF01BF90)
-  - Company: SitusAMC | Cammack Village, Pulaski County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955693662?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B3EC297594B82FCC1111DD0411BE77EE8D170E54)
-  - Company: SitusAMC | Charleston, Kanawha County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955693071?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B4B3C31E2D86BB278C6B9A3C26C9C88D3AE9FF90)
-  - Company: SitusAMC | Carson Mall, Carson City
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955692578?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B9A4298625648D0A669C0C16C8ADB46E2E73D152)
-  - Company: SitusAMC | State House, Lancaster County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955687193?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=EC5199C23511194F56C7DB88D0CE3293E85F7E65)
-  - Company: SitusAMC | Boise, Ada County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955686746?se=Dk7zkSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=0A2E14085871109E518A9B36B290DCEF28FA891B)
-  - Company: SitusAMC | Washington, D.C., US
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Data Platform Operations Engineer in Canada](https://www.adzuna.com/details/5989981145?utm_medium=api&utm_source=632a28fd)
-  - Company: Cosmic-I LLC DBA Northern Base | US
-  - Job Title: Data Platform Operations Engineer Location – Canada - Remote (PST time zone) Experience – 6 Years Job Type – ...
+- [Jr. Google Cloud Platform Data Engineer - Remote - Only W2](https://www.adzuna.com/details/5990019032?utm_medium=api&utm_source=632a28fd)
+  - Company: Saksoft | US
+  - Position: Google Cloud Platform Data Engineer Location: Remote Duration: 6 Months Required skills, experience, etc.: Bac...
 
 - [Crowdstrike Platform Engineer](https://www.adzuna.com/details/5989980431?utm_medium=api&utm_source=632a28fd)
   - Company: Cloud Destinations LLC | US
@@ -607,10 +595,6 @@ Total jobs (24h window): 593
   - Company: MetaSense, Inc. | US
   - 10 years of experience in software/cloud engineering, with strong technical leadership experience. 4 years of hands-on e...
 
-- [Senior Google Cloud Platform Platform Engineer](https://www.adzuna.com/details/5989971438?utm_medium=api&utm_source=632a28fd)
-  - Company: Microgreen Technologies LLC | US
-  - Title: Senior Google Cloud Platform Platform Engineer Duration: 15 Months Location: Remote Role Overview We are seeking ...
-
 - [Senior SIEM / XDR Platform Engineer](https://www.adzuna.com/details/5989971228?utm_medium=api&utm_source=632a28fd)
   - Company: MSYS Inc. | US
   - Title: Senior SIEM / XDR Platform Engineer Location: Remote Length: Long term Restriction: w2 only Description:  no c2c ...
@@ -623,15 +607,15 @@ Total jobs (24h window): 593
   - Company: Two95 International | US
   - Title: Google Cloud Platform Developer / Data Engineer (DOD) Location: Remote Type: Long Term Contract Job Description T...
 
-- [Software Engineer II - Tiny Homes Platform Engineering (Remote)](https://www.adzuna.com/land/ad/5989637882?se=OHotkyHw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=A48B0D0BB72F1CBF9A137CD6805EA1D1ECB6E7BF)
+- [Software Engineer II - Tiny Homes Platform Engineering (Remote)](https://www.adzuna.com/land/ad/5989637882?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A48B0D0BB72F1CBF9A137CD6805EA1D1ECB6E7BF)
   - Company: Home Depot | Atlanta, Fulton County
   - Position Purpose: The Software Engineer II is responsible for independently developing and assisting in the design of a ...
 
-- [Senior ML Platform Engineer (Home Technology)](https://www.adzuna.com/land/ad/5989624661?se=OHotkyHw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=AD71943A88646770F05FD0B003AA141F2E46F2FB)
+- [Senior ML Platform Engineer (Home Technology)](https://www.adzuna.com/land/ad/5989624661?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=AD71943A88646770F05FD0B003AA141F2E46F2FB)
   - Company: Kelly Services | Germantown, Montgomery County
   - $170 - $240 A growing technology company is seeking a Senior ML Platform Engineer to join its fully remote Data Science ...
 
-- [Software Engineer II - Tiny Homes Platform Engineering (Remote)](https://www.adzuna.com/land/ad/5989342365?se=OHotkyHw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8D5CCDD4B5B1551C8E920ADC8CE79F8B7699802A)
+- [Software Engineer II - Tiny Homes Platform Engineering (Remote)](https://www.adzuna.com/land/ad/5989342365?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=8D5CCDD4B5B1551C8E920ADC8CE79F8B7699802A)
   - Company: Home Depot | US
   - With a career at The Home Depot, you can be yourself and also be part of something bigger. Position Purpose: The Softwar...
 
@@ -643,7 +627,7 @@ Total jobs (24h window): 593
   - Company: Akaasa Technologies | US
   - Cloud Platform Engineer (AWS) 100% Remote 7 years overall | 6 years AWS (Master level) Must have Domain experince : Heal...
 
-- [Oracle Cloud Payments Product Owner / Treasury SME](https://www.adzuna.com/land/ad/5988041753?se=OHotkyHw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=0FA9C76C49A49A83DC5DA7D38E1BB1525CDEEB19)
+- [Oracle Cloud Payments Product Owner / Treasury SME](https://www.adzuna.com/land/ad/5988041753?se=Mk5kZ7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=0FA9C76C49A49A83DC5DA7D38E1BB1525CDEEB19)
   - Company: ManpowerGroup | Wellston, Saint Louis County
   - Our Fortune 500 client, one of the world's leading companies, is based in Remote (St. Louis, MO), and is seeking hardwor...
 
@@ -686,10 +670,6 @@ Total jobs (24h window): 593
 - [Global Leader, Cloud & Platform Engineering](https://www.adzuna.com/details/5985801696?utm_medium=api&utm_source=632a28fd)
   - Company: Genpact | US
   - Global Leader, Cloud & Platform Engineering Ready to turn bold ideas into real-world impact? At Genpact, we don’t just a...
-
-- [Modern Data Platform Engineer](https://www.adzuna.com/details/5985785496?utm_medium=api&utm_source=632a28fd)
-  - Company: Bright Vision Technologies | Tampa, Hillsborough County
-  - Modern Data Platform Engineer Bright Vision Technologies is a technology consulting and software development company del...
 
 - [OpenShift Platform Engineer](https://www.adzuna.com/details/5985743323?utm_medium=api&utm_source=632a28fd)
   - Company: Bright Vision Technologies | Cincinnati, Hamilton County
@@ -743,10 +723,6 @@ Total jobs (24h window): 593
   - Company: Stellent IT LLC | US
   - Job Title: Senior ML Engineer / Senior AI Platform Engineer Location: Remote (Chicago, IL candidates preferred) Duration...
 
-- [Modern Data Platform Engineer](https://www.adzuna.com/details/5983682858?utm_medium=api&utm_source=632a28fd)
-  - Company: Bright Vision Technologies | Tampa, Hillsborough County
-  - Modern Data Platform Engineer Bright Vision Technologies is a technology consulting and software development company del...
-
 - [Lakehouse Platform Engineer](https://www.adzuna.com/details/5983682845?utm_medium=api&utm_source=632a28fd)
   - Company: Bright Vision Technologies | Jacksonville, Duval County
   - Lakehouse Platform Engineer Bright Vision Technologies is a technology consulting and software development company deliv...
@@ -771,10 +747,6 @@ Total jobs (24h window): 593
   - Company: Bright Vision Technologies | Meridian, Ada County
   - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
 
-- [Senior Technical Consultant - Enterprise Platform Engineering - Remote (San Francisco Bay Area)](https://www.adzuna.com/details/5982601283?utm_medium=api&utm_source=632a28fd)
-  - Company: Jobgether | US
-  - This position is listed on behalf of a partner company, who manages all applications and next steps. Our partner is look...
-
 - [Software Engineer, Platform Engineering - Remote](https://www.adzuna.com/details/5981491697?utm_medium=api&utm_source=632a28fd)
   - Company: YO AI Labs | New York, US
   - Job Title: Software Engineer, Platform Engineering Job Type: Full-Time Location: Remote Role Overview We are seeking a F...
@@ -787,15 +759,11 @@ Total jobs (24h window): 593
   - Company: YO AI Labs | New York City, New York
   - Job Description: Staff Software Engineer, Platform Engineering Job Type: Full-Time Location: Remote About the Role We ar...
 
-- [Senior Platform Infrastructure Engineer - USA Remote](https://www.adzuna.com/details/5979975006?utm_medium=api&utm_source=632a28fd)
-  - Company: Danaher Corporation | New York City, New York
-  - Bring more to life. At Danaher, our work saves lives. And each of us plays a part. Fueled by our culture of continuous i...
-
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979715558?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=3E20B51899479F864C7A6A1C942978BDF04BBC0A)
+- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979715558?se=9ADUabDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=3E20B51899479F864C7A6A1C942978BDF04BBC0A)
   - Company: Oracle | Five Points, Wake County
   - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979706380?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=29A10314E9223DB114A6145E0B824D09C9733123)
+- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979706380?se=9ADUabDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=29A10314E9223DB114A6145E0B824D09C9733123)
   - Company: Oracle | Cedar, Cole County
   - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
 
@@ -803,81 +771,69 @@ Total jobs (24h window): 593
   - Company: Apex Systems | Mission, Johnson County
   - Job: 3054748 Job Description: Platform Engineer Location: Mission, Kansas (Remote) Role Overview The organization requir...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979704069?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=E5045A492A667409202DDC4B37F403BE009C6FF6)
+- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979704069?se=9ADUabDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E5045A492A667409202DDC4B37F403BE009C6FF6)
   - Company: Oracle | Tumwater, Thurston County
   - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979695963?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=ECFA346FE453343889F22320E7AC1986C35A3146)
+- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979695963?se=9ADUabDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=ECFA346FE453343889F22320E7AC1986C35A3146)
   - Company: Oracle | Phoenix, Maricopa County
   - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979684417?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=EC8C6926DA38E116B6BBFE919617EE71295962DA)
+- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5979684417?se=9ADUabDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=EC8C6926DA38E116B6BBFE919617EE71295962DA)
   - Company: Oracle | Edgewood, Richland County
   - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
 
-- [Sr. Engineer - Platform Data Engineer (Remote)](https://www.adzuna.com/land/ad/5979594270?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=6FB49453E3869D75C0A835D6BD329C11C4A8CD72)
-  - Company: CrowdStrike | Sacramento, Sacramento County
-  - USA - Remote Full time R30556 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+- [GCP Cloud Engineer](https://www.adzuna.com/land/ad/5992527463?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=D3417D6A430AB6FA0845F8231606A518D1AA0642)
+  - Company: Tekfortune Inc. | Glen Allen, Henrico County
+  - Job Description Job Description Tekfortune is a fast-growing consulting firm specialized in permanent, contract & projec...
 
-- [AWS Platform/Cloud Engineer](https://www.adzuna.com/details/5979040242?utm_medium=api&utm_source=632a28fd)
-  - Company: WorkNovas LLC | Andover, Essex County
-  - AWS Platform/Cloud Engineer Location/Remote: Andover, MA and then Somerville, MA as they move offices in mid/late Q1 (Ne...
+- [AWS Senior Cloud Engineer@Boston,MA](https://www.adzuna.com/land/ad/5992500559?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=1D29935EF2208D95A09667CA3BD56DFF0937307C)
+  - Company: Diverse Lynx | Boston, Suffolk County
+  - Job Description Job Description Disclaimer: Diverse Lynx LLC is an Equal Opportunity Employer. All applicants and employ...
 
-- [Microsoft Entra ID Engineer](https://www.adzuna.com/details/5979039646?utm_medium=api&utm_source=632a28fd)
-  - Company: Openkyber | Atlanta, Fulton County
-  - Hi, Role: Microsoft Copilot Studio Power Platform Engineer Location: Dallas, TX (Remote) Duration: 12 Months Experience:...
+- [Cloud Engineer](https://www.adzuna.com/land/ad/5992498862?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=CCBAAF347CC58F787BE6A1FA3E4768ADE9D9357E)
+  - Company: Expert In Recruitment Solutions | Summit, Union County
+  - Job Description Job Description Title- Cloud Engineer \n Location: 100 percent remote but Jersey city or NYC preferred \...
 
-- [Senior ML Platform engineer](https://www.adzuna.com/details/5979037851?utm_medium=api&utm_source=632a28fd)
-  - Company: VDart Inc | US
-  - Senior ML Platform Engineer Contractor Remote Key Responsibilities: Production Pipeline Engineering : Build and maintain...
+- [Senior Cloud Security Engineer](https://www.adzuna.com/land/ad/5992487094?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=BC27DA77897658B00957E7E512E827481BE47F44)
+  - Company: ConsultNet | Dallas, Texas
+  - Job Description Job Description Senior Cloud Security Engineer \n Remote \nDirect Hire \nSalary 120-150k \n \n Our clien...
 
-- [AI Gateway Engineer](https://www.adzuna.com/details/5978752650?utm_medium=api&utm_source=632a28fd)
-  - Company: K-Tek Resourcing LLC | US
-  - Job Title: AI Gateway Engineer – Platform & IAM Location: Remote We are looking for an experienced AI Gateway Engineer t...
+- [Code Security Engineer](https://www.adzuna.com/land/ad/5992487078?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=EA42F97F0D7D25B3DF803B957C553FA635AA1DBE)
+  - Company: Expert In Recruitment Solutions | New York City, New York
+  - Job Description Job Description \n\n Title- Wiz Cloud and Wiz Code Security Engineer \nLocation- Remote \n \n \n Client ...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/details/5978375839?utm_medium=api&utm_source=632a28fd)
-  - Company: Oracle | Penbrook, Dauphin County
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Cloud Data Engineer](https://www.adzuna.com/land/ad/5992168155?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=128F3DAD14F5B6EFC109A74178DF999176445A43)
+  - Company: Stefanini Group | Capitol, Richmond
+  - Details: Stefanini Group is hiring! Stefanini is looking for a Cloud Data Engineer for Remote. For quick Apply, please r...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5978356587?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=B5BDD6CF34740DB9F647D0C89B19DFBEAD4F802B)
-  - Company: Oracle | Frankfort, Franklin County
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Cloud Data Engineer](https://www.adzuna.com/land/ad/5992075706?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=382ED9839DB5AA9CF517FA75E214E309AC101172)
+  - Company: Stefanini Group | Capitol, Richmond
+  - Job Description Stefanini Group is hiring! Stefanini is looking for a Cloud Data Engineer for Remote. For quick Apply, p...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/details/5978296387?utm_medium=api&utm_source=632a28fd)
-  - Company: Oracle | Capitol, Richmond
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Cloud DevSecOps Engineer III](https://www.adzuna.com/details/5991715574?utm_medium=api&utm_source=632a28fd)
+  - Company: Pinnacle Technical Resources | Birmingham, Jefferson County
+  - Position: Cloud DevSecOps Engineer III Location: Remote (EST and CST) Duration: Contract Job ID: 181500 Pay Range: $60-7...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5977855581?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=16B4509BBBA4280F93568DF60B7F9F168367D48A)
-  - Company: Oracle | Pierre, Hughes County
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Entry Level Java Developer / AWS Cloud Engineer (Remote)](https://www.adzuna.com/details/5991694246?utm_medium=api&utm_source=632a28fd)
+  - Company: SynergisticIT | San Jose, Santa Clara County
+  - Career Switchers: for People Moving from Non-Tech TO Tech Domain Knowledge Is an Asset Until You Cannot Query It Teacher...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5977855439?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A6533D37ACA5FAA62BFEF2CB8A868B7509E95C0F)
-  - Company: Oracle | Bismarck, Burleigh County
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Cloud Test Engineer (Remote East Coast)](https://www.adzuna.com/details/5991126704?utm_medium=api&utm_source=632a28fd)
+  - Company: Avive | US
+  - About Avive: Avive Solutions, Inc. ( https://avive.life ) is a growth stage Automated External Defibrillator (AED) compa...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5977854742?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=E5FFB87C98466E1AF143089A2B5FE4A537965999)
-  - Company: Oracle | Urbanización El Vedado, San Juan
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Infrastructure Cloud Engineer (Local Remote) - NJ or CT](https://www.adzuna.com/details/5990973217?utm_medium=api&utm_source=632a28fd)
+  - Company: Arch Capital Group | Farmington, Hartford County
+  - With a company culture rooted in collaboration, expertise and innovation, we aim to promote progress and inspire our cli...
 
-- [REMOTE- Senior Platform Software Engineer- Oracle Health](https://www.adzuna.com/land/ad/5977854455?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=6754089589E217C8B65C0904D574EF269D1C6025)
-  - Company: Oracle | Mongmong, Mongmong-Toto-Maite
-  - Job Description Owns moderately complex components within platform services or SDKs; leads team-level improvements to in...
+- [Senior Cloud Linux Infrastructure Engineer - Google Cloud Platform](https://www.adzuna.com/details/5990067143?utm_medium=api&utm_source=632a28fd)
+  - Company: Involgix | US
+  - Senior Cloud Linux Infrastructure Engineer Remote Duties: We are seeking an experienced Senior Cloud Linux Infrastructur...
 
-- [Engineer III - Platform Data Engineer (Remote)](https://www.adzuna.com/details/5976254478?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | Tarrytown, Travis County
-  - USA - Remote, FL Full time R30175 As a global leader in cybersecurity, CrowdStrike protects the people, processes and te...
-
-- [Sr. Engineer - Platform Data Engineer (Remote)](https://www.adzuna.com/land/ad/5976136189?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=D2EEBB11693A20D187998D441AFEC1C51F863E00)
-  - Company: CrowdStrike | Grandview Heights, Franklin County
-  - USA - Remote Full time R30556 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. Engineer - Platform Data Engineer (Remote)](https://www.adzuna.com/land/ad/5976128195?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=411633B8F423928E870D8BC75FA0EC18F512D2F0)
-  - Company: CrowdStrike | Five Points, Wake County
-  - USA - Remote Full time R30556 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. Engineer - Platform Data Engineer (Remote)](https://www.adzuna.com/land/ad/5976124624?se=XNkXlCHw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=F23749B4DC6209CB57BF37C46EA4FF0AE87E2CAF)
-  - Company: CrowdStrike | Boston, Suffolk County
-  - USA - Remote Full time R30556 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+- [Cloud Data Engineer](https://www.adzuna.com/details/5990067131?utm_medium=api&utm_source=632a28fd)
+  - Company: Stefanini | Richmond, Richmond County
+  - Stefanini Group is hiring! Stefanini is looking for a Cloud Data Engineer for Remote. For quick Apply, please reach out ...
 
 - [Advisor AWS Cloud Engineer - 100% Remote](https://www.adzuna.com/details/5989980827?utm_medium=api&utm_source=632a28fd)
   - Company: Floga technologies | US
@@ -890,10 +846,6 @@ Total jobs (24h window): 593
 - [Cloud Security Engineer (Remote) - Northeast region](https://www.adzuna.com/details/5989978197?utm_medium=api&utm_source=632a28fd)
   - Company: GuidePoint Security | US
   - GuidePoint Security provides trusted cybersecurity expertise, solutions and services that help organizations make better...
-
-- [Technical Lead – Cloud Data EngineeringREMOTE](https://www.adzuna.com/details/5989977255?utm_medium=api&utm_source=632a28fd)
-  - Company: Protos IT | US
-  - title: Technical Lead – Cloud Data Engineering location/ remote: This is a fully remote, teleworking position with poten...
 
 - [Cloud Security Engineer Azure (100% Remote)](https://www.adzuna.com/details/5989971755?utm_medium=api&utm_source=632a28fd)
   - Company: New Millennium Consulting | US
@@ -923,25 +875,25 @@ Total jobs (24h window): 593
   - Company: Jobgether | US
   - This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is lo...
 
-- [Cloud Engineer](https://www.adzuna.com/details/5989375276?utm_medium=api&utm_source=632a28fd)
-  - Company: ARCTICOM LLC | Big Lake, Matanuska-Susitna
-  - About Arcticom, LLC Arcticom LLC provides network and systems administration, enterprise architecture and resource plann...
-
 - [Cloud Landing Zone Engineer - Remote (Atlanta)](https://www.adzuna.com/details/5989111256?utm_medium=api&utm_source=632a28fd)
   - Company: Jobgether | Atlanta, Fulton County
+  - This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is lo...
+
+- [Cloud Landing Zone Engineer - Remote (San Diego)](https://www.adzuna.com/details/5989073393?utm_medium=api&utm_source=632a28fd)
+  - Company: Jobgether | San Diego, San Diego County
   - This position is listed on behalf of a partner company, which manages all applications and next steps. Our partner is lo...
 
 - [Cloud Engineer](https://www.adzuna.com/details/5989019100?utm_medium=api&utm_source=632a28fd)
   - Company: Oliver James Associates | Washington, D.C., US
   - Cloud Engineer - (Remote Working, C2C or W2) Overview: Join one of the leading Health Insurance organizations in the US,...
 
-- [Cloud Native Engineer / Lead](https://www.adzuna.com/details/5989007217?utm_medium=api&utm_source=632a28fd)
-  - Company: Black Rock Groups | US
-  - Cloud Native Engineer / Lead Remote Required Skills Google Cloud Platform (GCP) Cloud Migration Kubernetes Infrastructur...
-
 - [Identity Cloud Security Engineer _ Red Hat SSO](https://www.adzuna.com/details/5989007207?utm_medium=api&utm_source=632a28fd)
   - Company: Acestack | US
   - Job Title: Identity Cloud Security Engineer _ Red Hat SSO Location: Remote Fulltime Job Description Senior Software Engi...
+
+- [Cloud Native Engineer / Lead](https://www.adzuna.com/details/5989007217?utm_medium=api&utm_source=632a28fd)
+  - Company: Black Rock Groups | US
+  - Cloud Native Engineer / Lead Remote Required Skills Google Cloud Platform (GCP) Cloud Migration Kubernetes Infrastructur...
 
 - [OpenShift / Cloud Engineer](https://www.adzuna.com/details/5989003863?utm_medium=api&utm_source=632a28fd)
   - Company: VDart Inc | US
@@ -951,35 +903,27 @@ Total jobs (24h window): 593
   - Company: Vinsys Information Technology Inc | Santa Fe, Santa Fe County
   - We are seeking an experienced Senior Azure DevSecOps/Cloud Security Engineer . Pl. go through the below description and ...
 
-- [Cloud DevSecOps Engineer III](https://www.adzuna.com/details/5988786844?utm_medium=api&utm_source=632a28fd)
-  - Company: Pinnacle Technical Resources | Birmingham, Jefferson County
-  - Position: Cloud DevSecOps Engineer III Location: Remote (EST and CST) Duration: Contract Job ID: 181500 Pay Range: $60-7...
-
-- [Entry Level Java Developer / AWS Cloud Engineer (Remote)](https://www.adzuna.com/details/5988759453?utm_medium=api&utm_source=632a28fd)
-  - Company: SynergisticIT | San Jose, Santa Clara County
-  - Career Switchers: for People Moving from Non-Tech TO Tech Domain Knowledge Is an Asset Until You Cannot Query It Teacher...
-
 - [Cloud-Native Test Automation Engineer](https://www.adzuna.com/details/5988172406?utm_medium=api&utm_source=632a28fd)
   - Company: Bright Vision Technologies | Eagle Rock, Bonneville County
   - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
 
-- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880359?se=nkcglSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=86A016051F43D17B6CC4A5B39E1593540DBE8F2F)
+- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880359?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=86A016051F43D17B6CC4A5B39E1593540DBE8F2F)
   - Company: Pegasystems | San Diego, San Diego County
   - Associate Engineer, Pega Operations Center Job Category: Engineering & Cloud Location: US - California - Remote Meet Our...
 
-- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880355?se=nkcglSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=EB25F763DC9D2170F69B24FAD87B3B49BE2825D5)
+- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880355?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=EB25F763DC9D2170F69B24FAD87B3B49BE2825D5)
   - Company: Pegasystems | Holiday, Orange County
   - Associate Engineer, Pega Operations Center Job Category: Engineering & Cloud Location: US - California - Remote Meet Our...
 
-- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880358?se=nkcglSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B58DAEAB45772BF75B22641727C705448237A861)
+- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880358?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B58DAEAB45772BF75B22641727C705448237A861)
   - Company: Pegasystems | Sacramento, Sacramento County
   - Associate Engineer, Pega Operations Center Job Category: Engineering & Cloud Location: US - California - Remote Meet Our...
 
-- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880360?se=nkcglSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=8FCCBE398227B6F9E163481D0F5504A428BC3884)
+- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880360?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=8FCCBE398227B6F9E163481D0F5504A428BC3884)
   - Company: Pegasystems | Pico Heights, Los Angeles County
   - Associate Engineer, Pega Operations Center Job Category: Engineering & Cloud Location: US - California - Remote Meet Our...
 
-- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880363?se=nkcglSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=F73C4D13127975A0A88803F3480A475951569D83)
+- [Associate Engineer, Pega Operations Center](https://www.adzuna.com/land/ad/5987880363?se=xJqibbDx8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=F73C4D13127975A0A88803F3480A475951569D83)
   - Company: Pegasystems | SoMa, San Francisco
   - Associate Engineer, Pega Operations Center Job Category: Engineering & Cloud Location: US - California - Remote Meet Our...
 
@@ -1011,7 +955,7 @@ Total jobs (24h window): 593
   - Company: Valsoft Corporation | US
   - Alliance Enterprises is hiring a Cloud Engineer to build and operate the Microsoft Azure Government environments where w...
 
-- [AI Application Engineer (Google Cloud) - Remote](https://www.adzuna.com/land/ad/5986192254?se=nkcglSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=321CE521B4BCE14980DC1E609382FFF3DE015679)
+- [AI Application Engineer (Google Cloud) - Remote](https://www.adzuna.com/land/ad/5986192254?se=SE0ycLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=321CE521B4BCE14980DC1E609382FFF3DE015679)
   - Company: ManpowerGroup | South San Francisco, San Mateo County
   - Position Summary We are seeking an experienced Artificial Intelligence Application Engineer to support the development, ...
 
@@ -1043,10 +987,6 @@ Total jobs (24h window): 593
   - Company: CLOUDSCOUTS SOFTWARE SOLUTIONS LLC | Frisco, Collin County
   - Cloud Data Engineer 100% Remote Contract: Goes until 6/30 anticipated to renew each fiscal year Hours : 37.5hrs a week (...
 
-- [Microsoft 365 Cloud & Endpoint Management Engineer (Ref : 1135116)](https://www.adzuna.com/details/5984415535?utm_medium=api&utm_source=632a28fd)
-  - Company: Estrada Consultingorporated | Sacramento, Sacramento County
-  - Microsoft 365 Cloud and Endpoint Management Engineer Location: Remote Position Overview Estrada Consulting, Inc. (ECI) i...
-
 - [VMware Cloud Engineer](https://www.adzuna.com/details/5983532776?utm_medium=api&utm_source=632a28fd)
   - Company: Bright Vision Technologies | Cleveland, Cuyahoga County
   - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
@@ -1059,27 +999,7 @@ Total jobs (24h window): 593
   - Company: Genworth Financial | Richmond, Richmond County
   - At Genworth, we empower families to navigate the aging journey with confidence. We are compassionate, experienced allies...
 
-- [Cloud AI Application Administrator](https://www.adzuna.com/details/5980294274?utm_medium=api&utm_source=632a28fd)
-  - Company: Openkyber | Atlanta, Fulton County
-  - AI Optimization & Cloud Engineer Location: Remote Required Experience: 10 years Overview: Build core mathematical optimi...
-
-- [Senior AI/ML Engineer, Cloud & Agentic Systems](https://www.adzuna.com/details/5979040225?utm_medium=api&utm_source=632a28fd)
-  - Company: American IT Systems | US
-  - Job Title: Senior AI/ML Engineer, Cloud & Agentic Systems Location: Remote Salary: $150k The pay range for this role is ...
-
-- [Defender for Cloud Engineer](https://www.adzuna.com/details/5979039789?utm_medium=api&utm_source=632a28fd)
-  - Company: Openkyber | Atlanta, Fulton County
-  - Job Title: Defender for Cloud Engineer Location: 100% Remote (Preferred TX candidates) Visa: Any - C2C Interview Process...
-
-- [Prisma Cloud Engineer](https://www.adzuna.com/details/5979039739?utm_medium=api&utm_source=632a28fd)
-  - Company: Openkyber | Atlanta, Fulton County
-  - Title: Lead Cloud Engineer Work Location: Orlando, FL - Remote Must Have (Non-Negotiable) We are looking for a Lead Clou...
-
-- [Junior Cloud Engineer (Remote)](https://www.adzuna.com/land/ad/5978906072?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=217AF17B64A18D2269AD1872ADE107BE3AA967FA)
-  - Company: Workada | Atlanta, Fulton County
-  - Job Description Remote | Contract | Cloud Infrastructure \n Get paid to record about an hour of the real work you alread...
-
-- [Cloud Software Engineer (REMOTE)](https://www.adzuna.com/land/ad/5978329195?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=2DD4EFEE202FE8723736A0ECDB847AFB128D38A0)
+- [Cloud Software Engineer (REMOTE)](https://www.adzuna.com/land/ad/5978329195?se=SE0ycLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=2DD4EFEE202FE8723736A0ECDB847AFB128D38A0)
   - Company: Koniag Government Services | Washington, D.C., US
   - Applications for this position will be accepted through December 14, 2026. Tuknik Government Services, LLC a Koniag Gove...
 
@@ -1115,7 +1035,11 @@ Total jobs (24h window): 593
   - Company: Temporal Technologies | San Francisco, California
   - Summary The Cloud Capacity team plays a critical role in ensuring the Temporal Cloud is scalable, efficient, and reliabl...
 
-- [Sr. Cloud Software Engineer - Remote](https://www.adzuna.com/land/ad/5974117339?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=AE054B685314007D5154325D7BB8D13987C2DE30)
+- [Contract Discovery Paralegal](https://www.adzuna.com/details/5976950535?utm_medium=api&utm_source=632a28fd)
+  - Company: Jobot | Textile Finance, Los Angeles County
+  - Tech Unicorn / Engineering Manager with strong data engineering & cloud experience / 100% remote This Jobot Job is hoste...
+
+- [Sr. Cloud Software Engineer - Remote](https://www.adzuna.com/land/ad/5974117339?se=SE0ycLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=AE054B685314007D5154325D7BB8D13987C2DE30)
   - Company: UnitedHealth Group | Eden Prairie, Hennepin County
   - Requisition number: 2402922 Job category: Technology Optum Tech is a global leader in health care innovation. Our teams ...
 
@@ -1123,13 +1047,9 @@ Total jobs (24h window): 593
   - Company: Reliable Software Resources | US
   - Role : : Sr Incident Response Engineer (Cloud & SIEM) Location :: Remote with Travel Duration : Long Term Job Descriptio...
 
-- [Forward Deployed Engineer - Google Cloud Platform (GCP) - Remote](https://www.adzuna.com/land/ad/5972944439?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=5EED48198BCF00AC6ADB600771CB6B4535FA12B0)
+- [Forward Deployed Engineer - Google Cloud Platform (GCP) - Remote](https://www.adzuna.com/land/ad/5972944439?se=SE0ycLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5EED48198BCF00AC6ADB600771CB6B4535FA12B0)
   - Company: UnitedHealth Group | Eden Prairie, Hennepin County
   - Requisition number: 2402266 Job category: OptumInsight Consulting Optum Insight is improving the flow of health data and...
-
-- [Senior Cloud Data Engineer - Remote](https://www.adzuna.com/land/ad/5972944343?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=5140FA83F5DA4A44770BA28BBFFCFAE9AC8A538D)
-  - Company: UnitedHealth Group | Eden Prairie, Hennepin County
-  - Requisition number: 2383492 Job category: OptumInsight Consulting Optum Insight is improving the flow of health data and...
 
 - [Senior API Cloud Platform Engineer](https://www.adzuna.com/details/5971786267?utm_medium=api&utm_source=632a28fd)
   - Company: Veterans EZ Info, Inc | US
@@ -1155,7 +1075,7 @@ Total jobs (24h window): 593
   - Company: DELTASOFT SOLUTIONS LLC | Tenderloin, San Francisco
   - Benefits: 401(k) 401(k) matching Bonus based on performance Senior Cloud Engineer – Ransomware Protection (Azure)—Remote...
 
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5963072898?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=3AD911F63054E208DD7D364B4C854D5A07516C32)
+- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5963072898?se=SE0ycLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=3AD911F63054E208DD7D364B4C854D5A07516C32)
   - Company: CrowdStrike | Sacramento, Sacramento County
   - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1167,29 +1087,9 @@ Total jobs (24h window): 593
   - Company: Exl Neo Technologies | US
   - Job Title: Customer Success Engineer (CSE) - Prisma Cloud Project Location: Remote Job Summary We are seeking a hands-on...
 
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961648714?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=CFEDCBD76BC00AE32FCAA613557D484C6AE6F31A)
-  - Company: CrowdStrike | Ny State Campus, Albany County
-  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961643735?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=5FADE5181B578FE174F291152125079FFC17F548)
-  - Company: CrowdStrike | Grandview Heights, Franklin County
-  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/details/5961643112?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | Springfield, Sangamon County
-  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961636852?se=Lo40liHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=D9010F3C078206C7524A901E34F74DEF6BA69032)
-  - Company: CrowdStrike | Five Points, Wake County
-  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
 - [Sr Microsoft Windows Server & Hyper-V Infrastructure Engineer](https://www.adzuna.com/details/5989975322?utm_medium=api&utm_source=632a28fd)
   - Company: Tranzeal, Inc. | US
   - Hi Everyone, One of my Direct client is Hiring Sr Microsoft Windows Server & Hyper-V Infrastructure Engineer - Remote Po...
-
-- [Data Center Technician](https://www.adzuna.com/land/ad/5988917336?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=395DFFACCB8B0F14BF29B50B96A016DF8A8B7BBE)
-  - Company: eJAmerica | Tontitown, Washington County
-  - Job Description Job Description Job title: Datacenter Technician. Location: Springdale, AR. Working Schedule : Monday th...
 
 - [Senior Network Infrastructure Operations & Security Engineer - Remote (San Francisco Bay Area)](https://www.adzuna.com/details/5987536561?utm_medium=api&utm_source=632a28fd)
   - Company: Jobgether | US
@@ -1215,35 +1115,27 @@ Total jobs (24h window): 593
   - Company: Bright Vision Technologies | Jacksonville, Duval County
   - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
 
-- [Senior Infrastructure Automation Engineer](https://www.adzuna.com/land/ad/5980748186?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=4B8B67D0BD9F24135BD90130E7847CD7817C0161)
+- [Senior Infrastructure Automation Engineer](https://www.adzuna.com/land/ad/5980748186?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=4B8B67D0BD9F24135BD90130E7847CD7817C0161)
   - Company: System One | Washington, D.C., US
   - Senior Infrastructure Automation Engineer Remote 12 month contract Federal End Customer - US Citizenship required Must b...
-
-- [Senior Systems Engineer](https://www.adzuna.com/details/5980238294?utm_medium=api&utm_source=632a28fd)
-  - Company: Apex Systems | Charlottesville, Virginia
-  - Senior Systems Engineer Job: 3056505 Job Description: Sr Infrastructure Engineer - Remote (EST Time Zone) If interested,...
-
-- [IT Support Specialist](https://www.adzuna.com/details/5980198097?utm_medium=api&utm_source=632a28fd)
-  - Company: SHP | Santa Barbara, Santa Barbara County
-  - About SHP Strategic Healthcare Programs (SHP) is a leader in analytics and performance management solutions for the post...
 
 - [Policy Governance Engineer (AI & Infrastructure)](https://www.adzuna.com/details/5979795833?utm_medium=api&utm_source=632a28fd)
   - Company: Software AG | Bellevue, King County
   - Software AG helps companies to manage and optimize their operations, infrastructure and technology with products that si...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979716916?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=C6094494D4D355CDE650E8F109C1014CDDB0ABA3)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979716916?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=C6094494D4D355CDE650E8F109C1014CDDB0ABA3)
   - Company: GovCIO | Ny State Campus, Albany County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979710634?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=A2A8F6FE5B5088134D9944769979E377AF72F84B)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979710634?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A2A8F6FE5B5088134D9944769979E377AF72F84B)
   - Company: GovCIO | Grandview Heights, Franklin County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979708194?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=74A59CFF03E743E4FBCA0603D33E3F9E86EDE082)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979708194?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=74A59CFF03E743E4FBCA0603D33E3F9E86EDE082)
   - Company: GovCIO | Five Points, Wake County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979706476?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=65787FE93C02E6E826FA082642EBA16DB3796C0B)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979706476?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=65787FE93C02E6E826FA082642EBA16DB3796C0B)
   - Company: GovCIO | Atlanta, Fulton County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
@@ -1251,31 +1143,31 @@ Total jobs (24h window): 593
   - Company: GovCIO | Springfield, Sangamon County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979690497?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=6591DF0024DEA95FE901683A2BE0A00559F79055)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979690497?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=6591DF0024DEA95FE901683A2BE0A00559F79055)
   - Company: GovCIO | Nashville, Davidson County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979689573?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=3E3BC6ED892290B8C6955947F3EC72CB610C85EE)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979689573?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=3E3BC6ED892290B8C6955947F3EC72CB610C85EE)
   - Company: GovCIO | Lansing, Ingham County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979685308?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=838F3CD938E0038D971882C21026572DEE26C0AD)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979685308?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=838F3CD938E0038D971882C21026572DEE26C0AD)
   - Company: GovCIO | Cedar, Cole County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979684222?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=BB622F3AE45E5CAA1DDD00A4782651785706D873)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979684222?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=BB622F3AE45E5CAA1DDD00A4782651785706D873)
   - Company: GovCIO | Uptown, Marion County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979683250?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=21E9209414021B3AEE6147FEB7A8D25182282E10)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979683250?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=21E9209414021B3AEE6147FEB7A8D25182282E10)
   - Company: GovCIO | Tumwater, Thurston County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979680787?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=7DF1514DBC0AF3FEC03CFB2A130D234C90168AC0)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979680787?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=7DF1514DBC0AF3FEC03CFB2A130D234C90168AC0)
   - Company: GovCIO | Boston, Suffolk County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979676808?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=02CCB1C8E8AE107F92E14C89E8A34AFB807C50E3)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979676808?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=02CCB1C8E8AE107F92E14C89E8A34AFB807C50E3)
   - Company: GovCIO | Trenton, Mercer County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
@@ -1287,95 +1179,95 @@ Total jobs (24h window): 593
   - Company: GovCIO | Tallahassee, Leon County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979668585?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=C1AE1C1BBB7CC6F3A1730F5B487AB78668E3C854)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979668585?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=C1AE1C1BBB7CC6F3A1730F5B487AB78668E3C854)
   - Company: GovCIO | Saint Paul, Ramsey County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979667831?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=6D97ADA7DEDE40DAA32E18B4B192553E60A49F3E)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979667831?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=6D97ADA7DEDE40DAA32E18B4B192553E60A49F3E)
   - Company: GovCIO | Edgewood, Richland County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979666098?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=7023B441BC811CC35E2E180DCA9E1010E3B70C28)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979666098?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=7023B441BC811CC35E2E180DCA9E1010E3B70C28)
   - Company: GovCIO | Jackson, Hinds County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979665545?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=017591EEFB0DD119FC4BDCAE11D1A74217622ABD)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979665545?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=017591EEFB0DD119FC4BDCAE11D1A74217622ABD)
   - Company: GovCIO | Madison, Dane County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979665531?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B4C5109CADFC1BB9B44EC6D1F43E79CF8A565877)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979665531?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=B4C5109CADFC1BB9B44EC6D1F43E79CF8A565877)
   - Company: GovCIO | Annapolis, Anne Arundel County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979663406?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=34701966F766AB5E07D61BD680104DC0D31147F4)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979663406?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=34701966F766AB5E07D61BD680104DC0D31147F4)
   - Company: GovCIO | Oklahoma City, Oklahoma County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979659381?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=D38737F02998FCF6560BBC877618791037E6300A)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979659381?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=D38737F02998FCF6560BBC877618791037E6300A)
   - Company: GovCIO | Frankfort, Franklin County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979657232?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=1A38EF6D0318838BF7615AE6B028F060835BA364)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979657232?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=1A38EF6D0318838BF7615AE6B028F060835BA364)
   - Company: GovCIO | Salem, Marion County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979655540?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=DFC5F5F7938C78A75643E6BD2C1D636220370441)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979655540?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=DFC5F5F7938C78A75643E6BD2C1D636220370441)
   - Company: GovCIO | Chisolm, Montgomery County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979649850?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=FF0848877AF7A583DFFBD26F3EB02E8C4A566313)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979649850?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=FF0848877AF7A583DFFBD26F3EB02E8C4A566313)
   - Company: GovCIO | Topeka, Shawnee County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979649129?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=AE70D7AF868EFD8599726D2DC6CD50E1F89A7760)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979649129?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=AE70D7AF868EFD8599726D2DC6CD50E1F89A7760)
   - Company: GovCIO | Des Moines, Polk County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979644731?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=49B4F7FB0E427433E1E677980850F2A89BC8FE0B)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979644731?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=49B4F7FB0E427433E1E677980850F2A89BC8FE0B)
   - Company: GovCIO | Phoenix, Maricopa County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979639478?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=DCFC535AF6A7E5F03D34A0230728E2E2550473EA)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979639478?se=dO6Jc7Dx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=DCFC535AF6A7E5F03D34A0230728E2E2550473EA)
   - Company: GovCIO | Talcott Village, Hartford County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979639287?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=EF85552935CA97B8666EFE62DEE17FAE33F722FC)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979639287?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=EF85552935CA97B8666EFE62DEE17FAE33F722FC)
   - Company: GovCIO | Cammack Village, Pulaski County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979637660?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=D48E8549A754892D6283451568FAF1C7E6420ACF)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979637660?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=D48E8549A754892D6283451568FAF1C7E6420ACF)
   - Company: GovCIO | Bonnie, Utah County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979636867?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=B4E67E18F351438BAD4DBCD3999200FCF947F72B)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979636867?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=B4E67E18F351438BAD4DBCD3999200FCF947F72B)
   - Company: GovCIO | Charleston, Kanawha County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979632855?se=eF9jlyHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=AB6ED2778B1D04B84FDF86837A9FA280CCA5D24D)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979632855?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=AB6ED2778B1D04B84FDF86837A9FA280CCA5D24D)
   - Company: GovCIO | State House, Lancaster County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979630777?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=BAF356D36F23640FDCF44F3444EB6137A505C687)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979630777?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=BAF356D36F23640FDCF44F3444EB6137A505C687)
   - Company: GovCIO | Boise, Ada County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979626878?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=51CF72F786B7BE47C9DDBE75DB9451B85F3A9BC0)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979626878?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=51CF72F786B7BE47C9DDBE75DB9451B85F3A9BC0)
   - Company: GovCIO | La Cienga, Santa Fe County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979625564?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=5D76B72E3E81FEDF3B5FD1B634737CC5FB9E588A)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979625564?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=5D76B72E3E81FEDF3B5FD1B634737CC5FB9E588A)
   - Company: GovCIO | Carson Mall, Carson City
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979624447?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=BB43579FB2D9EF312913F7A05C57F10526C25D7A)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979624447?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=BB43579FB2D9EF312913F7A05C57F10526C25D7A)
   - Company: GovCIO | Washington, D.C., US
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979619924?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=ECDA5E2696E1DD28AA5AAE274D3F3E2DEC6A2239)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979619924?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=ECDA5E2696E1DD28AA5AAE274D3F3E2DEC6A2239)
   - Company: GovCIO | Glendale, Denver
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979598393?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=F19663AA2E43687029AC2522CD2F5A8A7D0F8A5F)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979598393?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=F19663AA2E43687029AC2522CD2F5A8A7D0F8A5F)
   - Company: GovCIO | Sacramento, Sacramento County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
@@ -1387,27 +1279,27 @@ Total jobs (24h window): 593
   - Company: Software AG | Bellevue, King County
   - Software AG helps companies to manage and optimize their operations, infrastructure and technology with products that si...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979209264?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=8FFEA4E28846CCF0DA906154DB299AD675808219)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979209264?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=8FFEA4E28846CCF0DA906154DB299AD675808219)
   - Company: GovCIO | Montpelier, Washington County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098867?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=BBBF3354B10051DDB4E0382B35B74A0F2036E4A2)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098867?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=BBBF3354B10051DDB4E0382B35B74A0F2036E4A2)
   - Company: GovCIO | Pierre, Hughes County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098603?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=A84AF3768EC5257BBA9ECB75901D5BC115CFF19F)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098603?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A84AF3768EC5257BBA9ECB75901D5BC115CFF19F)
   - Company: GovCIO | Bismarck, Burleigh County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098487?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=4DED9D896B4CA746D377DF8FB56D71A4193E58E3)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098487?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=4DED9D896B4CA746D377DF8FB56D71A4193E58E3)
   - Company: GovCIO | Providence, Providence County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098374?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=A676B9BB39337A40FACCDEF7BCD9F6B75D26AB2E)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098374?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A676B9BB39337A40FACCDEF7BCD9F6B75D26AB2E)
   - Company: GovCIO | Archer, Laramie County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098103?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=FAFE098B85B40D3221E11145A1E27DBEF21F9B6E)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979098103?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=FAFE098B85B40D3221E11145A1E27DBEF21F9B6E)
   - Company: GovCIO | Wyoming, Kent County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
@@ -1415,15 +1307,15 @@ Total jobs (24h window): 593
   - Company: GovCIO | Douglas, Juneau
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979090050?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=1C97C20C45D1EE32F7AA62745C4DD38A6E1412F2)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979090050?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=1C97C20C45D1EE32F7AA62745C4DD38A6E1412F2)
   - Company: GovCIO | Augusta, Kennebec County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979047901?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=C795B1897DA056A21AB30154BE8290F28376FA2F)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979047901?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=C795B1897DA056A21AB30154BE8290F28376FA2F)
   - Company: GovCIO | Wake Island, Honolulu
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979047629?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=69AC08C24DDBA3C25F0EBEDFBCE878436B2C3467)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5979047629?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=69AC08C24DDBA3C25F0EBEDFBCE878436B2C3467)
   - Company: GovCIO | Helena, Lewis and Clark County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
@@ -1431,7 +1323,7 @@ Total jobs (24h window): 593
   - Company: GovCIO | Tarrytown, Travis County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
-- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5978621240?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=9B0565C54816C16612AEA9E94B33D0A1CCB4D196)
+- [Windows and Linux Systems Engineer](https://www.adzuna.com/land/ad/5978621240?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=9B0565C54816C16612AEA9E94B33D0A1CCB4D196)
   - Company: GovCIO | Concord, Merrimack County
   - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
 
@@ -1447,10 +1339,6 @@ Total jobs (24h window): 593
   - Company: Vaco LLC | Addison, Dallas
   - Azure Infrastructure Engineer DETAILS Location: Remote Position Type: 6M C2H Hourly / Salary: to $120K (based on experie...
 
-- [Infrastructure Engineer](https://www.adzuna.com/details/5976477874?utm_medium=api&utm_source=632a28fd)
-  - Company: Beacon Hill | Preble, Brown County
-  - Infrastructure Engineer Location: Mostly Remote - Some Onsite Travel Required Employment Type: FTE Work Arrangement: Can...
-
 - [Endpoint Systems Engineer](https://www.adzuna.com/details/5975599365?utm_medium=api&utm_source=632a28fd)
   - Company: Cherokee Federal | Pimmit, Fairfax County
   - Job Description Endpoint Systems Engineer A government contract requires that this position be restricted to provide doc...
@@ -1463,11 +1351,11 @@ Total jobs (24h window): 593
   - Company: Cherokee Federal | Mc Lean, Fairfax County
   - Description Endpoint Systems Engineer A government contract requires that this position be restricted to U.S. citizens o...
 
-- [Level 2 Desktop Technician](https://www.adzuna.com/land/ad/5972893747?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=EF1518F1AB2D0C5716A89ECEA39A0DDCE9E51F99)
+- [Level 2 Desktop Technician](https://www.adzuna.com/land/ad/5972893747?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=EF1518F1AB2D0C5716A89ECEA39A0DDCE9E51F99)
   - Company: CompuCom | Lathrup Village, Oakland County
   - At CompucomStaffing (https://www1.jobdiva.com/portal/?a=xpjdnwd96pfzndejt5orrp7btv1uj90471yr05agwnk9h3kdkxgy44xuptw0m44x...
 
-- [Level 2 Desktop Technician](https://www.adzuna.com/land/ad/5972891080?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=F4D6E99F7F6C3D8EFC7F0840D4CC3F09D0951BDE)
+- [Level 2 Desktop Technician](https://www.adzuna.com/land/ad/5972891080?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=F4D6E99F7F6C3D8EFC7F0840D4CC3F09D0951BDE)
   - Company: CompuCom | Wilsonville, Clackamas County
   - At CompucomStaffing (https://www1.jobdiva.com/portal/?a=xpjdnwd96pfzndejt5orrp7btv1uj90471yr05agwnk9h3kdkxgy44xuptw0m44x...
 
@@ -1475,12 +1363,12 @@ Total jobs (24h window): 593
   - Company: CompuCom | Fort Bliss, El Paso County
   - At CompucomStaffing (https://www1.jobdiva.com/portal/?a=xpjdnwd96pfzndejt5orrp7btv1uj90471yr05agwnk9h3kdkxgy44xuptw0m44x...
 
-- [Remote Water/Wastewater Engineer](https://www.adzuna.com/details/5969757682?utm_medium=api&utm_source=632a28fd)
-  - Company: LVI Associates | US
-  - Senior Water & Environmental Infrastructure Engineer (Remote) A multidisciplinary engineering consultancy is seeking a s...
-
 - [Remote Water/Wastewater Engineer](https://www.adzuna.com/details/5969757678?utm_medium=api&utm_source=632a28fd)
   - Company: LVI Associates | Pennsylvania, US
+  - Senior Water & Environmental Infrastructure Engineer (Remote) A multidisciplinary engineering consultancy is seeking a s...
+
+- [Remote Water/Wastewater Engineer](https://www.adzuna.com/details/5969757682?utm_medium=api&utm_source=632a28fd)
+  - Company: LVI Associates | US
   - Senior Water & Environmental Infrastructure Engineer (Remote) A multidisciplinary engineering consultancy is seeking a s...
 
 - [Infrastructure Engineer](https://www.adzuna.com/details/5969538980?utm_medium=api&utm_source=632a28fd)
@@ -1499,11 +1387,11 @@ Total jobs (24h window): 593
   - Company: Weekday AI | US
   - This role is for one of our clients Compensation: $90 - $120 per hour Location: Remote Job Overview We are seeking an ex...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963168726?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=6312AF9A0D36CDF73B40BEDECCDB21D0C6F68BBD)
+- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963168726?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=6312AF9A0D36CDF73B40BEDECCDB21D0C6F68BBD)
   - Company: CrowdStrike | Ny State Campus, Albany County
   - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963167005?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=13F06DBE275D2D574E64F2A3E964E245E26E8CF1)
+- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963167005?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=13F06DBE275D2D574E64F2A3E964E245E26E8CF1)
   - Company: CrowdStrike | Grandview Heights, Franklin County
   - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1511,29 +1399,29 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | Springfield, Sangamon County
   - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963146317?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=A23C9958A36FD218E9FE8E0BBB23A88048C4FF07)
+- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963146317?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=A23C9958A36FD218E9FE8E0BBB23A88048C4FF07)
   - Company: CrowdStrike | Five Points, Wake County
   - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963146195?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=B187BE2402FE17822D54813BE55892B6EA5442EE)
+- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963146195?se=YHl6dbDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=B187BE2402FE17822D54813BE55892B6EA5442EE)
   - Company: CrowdStrike | Boston, Suffolk County
   - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963142135?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=F98142E3B1C6867DBB0390E78A42CB5D7401AD7E)
-  - Company: CrowdStrike | Tumwater, Thurston County
-  - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+- [Senior DevSecOps Engineer (Copado) - Remote USA](https://www.adzuna.com/details/5992326388?utm_medium=api&utm_source=632a28fd)
+  - Company: ICF | Reston, Fairfax County
+  - Description ICF is a mission-driven company filled with people who care deeply about improving the lives of others and m...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963140681?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=1B23D5E73071CF02F60FC514C061E8AF7ADBB343)
-  - Company: CrowdStrike | Cedar, Cole County
-  - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+- [Senior DevSecOps Engineer (Copado) - Remote USA](https://www.adzuna.com/details/5992155092?utm_medium=api&utm_source=632a28fd)
+  - Company: ICF | Reston, Fairfax County
+  - ICF is a mission-driven company filled with people who care deeply about improving the lives of others and making the wo...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963140584?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=D432ADF7084A08B35D95D31B5BD3EE7D72B9038B)
-  - Company: CrowdStrike | Uptown, Marion County
-  - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+- [Cloud Engineer (Cloud Engineer 4) 31353](https://www.adzuna.com/details/5991068912?utm_medium=api&utm_source=632a28fd)
+  - Company: Huntington Ingalls Industries | Fairfax, Fairfax County
+  - Requisition Number: 31353 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: ...
 
-- [Full Stack Engineer II - Infrastructure Team (Remote)](https://www.adzuna.com/land/ad/5963140156?se=6uyZmCHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=88EFFB272F11F2C70975D02B304ED385B66A8524)
-  - Company: CrowdStrike | Trenton, Mercer County
-  - USA - Remote Full time R30380 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+- [Junior DevSecOps Engineer — Federal Programs](https://www.adzuna.com/details/5990695631?utm_medium=api&utm_source=632a28fd)
+  - Company: RapidFort | US
+  - Junior DevSecOps Engineer — Federal Programs Full-Time | Remote — United States Preferred qualifications Active U.S. sec...
 
 - [DevSecOps Engineer](https://www.adzuna.com/details/5989980794?utm_medium=api&utm_source=632a28fd)
   - Company: IMR Soft LLC | US
@@ -1564,7 +1452,7 @@ Total jobs (24h window): 593
   - Syms Strategic Group (SSG) is seeking a talented Senior Development, Security, and Operations (DevSecOps) Engineer (CPAC...
 
 - [DevSecOps and Security Engineer Senior](https://www.adzuna.com/details/5987222442?utm_medium=api&utm_source=632a28fd)
-  - Company: My3Tech | US
+  - Company: my3tech | US
   - Position: DevSecOps and Security Engineer Senior Location: Remote (Occasional travel to New Mexico if needed) Duration: ...
 
 - [Senior DevSecOps Engineer](https://www.adzuna.com/details/5986741527?utm_medium=api&utm_source=632a28fd)
@@ -1651,7 +1539,7 @@ Total jobs (24h window): 593
   - Company: Syms Strategic Group, LLC  | Clearwater, Pinellas County
   - Syms Strategic Group (SSG) is seeking a talented Senior Development, Security, and Operations (DevSecOps) Engineer (CPAC...
 
-- [Remote Secret Cloud/DevSecOps Platform Engineer](https://www.adzuna.com/land/ad/5986274376?se=LHuRmSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=53B2B6344C162C99A374484029E4775FBE7C381B)
+- [Remote Secret Cloud/DevSecOps Platform Engineer](https://www.adzuna.com/land/ad/5986274376?se=HGCxeLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=53B2B6344C162C99A374484029E4775FBE7C381B)
   - Company: Insight Global | Laurel Park, Harrison County
   - Job Description Insight Global is seeking a Cloud/DevSecOps Platform Engineer to support the modernization, automation, ...
 
@@ -1667,10 +1555,6 @@ Total jobs (24h window): 593
   - Company: Acro Service Corp. | US
   - Senior DevSecOps and Security Engineer Remote within the U.S. | 11-month full-time contract | 1 opening Anticipated star...
 
-- [DevSecOps Engineer (Remote)](https://www.adzuna.com/details/5978758390?utm_medium=api&utm_source=632a28fd)
-  - Company: Kforce Technology Staffing | Birmingham, Jefferson County
-  - RESPONSIBILITIES: Kforce has a client that is seeking a DevSecOps Engineer in Birmingham, AL. Summary: We are seeking a ...
-
 - [DevSecOps Engineer](https://www.adzuna.com/details/5976378494?utm_medium=api&utm_source=632a28fd)
   - Company: Hexaware Technologies, Inc | US
   - Position: DevSecOps Engineer 100% Remote Hiring: W2 Contract As a DevSecOps Engineer you will design, build, and operate...
@@ -1683,7 +1567,7 @@ Total jobs (24h window): 593
   - Company: Irvine Technology Corporation  | US
   - Senior DevSecOps Engineer Our client is looking for a hands-on Senior DevSecOps Engineer who writes production code and ...
 
-- [Senior DevSecOps Engineer / Clearance Required / Remote](https://www.adzuna.com/land/ad/5972929265?se=LHuRmSHw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=6BCB905C2E349A1AD2D3022F67DF759D08E921F2)
+- [Senior DevSecOps Engineer / Clearance Required / Remote](https://www.adzuna.com/land/ad/5972929265?se=HGCxeLDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=6BCB905C2E349A1AD2D3022F67DF759D08E921F2)
   - Company: Kelly Services | Phoenix, Maricopa County
   - $175000 - $195000 A technology solutions company supporting mission-critical Department of Defense (DoD) programs is loo...
 
@@ -1710,14 +1594,6 @@ Total jobs (24h window): 593
 - [Cloud Engineer (Cloud Engineer 3) 30895](https://www.adzuna.com/details/5955597852?utm_medium=api&utm_source=632a28fd)
   - Company: Huntington Ingalls Industries | Fairfax, Fairfax County
   - Requisition Number: 30895 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: ...
-
-- [Senior DevSecOps Engineer (Azure Experience) - Remote (USA)](https://www.adzuna.com/details/5954953276?utm_medium=api&utm_source=632a28fd)
-  - Company: Echelon Risk + Cyber | Washington, Washington, D.C.
-  - About us: At Echelon Risk  Cyber, we believe in defending basic human rights to security and privacy. We are seeking a S...
-
-- [Senior DevSecOps /Security Compliance Engineer](https://www.adzuna.com/details/5952990167?utm_medium=api&utm_source=632a28fd)
-  - Company: Sprezzatura Management Consulting | US
-  - Position Title: Senior DevSecOps/Security Compliance Engineer Location: Remote (In the U.S) Other Considerations: U.S. C...
 
 - [IT Security Specialist](https://www.adzuna.com/details/5952769779?utm_medium=api&utm_source=632a28fd)
   - Company: The Step2 Company | Streetsboro, Portage County
@@ -1755,6 +1631,14 @@ Total jobs (24h window): 593
   - Company: Apex Systems | Hoover, Jefferson County
   - Job: 3046604 Job Description: Cloud DevSecOps Engineer Location: Hoover, Alabama (Remote) Role Overview The Cloud DevSec...
 
+- [DevOps Engineer III](https://www.adzuna.com/details/5991715711?utm_medium=api&utm_source=632a28fd)
+  - Company: Pinnacle Technical Resources | Queen Anne, King County
+  - Job Title: Devops/ SRE Engineer (AI/ML) Location: Seattle, WA (Remote) Duration: 12 months Job Id: 171076 Job Descriptio...
+
+- [Monitoring/SRE Engineer (REMOTE)](https://www.adzuna.com/land/ad/5991124456?se=eieDfLDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=549F51961975DCE2C342E59B4272E298D9E7F930)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Koniag IT Systems, LLC, a Koniag Government Services company , is seeking a Monitoring / SRE Engineer to support KITS an...
+
 - [Cloud Operations Engineer/ SRE (AWS support)](https://www.adzuna.com/details/5989976542?utm_medium=api&utm_source=632a28fd)
   - Company: IT Associates, Inc. | US
   - AWS Cloud Operations / SRE Engineer (Junior-Mid) 6 month  contract REMOTE 2 openings Overview Seeking an AWS Cloud Opera...
@@ -1771,14 +1655,6 @@ Total jobs (24h window): 593
   - Company: Koniag Government Services | Washington, Washington, D.C.
   - Koniag IT Systems, LLC, a Koniag Government Services company, is seeking a Monitoring / SRE Engineer to support KITS and...
 
-- [DevOps Engineer III](https://www.adzuna.com/details/5988786915?utm_medium=api&utm_source=632a28fd)
-  - Company: Pinnacle Technical Resources | Queen Anne, King County
-  - Job Title: Devops/ SRE Engineer (AI/ML) Location: Seattle, WA (Remote) Duration: 12 months Job Id: 171076 Job Descriptio...
-
-- [Site Reliability Engineer (SRE) - REMOTE](https://www.adzuna.com/details/5952091197?utm_medium=api&utm_source=632a28fd)
-  - Company: Synersys Technologies | US
-  - Systems Engineer / Site Reliability Engineer (SRE) - REMOTE Job Type: Contract Industry: AI Infrastructure / Cloud Compu...
-
 - [Senior Cloud Infrastructure / SRE Engineer](https://www.adzuna.com/details/5950914349?utm_medium=api&utm_source=632a28fd)
   - Company: Infinite Computer Solutions  | US
   - Senior Cloud Infrastructure / SRE Engineer (AWS & Hybrid) Job Title: Senior Cloud Infrastructure / SRE Engineer Experien...
@@ -1787,7 +1663,7 @@ Total jobs (24h window): 593
   - Company: Johnson Technology Systems Inc  | New River, Pulaski County
   - We are hiring for Platform Engineer (Kubernetes) to support our client for US ARMY project Company Name: - JTSi (Johnson...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971681610?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=8B98C616F8D79D3E07E9A38D95AE6B7BE992F5A0)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971681610?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8B98C616F8D79D3E07E9A38D95AE6B7BE992F5A0)
   - Company: CrowdStrike | Ny State Campus, Albany County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1795,115 +1671,115 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | Springfield, Sangamon County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971657476?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=386B4D27F8BA860B2E724A65CA1ABEFF4D8D641B)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971657476?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=386B4D27F8BA860B2E724A65CA1ABEFF4D8D641B)
   - Company: CrowdStrike | Boston, Suffolk County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971657492?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=98A3C82967755CE44AE410E73BA7F92E23C91136)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971657492?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=98A3C82967755CE44AE410E73BA7F92E23C91136)
   - Company: CrowdStrike | Cedar, Cole County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971654984?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=E1703E4C3B6F707137C5D3B86A496B3068C3AC6B)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971654984?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E1703E4C3B6F707137C5D3B86A496B3068C3AC6B)
   - Company: CrowdStrike | Atlanta, Fulton County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971654678?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=2F18657B6724146C2141BB02AFCA3207CE171E86)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971654678?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=2F18657B6724146C2141BB02AFCA3207CE171E86)
   - Company: CrowdStrike | Tumwater, Thurston County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971654331?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=89228A27534EA051C0395C4BE6B38AB89E3F6083)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971654331?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=89228A27534EA051C0395C4BE6B38AB89E3F6083)
   - Company: CrowdStrike | Five Points, Wake County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971652801?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=A2A8F8942957C5632EB187F1C9D0126B5D4A8D4D)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971652801?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=A2A8F8942957C5632EB187F1C9D0126B5D4A8D4D)
   - Company: CrowdStrike | Trenton, Mercer County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971652350?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=5D076432F0805F162344D93044E40F62665D526D)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971652350?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5D076432F0805F162344D93044E40F62665D526D)
   - Company: CrowdStrike | Lansing, Ingham County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971652315?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=93EA9297A7CECE7D044D3542A83DBB795931DD22)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971652315?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=93EA9297A7CECE7D044D3542A83DBB795931DD22)
   - Company: CrowdStrike | Uptown, Marion County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971650931?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=5C9E06B20B7EC0CDE9B6473B2DE1C6E2720BE343)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971650931?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5C9E06B20B7EC0CDE9B6473B2DE1C6E2720BE343)
   - Company: CrowdStrike | Nashville, Davidson County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971646876?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=CC71C64F0C1F7E22B126A70D6A287C11C9E8289A)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971646876?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=CC71C64F0C1F7E22B126A70D6A287C11C9E8289A)
   - Company: CrowdStrike | Saint Paul, Ramsey County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971644678?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=87541092ED6CC19534EB889568EC6256FC9ABFF6)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971644678?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=87541092ED6CC19534EB889568EC6256FC9ABFF6)
   - Company: CrowdStrike | Phoenix, Maricopa County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971642416?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=A7070980543B818CC3F60C0A7A8DF0BD4A3E8A86)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971642416?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=A7070980543B818CC3F60C0A7A8DF0BD4A3E8A86)
   - Company: CrowdStrike | Edgewood, Richland County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971642176?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=40FFDB27925D47E1BA9CCC08B4D64D5611BC4A12)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971642176?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=40FFDB27925D47E1BA9CCC08B4D64D5611BC4A12)
   - Company: CrowdStrike | Oklahoma City, Oklahoma County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971641469?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=4DCE8CCDA2FC08205DAA2751311F80C0356241E2)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971641469?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=4DCE8CCDA2FC08205DAA2751311F80C0356241E2)
   - Company: CrowdStrike | Salem, Marion County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971640616?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=6F5EF0517EEE9A48DDFCAEEF739E24FDEC023232)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971640616?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=6F5EF0517EEE9A48DDFCAEEF739E24FDEC023232)
   - Company: CrowdStrike | Annapolis, Anne Arundel County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971635827?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=5A49DA7742BE3437FD27F02F482D68CF1652ED9B)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971635827?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5A49DA7742BE3437FD27F02F482D68CF1652ED9B)
   - Company: CrowdStrike | Madison, Dane County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971633971?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=CAAC4E3580419D0176A44E061A968E5DD498528D)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971633971?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=CAAC4E3580419D0176A44E061A968E5DD498528D)
   - Company: CrowdStrike | Frankfort, Franklin County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971633603?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=AD6A3FA94CA5489EB6AE4C6A13F23B5486E5C25E)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971633603?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=AD6A3FA94CA5489EB6AE4C6A13F23B5486E5C25E)
   - Company: CrowdStrike | Carson Mall, Carson City
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971631351?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=97B040E687CD669BB7DE94543FCCDBB47A1D6D65)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971631351?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=97B040E687CD669BB7DE94543FCCDBB47A1D6D65)
   - Company: CrowdStrike | La Cienga, Santa Fe County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971629989?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=404FE7322565A6E8E4978A53F2211F331C797DD9)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971629989?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=404FE7322565A6E8E4978A53F2211F331C797DD9)
   - Company: CrowdStrike | Jackson, Hinds County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971629265?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=36DC6021073CBF559051C53DCA645B1A6F982234)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971629265?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=36DC6021073CBF559051C53DCA645B1A6F982234)
   - Company: CrowdStrike | Bonnie, Utah County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971629183?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=AF4AC71B05FAB7B119CCD7BF3017620737F9B5EB)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971629183?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=AF4AC71B05FAB7B119CCD7BF3017620737F9B5EB)
   - Company: CrowdStrike | State House, Lancaster County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971628165?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=9D52286490885CB94E5F5340972CDB95E5DA108F)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971628165?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=9D52286490885CB94E5F5340972CDB95E5DA108F)
   - Company: CrowdStrike | Charleston, Kanawha County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971627169?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=66F3A60A134707454317AD495ECAF714E44A35FF)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971627169?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=66F3A60A134707454317AD495ECAF714E44A35FF)
   - Company: CrowdStrike | Des Moines, Polk County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971626804?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=8D057EC58F1528ECC0F1083E547E080460998F7A)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971626804?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8D057EC58F1528ECC0F1083E547E080460998F7A)
   - Company: CrowdStrike | Cammack Village, Pulaski County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971626745?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=BFABB9EADA2E9714DF4A9E5A186E4858841DF87D)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971626745?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=BFABB9EADA2E9714DF4A9E5A186E4858841DF87D)
   - Company: CrowdStrike | Talcott Village, Hartford County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971612913?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=8A1CFF67269934DA70B8947B012E52E55E64977F)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5971612913?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8A1CFF67269934DA70B8947B012E52E55E64977F)
   - Company: CrowdStrike | Glendale, Denver
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5970300058?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=6B3C6723529857CCAA05F1A23125255716BBEEB6)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5970300058?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=6B3C6723529857CCAA05F1A23125255716BBEEB6)
   - Company: CrowdStrike | Boise, Ada County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1911,31 +1787,31 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | US
   - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969944786?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=E6C5DD052E8489647C1942F55E5EB7DA4FF9E154)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969944786?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E6C5DD052E8489647C1942F55E5EB7DA4FF9E154)
   - Company: CrowdStrike | Montpelier, Washington County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803427?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=E94E1ABD8C9FA45C520BA3907725D4999956DAF0)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803427?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E94E1ABD8C9FA45C520BA3907725D4999956DAF0)
   - Company: CrowdStrike | Pierre, Hughes County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803312?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=FB07954013FA95A93D3EAF1F49438B5654665F96)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803312?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=FB07954013FA95A93D3EAF1F49438B5654665F96)
   - Company: CrowdStrike | Wyoming, Kent County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803160?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=DD14176177C8AAA2B66C6C482B6DD00A13E24EC8)
-  - Company: CrowdStrike | Providence, Providence County
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803147?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=39EAF61A70EF90700254BACB6DD6EC4CB13520D5)
+  - Company: CrowdStrike | Bismarck, Burleigh County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803147?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=39EAF61A70EF90700254BACB6DD6EC4CB13520D5)
-  - Company: CrowdStrike | Bismarck, Burleigh County
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969803160?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=DD14176177C8AAA2B66C6C482B6DD00A13E24EC8)
+  - Company: CrowdStrike | Providence, Providence County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
 - [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/details/5969802978?utm_medium=api&utm_source=632a28fd)
   - Company: CrowdStrike | Douglas, Juneau
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969754029?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=456D3BE6A33890E7A153AB23109D62E1FBAD5A99)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969754029?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=456D3BE6A33890E7A153AB23109D62E1FBAD5A99)
   - Company: CrowdStrike | Augusta, Kennebec County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1943,7 +1819,7 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | Tarrytown, Travis County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969221064?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=C068509F9BBECCC3E41E0AF9BB3B8A04ECA0A328)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5969221064?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=C068509F9BBECCC3E41E0AF9BB3B8A04ECA0A328)
   - Company: CrowdStrike | Concord, Merrimack County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1951,7 +1827,7 @@ Total jobs (24h window): 593
   - Company: Sunrise Systems, Inc. | US
   - Job Title: Kubernetes Infrastructure Engineer Location: Remote Duration:06 months' contract Description: We are seeking ...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5954209535?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=AFA400F4E107045BB16972AB313D9D9E502C55C4)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5954209535?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=AFA400F4E107045BB16972AB313D9D9E502C55C4)
   - Company: CrowdStrike | Sacramento, Sacramento County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1959,7 +1835,7 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | Capitol, Richmond
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952998033?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=131F343A7BA5233B2FE0CD9575C3219A46EC45D0)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952998033?se=HFJQfrDx8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=131F343A7BA5233B2FE0CD9575C3219A46EC45D0)
   - Company: CrowdStrike | Grandview Heights, Franklin County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
@@ -1971,405 +1847,29 @@ Total jobs (24h window): 593
   - Company: CrowdStrike | Penbrook, Dauphin County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952937623?se=oJrxmyHw8RGbQ8JRn7YwDA&utm_medium=api&utm_source=632a28fd&v=6263DAD2CC64475564D6B726F566967947A782BB)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952937623?se=ijpLgrDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=6263DAD2CC64475564D6B726F566967947A782BB)
   - Company: CrowdStrike | Topeka, Shawnee County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952930222?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=CB7567AF4E39C24AC6049B2ED38DA397B32890A3)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952930222?se=ijpLgrDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=CB7567AF4E39C24AC6049B2ED38DA397B32890A3)
   - Company: CrowdStrike | Chisolm, Montgomery County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952929153?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=675D5B9A1F86A67C700E95FD031A43FED55C5909)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952929153?se=ijpLgrDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=675D5B9A1F86A67C700E95FD031A43FED55C5909)
   - Company: CrowdStrike | Washington, D.C., US
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952514228?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=DCAD0748A71ECEAC03803CB22B41D3CA62E58899)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952514228?se=ijpLgrDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=DCAD0748A71ECEAC03803CB22B41D3CA62E58899)
   - Company: CrowdStrike | Archer, Laramie County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952332115?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=278A1D3522FBFB7C64B5CAEEE8099BEA1FFA4D1D)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952332115?se=ijpLgrDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=278A1D3522FBFB7C64B5CAEEE8099BEA1FFA4D1D)
   - Company: CrowdStrike | Helena, Lewis and Clark County
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
 
-- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952332006?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=5B504BF9D4BE3A6B9D962FB91652658A349F7919)
+- [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952332006?se=ijpLgrDx8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=5B504BF9D4BE3A6B9D962FB91652658A349F7919)
   - Company: CrowdStrike | Wake Island, Honolulu
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941429033?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=7409CF19F4F310FA23C49BC6E887871AAE2A90D6)
-  - Company: CrowdStrike | Ny State Campus, Albany County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/details/5941399162?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | Capitol, Richmond
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941398209?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=9F26F99AD52429C1196287C79FF654E45188D628)
-  - Company: CrowdStrike | Tumwater, Thurston County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941396423?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=DA633471F3FF187B7FC73E18CC992BE57BE0F6CD)
-  - Company: CrowdStrike | Grandview Heights, Franklin County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/details/5941392531?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | Springfield, Sangamon County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941384226?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=4CAD8A4E22B15E13F2340D970605C13D287FE042)
-  - Company: CrowdStrike | Nashville, Davidson County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941383102?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=FF0F2A9F01EC603AC01C708CEFC6F25F4A2E4581)
-  - Company: CrowdStrike | Five Points, Wake County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941380782?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=A062517DDAA1712BBA306017A9A981A32B4AC84B)
-  - Company: CrowdStrike | Trenton, Mercer County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941375556?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=334261614A2CB7CB508BC894DD4F981AE990DFAA)
-  - Company: CrowdStrike | Cedar, Cole County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941374609?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=1AFE6F8DF63FD9E205B4F64AEC73C169487E1113)
-  - Company: CrowdStrike | Boston, Suffolk County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/details/5941374585?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | Tallahassee, Leon County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941374565?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=67001C5C0F90513CC60707C480DF121A783C311D)
-  - Company: CrowdStrike | Saint Paul, Ramsey County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941373758?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=4C3295C8C4309CAD78043A73F4B4A394ECD95276)
-  - Company: CrowdStrike | Uptown, Marion County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941373561?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=EBBB7E6521299BA679D774ED9DBD7C608120C92F)
-  - Company: CrowdStrike | Atlanta, Fulton County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941372110?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=834399AE4F9CAEEBE10606AFDD3D6AFA6F864F09)
-  - Company: CrowdStrike | Phoenix, Maricopa County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/details/5941371418?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | Penbrook, Dauphin County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941369442?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=39B60941912070C16C2E517293BB2356A46C3F92)
-  - Company: CrowdStrike | Lansing, Ingham County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941363665?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=B3BFCA6C79CDCC05B3AEA29BD8E049582981E829)
-  - Company: CrowdStrike | Madison, Dane County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941362711?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=956FD1312A56CBE899CC684AA96D8FF36FAB2DFD)
-  - Company: CrowdStrike | Salem, Marion County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941361883?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=86BDAE65E92607969E91EA6FB7B4986778455063)
-  - Company: CrowdStrike | Edgewood, Richland County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941361328?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=EAF71AB59EBA0822D343D889ED6884673D513D2C)
-  - Company: CrowdStrike | Oklahoma City, Oklahoma County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941359152?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=D4821CFA9B71A0DD6B0DD21A5FAC9CB7F20C9402)
-  - Company: CrowdStrike | Bonnie, Utah County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941357223?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=128966AF69279F38729F5AC7D886ACDC6169ADA0)
-  - Company: CrowdStrike | Charleston, Kanawha County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941355508?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=739749552BC84AC1B4D940924C75E9AEB213F0BD)
-  - Company: CrowdStrike | Carson Mall, Carson City
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941354638?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=A248A3F9065316B2C14877C02AA1A0E24337AF59)
-  - Company: CrowdStrike | La Cienga, Santa Fe County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941352096?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=636B7199DA77442B699D0980953AC37200A70271)
-  - Company: CrowdStrike | State House, Lancaster County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941351943?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=4D2DA6261136E433720AFF188BFDFCA5C405A5DD)
-  - Company: CrowdStrike | Jackson, Hinds County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941350845?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=E9BD4B3877BA6EA3330504972AE72604BA96900B)
-  - Company: CrowdStrike | Washington, D.C., US
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941350236?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=EE48E09F66F491353DB667589F91CCAE6CFAB8FE)
-  - Company: CrowdStrike | Boise, Ada County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941345527?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=AD427ABD40FF54DBFA866DF8EBE43503CD26F24E)
-  - Company: CrowdStrike | Frankfort, Franklin County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941344811?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=3F36B6BFEF28C885C2826C045E9FD7DA925F46AD)
-  - Company: CrowdStrike | Topeka, Shawnee County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941344524?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=DF56BE4D0CDDD9D2AB4174BCED2A9B3C07777230)
-  - Company: CrowdStrike | Cammack Village, Pulaski County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941343915?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=5647C98B4DC414821FDEC843E571F9848C0E1983)
-  - Company: CrowdStrike | Chisolm, Montgomery County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941343262?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=0C2051E67DD5A51ECEDCF29FC40D354BAA164460)
-  - Company: CrowdStrike | Annapolis, Anne Arundel County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941342015?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=7238736823CBF719CA36992F51EE60D5A61D6D4F)
-  - Company: CrowdStrike | Talcott Village, Hartford County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941341162?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=DDD5CF5D40477A3E08A978FDEE42B2699FE2B91F)
-  - Company: CrowdStrike | Des Moines, Polk County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941340771?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=A6277F173B1ADECC9066B5A9F5589CD341BB7221)
-  - Company: CrowdStrike | Glendale, Denver
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941330092?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=5EC6DDE0AD675576B6EDD61BC56D0E4FF2F6D8FE)
-  - Company: CrowdStrike | Sacramento, Sacramento County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941139163?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=4670178562CC293162BDEFBE3B4B1C2985DF6EA5)
-  - Company: CrowdStrike | Montpelier, Washington County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941108572?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=4A3903E3CA1F00F49C9C156691ABB7533F3794F1)
-  - Company: CrowdStrike | Pierre, Hughes County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941108013?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=FF03B46564A6BE88A31EFBAC3DA0FABADAA0D1F6)
-  - Company: CrowdStrike | Providence, Providence County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941107267?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=A0368F020E55330E82B7F02D9C8C87BDD98DE688)
-  - Company: CrowdStrike | Wyoming, Kent County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941107109?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=F212D06D5A7154E914D4BDDDA67F769BF844C196)
-  - Company: CrowdStrike | Bismarck, Burleigh County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, EST)](https://www.adzuna.com/land/ad/5941107000?se=EBfcnCHw8RGIoL4mJ0fAJg&utm_medium=api&utm_source=632a28fd&v=D4001D5DB1DA0CADE15B01B5F57DF5109D47C29A)
-  - Company: CrowdStrike | Archer, Laramie County
-  - USA - Remote Full time R30302 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. IT DevOps Engineer](https://www.adzuna.com/details/5990952240?utm_medium=api&utm_source=632a28fd)
-  - Company: Precision System Design Inc. | Newburgh Heights, Cuyahoga County
-  - Our direct, F100 client is looking to hire a REMOTE Sr. DevOps Engineer for an 8-month, extendable contract position. Th...
-
-- [Senior DevOps / Data Platform Engineer – GitHub & Databricks - Remote Independent Candidate](https://www.adzuna.com/details/5990439432?utm_medium=api&utm_source=632a28fd)
-  - Company: Nexiva Inc | New York City, New York
-  - Title: Senior DevOps / Data Platform Engineer GitHub & Databricks Location: REMOTE Duration: 6 Months Contract Experienc...
-
-- [Azure DevOps Engineer](https://www.adzuna.com/details/5990076290?utm_medium=api&utm_source=632a28fd)
-  - Company: Apex Systems | Textile Finance, Los Angeles County
-  - Job: 3061148 Job Description: Azure DevOps Engineer Location: REMOTE Duration: projected 6 months contract (40 hours/wee...
-
-- [DevOps Engineer (Remote)](https://www.adzuna.com/land/ad/5980693259?se=RhxHK-fw8RGd66TepZIIPg&utm_medium=api&utm_source=632a28fd&v=FAA553241F7C957A023D47FF25061F32B6E2FED9)
-  - Company: CrowdStrike | Sacramento, Sacramento County
-  - USA - Remote, CA Full time R30874 As a global leader in cybersecurity, CrowdStrike protects the people, processes and te...
-
-- [DevOps Engineer (Remote)](https://www.adzuna.com/details/5980361073?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | US
-  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
-
-- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863093085?se=AHydLufw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=77BCDA9E230E6BA1DEC140BDBDFB012AC421C0FD)
-  - Company: SoftServe | Elkins Park, Montgomery County
-  - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
-
-- [Engineer II - Site Reliability, Kubernetes (Remote, CST)](https://www.adzuna.com/details/5990961344?utm_medium=api&utm_source=632a28fd)
-  - Company: CrowdStrike | US
-  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
-
-- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990926967?utm_medium=api&utm_source=632a28fd)
-  - Company: Harris | Boston, Thomas County
-  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
-
-- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990243210?utm_medium=api&utm_source=632a28fd)
-  - Company: Altera Digital Health Inc. | Lenox Square Finance, Fulton County
-  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
-
-- [Expert Site Reliability Engineer](https://www.adzuna.com/details/5990067123?utm_medium=api&utm_source=632a28fd)
-  - Company: Harris | Georgia, US
-  - Expert Site Reliability Engineer Remote, U.S. | Eastern Time Zone Preferred About Altera Altera Digital Health, a member...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/details/5955669341?utm_medium=api&utm_source=632a28fd)
-  - Company: SitusAMC | Tallahassee, Leon County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/details/5955600001?utm_medium=api&utm_source=632a28fd)
-  - Company: SitusAMC | Capitol, Richmond
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955276868?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8E858A6C766D920B0EECD1A4B542921694A33304)
-  - Company: SitusAMC | Montpelier, Washington County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955227520?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=401F9EB954511EADB83E69336A9037419CF51687)
-  - Company: SitusAMC | Pierre, Hughes County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955227006?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=3A49269711C10F5AD35D69FF45813C9570D4A2F0)
-  - Company: SitusAMC | Providence, Providence County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955219618?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=B59C78246BCA023346CA11B140E9A4BA59F93B08)
-  - Company: SitusAMC | Bismarck, Burleigh County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955219376?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=69E7D47A4E70689D5BB1E5C209CA0FE2C1A08499)
-  - Company: SitusAMC | Wyoming, Kent County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955048213?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=7634C60DC824D4A509767E718BF27510BB20CAFE)
-  - Company: SitusAMC | Augusta, Kennebec County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955046134?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=93EEA24C93F595CEF46FB0FF62EB3FBF9B585E1E)
-  - Company: SitusAMC | Helena, Lewis and Clark County
-  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954397683?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=F0F5B8AD09DD621F1AD45196AB3DA54188DEEA6F)
-  - Company: SitusAMC | Grandview Heights, Franklin County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/details/5954387655?utm_medium=api&utm_source=632a28fd)
-  - Company: SitusAMC | Penbrook, Dauphin County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954382267?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5E824A502CA711953CD376583B735CB4AC82C986)
-  - Company: SitusAMC | Five Points, Wake County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/details/5954381436?utm_medium=api&utm_source=632a28fd)
-  - Company: SitusAMC | Springfield, Sangamon County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954362267?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E6D780FE16374A01F3F4152D1EFBB622DB1A3D94)
-  - Company: SitusAMC | Atlanta, Fulton County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954352869?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=11C0D79650863311618E2BA0DE05EC37D6B33C57)
-  - Company: SitusAMC | Cedar, Cole County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954352628?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=EE8C78716B79444DF65C4727EBDAA68EBBD406B2)
-  - Company: SitusAMC | Tumwater, Thurston County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954346778?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5913C25A99058EA2BF50DEC6239A1B60D60E1BFE)
-  - Company: SitusAMC | Nashville, Davidson County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954336117?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=FBE3E49A35460AFE64A6E3DE57B7F5AF5CBB5ADC)
-  - Company: SitusAMC | Lansing, Ingham County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954335746?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=92973A2B2DA9DE68567001369B2D6DA515E934A7)
-  - Company: SitusAMC | Uptown, Marion County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954333874?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=8A03D5C8BBF0CD3DA7B3615EE858C071F8238E46)
-  - Company: SitusAMC | Trenton, Mercer County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954299990?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=50C809242699CF9683236DBADBFCC75CBFC218F1)
-  - Company: SitusAMC | Madison, Dane County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954295304?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=595A32DCDB9ADDBC789EE330DA8F61CF7F67CC3A)
-  - Company: SitusAMC | Saint Paul, Ramsey County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954295253?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E04C16B66AD9EECF2DDA80C2BCCF7B84AF36D5C3)
-  - Company: SitusAMC | Phoenix, Maricopa County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954293243?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=5BF3452E3106F8BBFD5016601125A693508A6D9A)
-  - Company: SitusAMC | Annapolis, Anne Arundel County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954293092?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=0598BF48AA82E1A461B07D4B1D9674934EF22016)
-  - Company: SitusAMC | Ny State Campus, Albany County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954292827?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=967695B719902169A387F4128679AC74E33B124D)
-  - Company: SitusAMC | Edgewood, Richland County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954289864?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=D51182BE2550FA42F2D2A270B6A1C75FED515D0C)
-  - Company: SitusAMC | Frankfort, Franklin County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954284014?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=E5B49099788A47D4DF9F3ABFF6C35039A06AD550)
-  - Company: SitusAMC | Chisolm, Montgomery County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954281555?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=A1EA459F913D82CB37CEA283BF6859FF1DE1EAEB)
-  - Company: SitusAMC | Jackson, Hinds County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr Site Reliability Engineer -Remote US](https://www.adzuna.com/land/ad/5954276841?se=bIErNOfw8RGhyeQxwmvaPQ&utm_medium=api&utm_source=632a28fd&v=ADA8EB866C5194CE2D031619E3C99070D5AB0B6D)
-  - Company: SitusAMC | Charleston, Kanawha County
-  - Remote Remote Full time JR03043 SitusAMC is where the best and most passionate people come to transform our client's bus...
-
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961636014?se=rBn-OOfw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=F80CB52B36012117EF221B047F7B6A9D89A720E9)
-  - Company: CrowdStrike | Cedar, Cole County
-  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Sr. Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/land/ad/5961634285?se=rBn-OOfw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=21167F776F8E58C4AFBF23CCFC7A10074B1F6B7C)
-  - Company: CrowdStrike | Atlanta, Fulton County
-  - USA - Remote Full time R29897 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
-
-- [Infrastructure Cloud Engineer (Local Remote) - NJ or CT](https://www.adzuna.com/details/5990973217?utm_medium=api&utm_source=632a28fd)
-  - Company: Arch Capital Group | Farmington, Hartford County
-  - With a company culture rooted in collaboration, expertise and innovation, we aim to promote progress and inspire our cli...
-
-- [Cloud Infrastructure Platform Engineer](https://www.adzuna.com/details/5990566669?utm_medium=api&utm_source=632a28fd)
-  - Company: 1mind | US
-  - Cloud Infrastructure Platform Engineer This is a fully remote opportunity and can be worked from any location in the Uni...
-
-- [Senior Cloud Linux Infrastructure Engineer - Google Cloud Platform](https://www.adzuna.com/details/5990067143?utm_medium=api&utm_source=632a28fd)
-  - Company: Involgix | US
-  - Senior Cloud Linux Infrastructure Engineer Remote Duties: We are seeking an experienced Senior Cloud Linux Infrastructur...
-
-- [Cloud Engineer (Cloud Engineer 4) 31353](https://www.adzuna.com/details/5991068912?utm_medium=api&utm_source=632a28fd)
-  - Company: Huntington Ingalls Industries | Fairfax, Fairfax County
-  - Requisition Number: 31353 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: ...
-
-- [Junior DevSecOps Engineer — Federal Programs](https://www.adzuna.com/details/5990695631?utm_medium=api&utm_source=632a28fd)
-  - Company: RapidFort | US
-  - Junior DevSecOps Engineer — Federal Programs Full-Time | Remote — United States Preferred qualifications Active U.S. sec...
-
-- [Cloud DevSecOps Engineer III](https://www.adzuna.com/details/5990120499?utm_medium=api&utm_source=632a28fd)
-  - Company: Pinnacle Technical Resources | Birmingham, Jefferson County
-  - Position: Cloud DevSecOps Engineer III Location: Remote (EST and CST) Duration: Contract Job ID: 181500 Pay Range: $60-7...
-
-- [Monitoring/SRE Engineer (REMOTE)](https://www.adzuna.com/land/ad/5991124456?se=fpM0Q-fw8RGIcuhQ5mYYug&utm_medium=api&utm_source=632a28fd&v=549F51961975DCE2C342E59B4272E298D9E7F930)
-  - Company: Koniag Government Services | Washington, D.C., US
-  - Koniag IT Systems, LLC, a Koniag Government Services company , is seeking a Monitoring / SRE Engineer to support KITS an...
-
-- [DevOps Engineer III](https://www.adzuna.com/details/5990120521?utm_medium=api&utm_source=632a28fd)
-  - Company: Pinnacle Technical Resources | Queen Anne, King County
-  - Job Title: Devops/ SRE Engineer (AI/ML) Location: Seattle, WA (Remote) Duration: 12 months Job Id: 171076 Job Descriptio...
 
 - [Kubernetes Engineer](https://www.adzuna.com/details/5727641551?utm_medium=api&utm_source=632a28fd)
   - Company: Ascension Federal Services | Orlando, Orange County
