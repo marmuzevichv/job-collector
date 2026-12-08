@@ -700,5 +700,47 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-08 01:42:14"
+  },
+  "remoteok::1138699": {
+    "company": "Informa Group Plc.",
+    "title": "Senior Consultant - Enterprise Consulting",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+    "first_seen_utc": "2026-12-08 23:06:51"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer": {
+    "company": "AppGate Cybersecurity, Inc.",
+    "title": "Cloud DevOps Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+    "first_seen_utc": "2026-12-08 23:06:51"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations": {
+    "company": "Keeper Security",
+    "title": "Senior Program Engineer, IT Services & Cloud Operations",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations",
+    "first_seen_utc": "2026-12-08 23:06:51"
+  },
+  "jobicy::168026": {
+    "company": "AWeber",
+    "title": "Operations Engineer II",
+    "url": "https://jobicy.com/jobs/168026-operations-engineer-ii",
+    "first_seen_utc": "2026-12-08 23:06:51"
+  },
+  "jobicy::159463": {
+    "company": "Oddball",
+    "title": "DevSecOps Engineer",
+    "url": "https://jobicy.com/jobs/159463-devsecops-engineer",
+    "first_seen_utc": "2026-12-08 23:06:51"
+  },
+  "greenhouse::8464073": {
+    "company": "okta",
+    "title": "Sr Site Reliability Engineer",
+    "url": "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073",
+    "first_seen_utc": "2026-12-08 23:06:51"
+  },
+  "greenhouse::8158016": {
+    "company": "cloudflare",
+    "title": "Senior Database Reliability Engineer",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016",
+    "first_seen_utc": "2026-12-08 23:06:51"
   }
 }

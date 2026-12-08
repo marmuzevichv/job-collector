@@ -145,6 +145,34 @@
     "collected_at_utc": "2026-12-08 01:42:14"
   },
   {
+    "source_type": "weworkremotely",
+    "company": "AppGate Cybersecurity, Inc.",
+    "title": "Cloud DevOps Engineer",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+    "description_snippet": "Headquarters: United States About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperabi",
+    "posted_at": "Tue, 08 Dec 2026 23:00:22 +0000",
+    "collected_at_utc": "2026-12-08 23:06:51"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "AWeber",
+    "title": "Operations Engineer II",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/168026-operations-engineer-ii",
+    "external_id": "jobicy::168026",
+    "description_snippet": "We're currently hiring for remote team members in the following states: DC, DE, GA, MA, MD, NC, NH, NJ, OH, PA, SC, UT, and VA. We're AWeber, a remote‑first company that helps small businesses around the world form meaningful connections with their customers and grow their businesses using our marke",
+    "posted_at": "2026-12-08T09:10:50+00:00",
+    "collected_at_utc": "2026-12-08 23:06:51"
+  },
+  {
     "source_type": "jobicy",
     "company": "BlackCloak",
     "title": "Platform Software Engineer",
@@ -305,6 +333,19 @@
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
     "collected_at_utc": "2026-12-08 01:42:14"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "cloudflare",
+    "title": "Senior Database Reliability Engineer",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016",
+    "external_id": "greenhouse::8158016",
+    "description_snippet": "",
+    "posted_at": "2026-12-08T17:13:43-05:00",
+    "collected_at_utc": "2026-12-08 23:06:51"
   },
   {
     "source_type": "greenhouse",
@@ -876,6 +917,21 @@
     "collected_at_utc": "2026-12-08 01:42:14"
   },
   {
+    "source_type": "remoteok",
+    "company": "Informa Group Plc.",
+    "title": "Senior Consultant - Enterprise Consulting",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+    "external_id": "remoteok::1138699",
+    "description_snippet": "Company Description Do you want to develop your career and make an impact in the fast-growth, fast-moving B2B technology space? At Informa TechTarget, youâll collaborate and grow alongside some of the industryâs most respected experts. Youâll work with leading brands and be exposed to world-sh",
+    "posted_at": "2026-12-07T05:40:06+00:00",
+    "collected_at_utc": "2026-12-08 23:06:51"
+  },
+  {
     "source_type": "weworkremotely",
     "company": "Jibble Group",
     "title": "Site Reliability Engineer (DevOps)",
@@ -952,6 +1008,19 @@
     "description_snippet": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Federal Platform Engineer to support the deployment, operation, and sustainment of Keeper solutions across U.S. Government environments, including IL5, IL6, and classified networks. This is a 100% remote position with travel as ",
     "posted_at": "Sun, 06 Dec 2026 18:32:27 +0000",
     "collected_at_utc": "2026-12-08 01:42:14"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "Keeper Security",
+    "title": "Senior Program Engineer, IT Services & Cloud Operations",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations",
+    "description_snippet": "Headquarters: Remote, US Description Keeper Security is hiring a Senior Program Engineer to lead complex, cross-functional initiatives across IT&nbsp;services, cloud infrastructure and compliance. This role is ideal for a technically deep engineering leader who&nbsp;excels at driving execution in re",
+    "posted_at": "Tue, 08 Dec 2026 18:32:16 +0000",
+    "collected_at_utc": "2026-12-08 23:06:51"
   },
   {
     "source_type": "weworkremotely",
@@ -1196,6 +1265,21 @@
     "collected_at_utc": "2026-12-08 01:42:14"
   },
   {
+    "source_type": "jobicy",
+    "company": "Oddball",
+    "title": "DevSecOps Engineer",
+    "location": "USA",
+    "team": "Cybersecurity",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/159463-devsecops-engineer",
+    "external_id": "jobicy::159463",
+    "description_snippet": "Oddball believes that the best products are built when companies understand and value the things they are working on. We value learning and growth and the ability to make a big impact at a small company. We believe that we can make big changes happen and improve the daily lives of millions of people",
+    "posted_at": "2026-12-08T03:04:12+00:00",
+    "collected_at_utc": "2026-12-08 23:06:51"
+  },
+  {
     "source_type": "greenhouse",
     "company": "okta",
     "title": "Senior Database Reliability Engineer (DBRE)",
@@ -1324,6 +1408,19 @@
     "description_snippet": "",
     "posted_at": "2026-12-07T12:59:29-05:00",
     "collected_at_utc": "2026-12-08 01:42:14"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "okta",
+    "title": "Sr Site Reliability Engineer",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073",
+    "external_id": "greenhouse::8464073",
+    "description_snippet": "",
+    "posted_at": "2026-12-08T14:14:35-05:00",
+    "collected_at_utc": "2026-12-08 23:06:51"
   },
   {
     "source_type": "jobicy",

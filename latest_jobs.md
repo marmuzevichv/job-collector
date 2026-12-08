@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-08 01:42 UTC
+Generated: 2026-12-08 23:07 UTC
 
-Total new jobs: 117
+Total new jobs: 124
 
 ## greenhouse
 
@@ -63,6 +63,10 @@ Total new jobs: 117
   - Location: Remote
 
 - [Senior Customer Reliability Engineer](https://boards.greenhouse.io/cloudflare/jobs/8331153?gh_jid=8331153)
+  - Company: cloudflare
+  - Location: Remote
+
+- [Senior Database Reliability Engineer](https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016)
   - Company: cloudflare
   - Location: Remote
 
@@ -266,6 +270,10 @@ Total new jobs: 117
   - Company: okta
   - Location: Remote
 
+- [Sr Site Reliability Engineer](https://www.okta.com/company/careers/opportunity/8464073?gh_jid=8464073)
+  - Company: okta
+  - Location: Remote
+
 - [Database Reliability Engineer](https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018)
   - Company: rubrik
   - Location: Remote
@@ -284,6 +292,11 @@ Total new jobs: 117
   - Company: Aker Systems
   - Location: UK
   - Level/Team: Software Engineering
+
+- [Operations Engineer II](https://jobicy.com/jobs/168026-operations-engineer-ii)
+  - Company: AWeber
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
 
 - [Platform Software Engineer](https://jobicy.com/jobs/165350-platform-software-engineer)
   - Company: BlackCloak
@@ -345,6 +358,11 @@ Total new jobs: 117
   - Location: Mexico
   - Level/Team: DevOps & Infrastructure
 
+- [DevSecOps Engineer](https://jobicy.com/jobs/159463-devsecops-engineer)
+  - Company: Oddball
+  - Location: USA
+  - Level/Team: Cybersecurity
+
 - [Platform Engineer](https://jobicy.com/jobs/167667-platform-engineer-5)
   - Company: Polygon Labs
   - Location: EMEA
@@ -393,6 +411,10 @@ Total new jobs: 117
   - Company: How to Manage a Small Law Firm
   - Location: US Only
 
+- [Senior Consultant - Enterprise Consulting](https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699)
+  - Company: Informa Group Plc.
+  - Location: US Only
+
 - [Infrastructure Engineer](https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532)
   - Company: Maximum Technologies, Inc.
   - Location: Toronto
@@ -421,6 +443,10 @@ Total new jobs: 117
 
 - [IT Systems Engineer, Mobile Client Platform Engineer](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer)
   - Company: Anthropic
+  - Location: Remote
+
+- [Cloud DevOps Engineer](https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer)
+  - Company: AppGate Cybersecurity, Inc.
   - Location: Remote
 
 - [Senior Platform Engineer](https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer)
@@ -468,6 +494,10 @@ Total new jobs: 117
   - Location: Remote
 
 - [Senior Federal Platform Engineer](https://weworkremotely.com/remote-jobs/keeper-security-senior-federal-platform-engineer)
+  - Company: Keeper Security
+  - Location: Remote
+
+- [Senior Program Engineer, IT Services & Cloud Operations](https://weworkremotely.com/remote-jobs/keeper-security-senior-program-engineer-it-services-cloud-operations)
   - Company: Keeper Security
   - Location: Remote
 
