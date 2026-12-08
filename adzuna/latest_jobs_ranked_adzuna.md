@@ -1,507 +1,507 @@
 # Top DevOps Jobs — Ranked by AI
 
-Generated: 2026-12-06 20:08 UTC
-Total jobs analyzed: 468
-Candidates sent to AI: 139
+Generated: 2026-12-08 01:44 UTC
+Total jobs analyzed: 453
+Candidates sent to AI: 141
 
 ---
 
-### [9/10] GCP DevOps Engineer — Conquest Tech Solutions Inc
-- Location: Remote (CST/EST)
-- URL: https://www.adzuna.com/details/5987223317?utm_medium=api&utm_source=632a28fd
-- Why: Remote US role requiring GKE, Kubernetes, Terraform, and IaC skills that align perfectly with your DevOps expertise, though GCP is listed as "basic" on your resume.
+### [9/10] Sr. IT DevOps Engineer — Precision System Design Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5990952240?utm_medium=api&utm_source=632a28fd
+- Why: Remote F100 contract role with focus on infrastructure automation aligns perfectly with candidate's 6+ years DevOps experience and target roles.
 
 ### [9/10] AWS Cloud/DevOps Engineer — TekCommands Inc
 - Location: Remote
 - URL: https://www.adzuna.com/details/5987223710?utm_medium=api&utm_source=632a28fd
-- Why: Remote role requiring AWS core services (EC2, ECS, EKS, S3, RDS, IAM, CloudWatch), Terraform, and GitHub Actions—all primary skills from your background.
+- Why: Direct match with required AWS services (EC2, ECS, EKS, RDS, IAM), Terraform, and GitHub Actions from candidate's core skillset.
 
 ### [9/10] Devops Engineer — Datasignify
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5989976454?utm_medium=api&utm_source=632a28fd
-- Why: Remote DevOps/SRE contract-to-hire role with day-to-day Kubernetes cluster management (GKE/EKS), directly matching your container orchestration expertise.
+- Why: Contract-to-hire SRE role focused on Kubernetes cluster reliability (GKE/EKS) is ideal match for candidate's container and reliability expertise.
 
-### [9/10] Google Cloud Platform DevOps Engineer — Kodeva LLC
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989979416?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote GCP DevOps role with hands-on expertise requirements that align with your cloud and Kubernetes skills despite GCP being marked as basic.
+### [9/10] Devops engineer — VDart Inc
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989003862?utm_medium=api&utm_source=632a28fd
+- Why: Azure DevOps, Kubernetes, Python, Terraform requirements perfectly align with candidate's Azure and core DevOps skills.
 
-### [9/10] DevSecOps Engineer — IMR Soft LLC
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989980794?utm_medium=api&utm_source=632a28fd
-- Why: 3-6 month remote DevSecOps role building CI/CD pipelines with security automation focus, aligning with your FedRAMP, Vault, and security-focused DevOps background.
+### [9/10] DevOps Engineer, Remote - Contract — Xperteez Technology
+- Location: Remote
+- URL: https://www.adzuna.com/details/5967588655?utm_medium=api&utm_source=632a28fd
+- Why: Contract role with required Kubernetes, Terraform, CI/CD, Python, and Linux matches candidate's core skill set perfectly.
+
+### [9/10] Cloud Devops/Platform Engineer — Tekfortune Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5993816966?utm_medium=api&utm_source=632a28fd
+- Why: 6-month contract emphasizing ECS, ALB, Helm, Dockerfile, and Terraform directly leverages candidate's AWS and container expertise.
+
+### [9/10] AWS DevOps Engineer W/ AI/ML — Key Business Solutions, Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5993681831?utm_medium=api&utm_source=632a28fd
+- Why: Long-term contract with Terraform, GitLab CI/CD, AWS (ECR, Aurora, S3, Lambda), and Python matches candidate's skills well.
 
 ### [9/10] Senior AWS DevSecOps / Platform Engineer — Select Source Solutions
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5952083848?utm_medium=api&utm_source=632a28fd
-- Why: Remote senior role building and securing mission-critical AWS cloud platforms, perfectly matching your AWS expertise, security background (FedRAMP, Vault), and platform engineering target role.
+- Why: Mission-critical AWS platform role with DevSecOps focus directly matches candidate's security certifications and AWS expertise.
+
+### [9/10] Cloud / DevOps Engineer (AWS) — W2 — USA — Kani Solutions
+- Location: Remote
+- URL: https://www.adzuna.com/details/5993820717?utm_medium=api&utm_source=632a28fd
+- Why: Full-time W2 AWS role with no sponsorship required aligns perfectly with candidate's Green Card status and AWS core competencies.
+
+### [9/10] Client Platform Engineer (DevOps / SRE) — TEKsystems c/o Allegis Group
+- Location: Remote
+- URL: https://www.adzuna.com/details/5993330599?utm_medium=api&utm_source=632a28fd
+- Why: DevOps/SRE platform engineer contract role building and maintaining infrastructure is core fit with candidate's target roles.
 
 ### [9/10] Senior Cloud Infrastructure / SRE Engineer — Infinite Computer Solutions
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5950914349?utm_medium=api&utm_source=632a28fd
-- Why: 8-year experience remote SRE role for AWS & hybrid infrastructure matching your SRE target role and extensive AWS/infrastructure automation background.
+- Why: 8 years AWS & Hybrid SRE role for W2/Full-time matches candidate's experience level and target SRE career path.
 
-### [9/10] DevSecOps Engineer — SolutionIT, Inc.
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5934349580?utm_medium=api&utm_source=632a28fd
-- Why: Remote DevSecOps role requiring 8 years DevOps/platform engineering experience with security focus, directly aligned with your comprehensive security and DevOps skill set.
-
-### [9/10] AWS Cloud Operations / SRE Engineer — IT Associates, Inc.
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989970458?utm_medium=api&utm_source=632a28fd
-- Why: 6-month remote AWS SRE contract (junior-mid level) supporting monitoring, incident management, and vulnerability remediation—perfect fit for your SRE target role and AWS expertise.
-
-### [9/10] Devops Engineer — ITBMS Inc.
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5973199665?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps remote role requiring Jenkins, Docker, Kubernetes integration and Agile automation—core technologies from your 6+ years experience and certifications.
+### [9/10] DevOps Engineer (remote preference is California based) — Cansel Group of companies
+- Location: Remote
+- URL: https://www.adzuna.com/details/5961718008?utm_medium=api&utm_source=632a28fd
+- Why: Design, build, automate, secure, and operate digital platform role perfectly matches candidate's comprehensive DevOps skillset and target roles.
 
 ### [9/10] Senior DevOps / DevSecOps engineer - Remote — Accion Labs
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5939479139?utm_medium=api&utm_source=632a28fd
-- Why: 9-month remote DevSecOps contract requiring Azure DevOps, Docker, Kubernetes, Terraform, and strong security automation—perfect alignment with your comprehensive skill set and FedRAMP/security background.
+- Why: 9-month Azure DevOps/DevSecOps contract with Kubernetes, Terraform, and security automation directly matches candidate's core expertise.
 
-### [9/10] DevOps Engineer — Cansel Group of companies
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5961718008?utm_medium=api&utm_source=632a28fd
-- Why: Remote DevOps role designing, building, automating, and securing digital platforms with operational focus—excellent match for your comprehensive infrastructure and automation expertise.
-
-### [9/10] Senior DevOps Engineer, Azure — Kelly Services
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5930519325?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior Azure DevOps role ($150-170k) for SaaS company, perfectly matching your Azure expertise, senior experience, and target infrastructure role level.
-
-### [9/10] Senior DevOps Engineer, Azure — Motion Recruitment Partners, LLC
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5928432206?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior Azure DevOps role for SaaS company providing ERP solutions, perfectly aligned with your Azure expertise and senior-level infrastructure background.
-
-### [9/10] Platform Engineer (FedD145) — Defense Unicorns
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5921586935?utm_medium=api&utm_source=632a28fd
-- Why: US government contractor remote platform engineer role leveraging your FedRAMP security background, Kubernetes expertise, and infrastructure platform engineering target role.
+### [9/10] Senior Application Developer / AWS DevOps Engineer — VetRamp
+- Location: Remote
+- URL: https://www.adzuna.com/details/5977881648?utm_medium=api&utm_source=632a28fd
+- Why: AWS DevOps role for Naval Postgraduate School requires AWS expertise and infrastructure skills matching candidate's background.
 
 ### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5971672028?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior platform engineer role at leading cybersecurity firm, perfect match for your Kubernetes expertise (CKA/CKAD), platform engineering target, and senior infrastructure background.
+- Why: Full-time Sr. Platform Engineer for cybersecurity leader with Kubernetes focus directly matches candidate's CKA, platform engineering target.
+
+### [9/10] Site Reliability Engineer (SRE) - Snowflake Cortex AWS Bedrock — Tekaccel, Inc
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989974987?utm_medium=api&utm_source=632a28fd
+- Why: 7-12 years SRE experience with AWS focus matches candidate's level perfectly for high-availability infrastructure support role.
 
 ### [9/10] Site Reliability Engineer (SRE) - Healthcare — Microgreen Technologies LLC
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5989973554?utm_medium=api&utm_source=632a28fd
-- Why: Remote SRE role focusing on data platform reliability with infrastructure focus, perfectly aligned with your SRE target role and monitoring/automation expertise (Prometheus, Grafana, etc.).
+- Why: Remote Data Platform SRE role focusing on reliability and operations aligns with candidate's target SRE career path and expertise.
 
 ### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5969802978?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior Kubernetes platform engineer at cybersecurity leader, excellent match for your CKA/CKAD certifications and platform engineering target role.
+- Location: Remote, USA
+- URL: https://www.adzuna.com/details/5952963761?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering target role, and remote work; cybersecurity focus adds DevSecOps value.
 
 ### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5954177975?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior Kubernetes platform engineer at CrowdStrike, perfect alignment with your container orchestration expertise, Kubernetes certifications, and platform engineering focus.
-
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5969224231?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior Kubernetes platform engineer role leveraging your CKA/CKAD certifications and extensive container orchestration background at leading cybersecurity firm.
-
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote, US
+- Location: Remote, USA
 - URL: https://www.adzuna.com/details/5952969552?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote senior platform engineer focused on Kubernetes infrastructure, ideal match for your platform engineering target role and advanced Kubernetes certifications.
+- Why: Identical to posting #1—Kubernetes platform engineering, remote, strong match for core skill set.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5970113176?utm_medium=api&utm_source=632a28fd
-- Why: Perfect match with Kubernetes, container orchestration, and platform engineering focus; CrowdStrike is a Fortune 500 cybersecurity leader.
+### [9/10] Senior DevOps — KēSTA I.T.
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5960194906?utm_medium=api&utm_source=632a28fd
+- Why: DevOps engineer owning production reliability, releases, monitoring, and incident response; perfect SRE-aligned responsibilities.
+
+### [9/10] DevOps IAC Developer — Xoriant Corporation
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5955025486?utm_medium=api&utm_source=632a28fd
+- Why: Azure IaC-focused role leverages Terraform, Ansible, and infrastructure automation expertise; direct skill match.
 
 ### [9/10] Senior DevOps Engineer /Infrastructure Automation Developer / Ansible Engineer - Remote — Simple Solutions
-- Location: Remote (US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5944522019?utm_medium=api&utm_source=632a28fd
-- Why: Exact skill match (Ansible, Python, DevOps) with urgent need; infrastructure automation aligns perfectly with IaC expertise.
+- Why: Urgent role combining DevOps, Ansible, and Python—core infrastructure automation skills; direct urgent need match.
 
 ### [9/10] AWS Infrastructure Engineer — IT Associates, Inc.
-- Location: Remote (US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5989979387?utm_medium=api&utm_source=632a28fd
-- Why: AWS-focused infrastructure automation and cloud engineering; direct match to 6+ years AWS EKS, EC2, RDS expertise.
+- Why: AWS infrastructure engineer for cloud migration and automation; 6-month contract with deep AWS skill alignment.
+
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5970113176?utm_medium=api&utm_source=632a28fd
+- Why: Senior Kubernetes platform engineer; duplicates earlier posting, excellent match for platform engineering target.
 
 ### [9/10] AWS Platform / Infrastructure Engineer — IT Associates, Inc.
-- Location: Remote (US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5989970503?utm_medium=api&utm_source=632a28fd
-- Why: AWS infrastructure automation and cloud migration; 6-month contract remote matches skill set perfectly.
+- Why: AWS platform and infrastructure engineering for cloud migrations; 6-month contract perfectly aligned with expertise.
 
 ### [9/10] Senior DevOps engineer — Ayla Networks
-- Location: Remote (US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5880610763?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps role at IoT platform company; remote US with 6+ years experience requirement aligns perfectly.
-
-### [9/10] GitOps Platform Engineer — Bright Vision Technologies
-- Location: Remote (Meridian, Ada County, US)
-- URL: https://www.adzuna.com/details/5986051333?utm_medium=api&utm_source=632a28fd
-- Why: GitOps specialist role (Argo CD, Flux expertise) directly matches core skills; Bright Vision is tech consulting firm.
-
-### [9/10] Azure Infrastructure Engineer — VDart Inc
-- Location: Remote (PST hours required)
-- URL: https://www.adzuna.com/details/5987221924?utm_medium=api&utm_source=632a28fd
-- Why: Direct match with Azure expertise, infrastructure focus, and remote US position; only minor concern is PST timezone requirement vs. Minnesota-based candidate.
+- Why: Senior DevOps for IoT platform services; infrastructure and production systems expertise, remote-first culture.
 
 ### [9/10] DevSecOps Engineer — Quantum Business Advisory USA Corp
 - Location: Washington, D.C., US
 - URL: https://www.adzuna.com/details/5967902794?utm_medium=api&utm_source=632a28fd
-- Why: Perfect fit with DevSecOps target role, AWS-based federal modernization program, and strong security/FedRAMP alignment with candidate's certifications.
-
-### [9/10] Azure Infrastructure Engineer — Vaco LLC
-- Location: Remote (Dallas-based)
-- URL: https://www.adzuna.com/details/5976868913?utm_medium=api&utm_source=632a28fd
-- Why: Excellent match with 6-month contract, Azure infrastructure focus, remote eligible, and competitive compensation aligned with candidate's experience level.
+- Why: Perfect match—Federal AWS modernization program aligns with security expertise (FedRAMP, Vault, IAM, Trivy, Checkov) and DevSecOps target role.
 
 ### [9/10] DevSecOps Engineer — Qbadvisory
 - Location: Washington, D.C., US
 - URL: https://www.adzuna.com/details/5918982836?utm_medium=api&utm_source=632a28fd
-- Why: Direct DevSecOps target role supporting federal government AWS-based technology modernization program matching candidate's security expertise.
+- Why: Federal government AWS-based technology modernization program directly matches DevSecOps specialization and security/compliance background.
 
-### [9/10] DevOps Engineer (Remote) — CrowdStrike
+### [9/10] Azure Infrastructure Engineer — VDart Inc
+- Location: Alaska, US
+- URL: https://www.adzuna.com/details/5987221924?utm_medium=api&utm_source=632a28fd
+- Why: Remote Azure infrastructure role with production environment management matches Azure expertise (AKS, Key Vault, DevOps) and Infrastructure Engineer target.
+
+### [9/10] Azure Infrastructure Engineer — Vaco LLC
 - Location: Remote, US
-- URL: https://www.adzuna.com/details/5980361073?utm_medium=api&utm_source=632a28fd
-- Why: DevOps role at top-tier cybersecurity firm, 100% remote US, strong security focus aligns with candidate's DevSecOps expertise and certifications.
+- URL: https://www.adzuna.com/details/5976868913?utm_medium=api&utm_source=632a28fd
+- Why: 6-month contract-to-hire remote Azure infrastructure role directly aligns with Azure skills and Infrastructure Engineer target role.
 
-### [9/10] Engineer II - Site Reliability, Kubernetes (Remote, CST) — CrowdStrike
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989786513?utm_medium=api&utm_source=632a28fd
-- Why: Perfect SRE target role with Kubernetes specialization (CKA certified), remote US, top-tier cybersecurity company, matches all key expertise areas.
-
-### [8/10] Sr. IT DevOps Engineer — Precision System Design Inc.
-- Location: Remote
-- URL: https://www.adzuna.com/details/5990952240?utm_medium=api&utm_source=632a28fd
-- Why: Remote F100 contract role (8 months) matching your Fortune 100 background and infrastructure automation experience at senior level.
-
-### [8/10] DevOps Engineer, Remote - Contract — Xperteez Technology
-- Location: Remote
-- URL: https://www.adzuna.com/details/5967588655?utm_medium=api&utm_source=632a28fd
-- Why: Remote contract role emphasizing Kubernetes, Terraform, CI/CD, Python, and Linux—core skills from your resume with production-focused responsibilities.
-
-### [8/10] Azure Platform Engineer — Openkyber
-- Location: Remote
-- URL: https://www.adzuna.com/details/5985663527?utm_medium=api&utm_source=632a28fd
-- Why: Remote role focusing on AWS and AI services with platform engineering responsibilities that fit your cloud infrastructure and automation background.
-
-### [8/10] DevOps Engineer (Azure) — Hexaware Technologies, Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989979806?utm_medium=api&utm_source=632a28fd
-- Why: 100% remote W2 contract requiring 8 years CI/CD pipeline design and Azure knowledge, matching your AZ-104 certification and DevOps experience.
-
-### [8/10] Devops engineer — VDart Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989003862?utm_medium=api&utm_source=632a28fd
-- Why: Remote role requiring Azure DevOps, Azure Functions, Kubernetes, Python, and Terraform—all core competencies from your resume.
-
-### [8/10] Azure DevOps Engineer — Apex Systems
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5990076290?utm_medium=api&utm_source=632a28fd
-- Why: 6-month remote contract role for Azure DevOps engineer with architectural design and deployment responsibilities matching your Azure and DevOps background.
-
-### [8/10] Azure DevOps Engineer — SSN Group LLC
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5944891918?utm_medium=api&utm_source=632a28fd
-- Why: Remote role building and optimizing CI/CD pipelines, automating infrastructure, and implementing secure Azure deployments—direct fit with your Azure and DevOps expertise.
-
-### [8/10] Azure DevOps Engineer - Remote — SSN Group LLC
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5956243673?utm_medium=api&utm_source=632a28fd
-- Why: Remote role optimizing CI/CD pipelines, automating infrastructure, and implementing secure Azure deployment practices—strong match with your Azure DevOps and automation skills.
-
-### [8/10] Azure DevOps Engineer with GitHub — Saksoft
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989971924?utm_medium=api&utm_source=632a28fd
-- Why: Remote Azure DevOps role with GitHub experience requiring 15 years in CI/CD and infrastructure; note that Spanish language requirement may be a barrier if not spoken.
-
-### [8/10] Azure DevOps Engineer with Spanish — The Avian Consulting LLC
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989975570?utm_medium=api&utm_source=632a28fd
-- Why: Remote Azure DevOps role with migration project focus matching your infrastructure expertise, though Spanish language requirement is not listed in your resume.
-
-### [8/10] Senior Azure DevOps Engineer — ZipStaff
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5985932704?utm_medium=api&utm_source=632a28fd
-- Why: Remote contract senior Azure DevOps role for fintech client, aligning with your AZ-104 certification and Azure DevOps pipeline expertise.
-
-### [8/10] Azure DevOps Engineer — HAN IT Staffing Inc.
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5977371894?utm_medium=api&utm_source=632a28fd
-- Why: Remote W2/1099 Azure DevOps role supporting platform architectural design and deployment, matching your Azure infrastructure and DevOps background.
-
-### [8/10] Senior Azure DevOps Engineer — Cooperdyne Tech
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5967393686?utm_medium=api&utm_source=632a28fd
-- Why: Remote senior Azure DevOps role for higher education sector matching your Azure certification and DevOps pipeline expertise.
-
-### [8/10] Cloud Operations Engineer / SRE (AWS support) — IT Associates, Inc.
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989976542?utm_medium=api&utm_source=632a28fd
-- Why: 6-month remote AWS SRE contract supporting monitoring, incident management, and vulnerability remediation—solid match for your SRE target role and AWS skills.
-
-### [8/10] DevOps Engineer III — Pinnacle Technical Resources
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5991715711?utm_medium=api&utm_source=632a28fd
-- Why: 12-month remote DevOps/SRE role for AI/ML platform supporting Kubernetes and infrastructure management, matching your platform engineering and container orchestration expertise.
-
-### [8/10] Site Reliability Engineer (SRE) - Snowflake Cortex AWS Bedrock — Tekaccel, Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989974987?utm_medium=api&utm_source=632a28fd
-- Why: 7-12 year experience remote SRE role for AWS infrastructure supporting Snowflake and AI services, matching your SRE target role and AWS CloudWatch/monitoring expertise.
-
-### [8/10] Platform Engineer (Kubernetes) — Johnson Technology Systems Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5972869356?utm_medium=api&utm_source=632a28fd
-- Why: Hybrid remote platform engineer role for US Army project emphasizing Kubernetes expertise, aligning with your CKA/CKAD certifications and platform engineering target role.
-
-### [8/10] Remote Senior Azure DevOps Engineer — IKS Health Career
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5972470472?utm_medium=api&utm_source=632a28fd
-- Why: Remote senior Azure DevOps role matching your AZ-104 certification and comprehensive Azure DevOps pipeline and infrastructure automation expertise.
-
-### [8/10] Senior Azure Data & DevOps Engineer - Remote / Telecommute — Cynet Systems
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989970379?utm_medium=api&utm_source=632a28fd
-- Why: Remote senior Azure DevOps role building and operating data platforms with CI/CD focus, matching your Azure expertise and infrastructure automation background.
-
-### [8/10] DevOps Engineer — Apex Systems
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989976565?utm_medium=api&utm_source=632a28fd
-- Why: Partial remote DevOps role in Sacramento supporting cloud configuration, CI/CD, and infrastructure automation, though partial remote status is slightly below your full-remote preference.
-
-### [8/10] Senior DevOps Engineer Remote (Chicago) — Jobgether
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5987542178?utm_medium=api&utm_source=632a28fd
-- Why: Senior-level DevOps role with remote flexibility and direct match to target role and skills.
-
-### [8/10] Senior DevOps Engineer Remote (New York) — Jobgether
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5987661046?utm_medium=api&utm_source=632a28fd
-- Why: Senior-level DevOps engineer position fully remote in US with alignment to core DevOps experience.
-
-### [8/10] Senior Cloud DevOps Engineer — Strategic Staffing Solutions
-- Location: Remote (St. Louis, MO - CST)
-- URL: https://www.adzuna.com/details/5976298030?utm_medium=api&utm_source=632a28fd
-- Why: Senior-level cloud DevOps with design and automation focus; remote contract role in US timezone.
-
-### [8/10] Senior DevOps Engineer Remote (Boston) — Jobgether
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5987674310?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps role matching target seniority and skills with US remote flexibility.
-
-### [8/10] DevOps Engineer (Remote) — Smartsuite
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5956837665?utm_medium=api&utm_source=632a28fd
-- Why: Hands-on senior DevOps role focused on cloud infrastructure reliability, security, and scalability; direct skill match.
-
-### [8/10] DevOps IAC Developer — Xoriant Corporation
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5955025486?utm_medium=api&utm_source=632a28fd
-- Why: Azure IaC focus with Terraform/Ansible; 6-month contract remote role matches core infrastructure-as-code skills.
-
-### [8/10] Platform Engineer — Apex Systems
-- Location: Remote (Mission, Kansas)
-- URL: https://www.adsuna.com/details/5979704175?utm_medium=api&utm_source=632a28fd
-- Why: Enterprise infrastructure support and modernization; platform engineer title matches target roles.
-
-### [8/10] Cloud Infrastructure Platform Engineer — 1mind
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5990566669?utm_medium=api&utm_source=632a28fd
-- Why: Fully remote cloud infrastructure platform role aligns with platform engineer target and cloud expertise.
-
-### [8/10] DevOps Engineer — Pavago
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5971969215?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote DevOps with on-call and incident response focus; reliability and scalability emphasis matches SRE mindset.
-
-### [8/10] Senior DevOps Engineer Remote (San Francisco Bay Area) — Jobgether
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5987463627?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps role with remote flexibility despite Bay Area designation; strong target role match.
-
-### [8/10] Site Reliability Engineer (Top Secret Clearance) - Remote US — ICF
-- Location: Remote (Reston, Fairfax County, US)
-- URL: https://www.adzuna.com/details/5974703827?utm_medium=api&utm_source=632a28fd
-- Why: SRE role for mission-critical federal systems; FedRAMP/security clearance valuable, though clearance requirement may be barrier.
-
-### [8/10] Site Reliability Engineer (SRE) – AI / GPU Infrastructure - REMOTE — Synersys Technologies
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5989974720?utm_medium=api&utm_source=632a28fd
-- Why: Senior SRE role for cutting-edge AI infrastructure; $120/hr 1099 contract remote matches target SRE career path.
-
-### [8/10] AWS Platform / Infrastructure Engineer — IT Associates, Inc.
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5989970503?utm_medium=api&utm_source=632a28fd
-- Why: AWS infrastructure automation and migration focus; 6-month contract remote aligns with core AWS expertise.
-
-### [8/10] Senior API Cloud Platform Engineer — Veterans EZ Info, Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5971786267?utm_medium=api&utm_source=632a28fd
-- Why: Strong platform engineer alignment for federal healthcare modernization; slightly senior title but candidate's Fortune 100 experience and certifications qualify.
-
-### [8/10] Kubernetes Infrastructure Engineer — Sunrise Systems, Inc.
+### [9/10] Kubernetes Infrastructure Engineer — Sunrise Systems, Inc.
 - Location: Remote, US
 - URL: https://www.adzuna.com/details/5954525892?utm_medium=api&utm_source=632a28fd
-- Why: Excellent technical fit with Kubernetes expertise (CKA certified), 6-month contract remote role in target infrastructure engineer category.
+- Why: 6-month contract Kubernetes role perfectly matches CKA/CKAD certifications and extensive Kubernetes/EKS experience (Helm, Argo CD, KEDA, Istio).
 
-### [8/10] Google Cloud Platform Site Reliability Engineer DevOps — FlairTech Solutions
+### [8/10] Azure DevOps Engineer — SSN Group LLC
+- Location: Remote
+- URL: https://www.adzuna.com/details/5872303758?utm_medium=api&utm_source=632a28fd
+- Why: Long-term remote role requiring 8 years Azure DevOps experience; candidate exceeds requirement with strong Azure CI/CD background.
+
+### [8/10] DevOps Engineer (Azure) — Hexaware Technologies, Inc
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989979806?utm_medium=api&utm_source=632a28fd
+- Why: W2 contract requiring 8 years Azure CI/CD experience; candidate qualifies with AZ-104 cert and strong Azure DevOps background.
+
+### [8/10] Azure DevOps Engineer — Apex Systems
+- Location: Remote
+- URL: https://www.adzuna.com/details/5990076290?utm_medium=api&utm_source=632a28fd
+- Why: 6-month contract role for Azure DevOps Engineer fits candidate's Azure expertise and Azure DevOps pipeline background.
+
+### [8/10] DevSecOps Engineer — IMR Soft LLC
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989980794?utm_medium=api&utm_source=632a28fd
+- Why: 3-6 month contract emphasizing CI/CD pipeline automation and DevSecOps matches candidate's security and automation expertise.
+
+### [8/10] Azure DevOps Engineer — SSN Group LLC
+- Location: Remote
+- URL: https://www.adzuna.com/details/5944891918?utm_medium=api&utm_source=632a28fd
+- Why: Remote role building and optimizing Azure CI/CD pipelines and infrastructure automation aligns with candidate's Azure DevOps skills.
+
+### [8/10] Senior DevOps / Data Platform Engineer – GitHub & Databricks — Nexiva Inc
+- Location: Remote
+- URL: https://www.adzuna.com/details/5990439432?utm_medium=api&utm_source=632a28fd
+- Why: 6-month contract for 8-12 years IT engineering with GitHub and DevOps focus fits candidate's experience level and skill set.
+
+### [8/10] DevSecOps Engineer — SolutionIT, Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5934349580?utm_medium=api&utm_source=632a28fd
+- Why: 8 years DevOps/platform engineering requirement matches candidate's experience, with strong DevSecOps focus aligning to security skills.
+
+### [8/10] Azure DevOps Engineer with Spanish — The Avian Consulting LLC
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989975570?utm_medium=api&utm_source=632a28fd
+- Why: Azure DevOps with migration project focus aligns with candidate skills; Spanish requirement not met but technical fit is strong.
+
+### [8/10] Senior Azure DevOps Engineer — ZipStaff
+- Location: Remote
+- URL: https://www.adzuna.com/details/5985932704?utm_medium=api&utm_source=632a28fd
+- Why: Contract role for Senior Azure DevOps Engineer at fintech company matches candidate's Azure expertise and senior-level experience.
+
+### [8/10] Cloud Platform Engineer (AWS) — Akaasa Technologies
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989004665?utm_medium=api&utm_source=632a28fd
+- Why: 6+ years AWS requirement (candidate has this) with end-to-end design and infrastructure automation fits platform engineer target.
+
+### [8/10] Azure DevOps Engineer - Remote — SSN Group LLC
+- Location: Remote
+- URL: https://www.adzuna.com/details/5956243673?utm_medium=api&utm_source=632a28fd
+- Why: Remote Azure DevOps role building CI/CD pipelines and infrastructure automation leverages candidate's core Azure skillset.
+
+### [8/10] Devops Engineer — ITBMS Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5973199665?utm_medium=api&utm_source=632a28fd
+- Why: Sr. DevOps role requiring Jenkins, Docker, Kubernetes integration in Agile environment aligns with candidate's container and CI/CD expertise.
+
+### [8/10] Azure DevOps Engineer — HAN IT Staffing Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5977371894?utm_medium=api&utm_source=632a28fd
+- Why: W2/1099 remote Azure DevOps role supporting platform deployment matches candidate's Azure architecture and CI/CD background.
+
+### [8/10] AWS Cloud Operations / SRE Engineer — IT Associates, Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989970458?utm_medium=api&utm_source=632a28fd
+- Why: 6-month AWS SRE contract for monitoring, incident management, and vulnerability remediation fits candidate's SRE target and AWS skills.
+
+### [8/10] Senior DevOps Engineer, Azure — Kelly Services
+- Location: Remote
+- URL: https://www.adzuna.com/details/5930519325?utm_medium=api&utm_source=632a28fd
+- Why: Full-time remote SaaS role for Senior DevOps Engineer with $150-170K salary matches candidate's experience and Azure expertise.
+
+### [8/10] Senior Azure DevOps Engineer — Cooperdyne Tech
+- Location: Remote
+- URL: https://www.adzuna.com/details/5967393686?utm_medium=api&utm_source=632a28fd
+- Why: Senior Azure DevOps role for technology solutions provider matches candidate's Azure skills and senior experience level.
+
+### [8/10] Senior DevOps Engineer, Azure — Motion Recruitment Partners, LLC
+- Location: Remote
+- URL: https://www.adzuna.com/details/5928432206?utm_medium=api&utm_source=632a28fd
+- Why: Full-time remote SaaS role for Senior DevOps Engineer matches candidate's Azure proficiency and senior-level experience.
+
+### [8/10] DevOps Engineer III — Pinnacle Technical Resources
+- Location: Remote
+- URL: https://www.adzuna.com/details/5993845462?utm_medium=api&utm_source=632a28fd
+- Why: 12-month Seattle remote DevOps/SRE role for ML platform products fits candidate's DevOps III level and infrastructure expertise.
+
+### [8/10] Platform Engineer (Kubernetes) — Johnson Technology Systems Inc
+- Location: Remote (Hybrid option)
+- URL: https://www.adzuna.com/details/5972869356?utm_medium=api&utm_source=632a28fd
+- Why: US Army Kubernetes Platform Engineer role emphasizes container orchestration and aligns with candidate's CKA/CKAD certifications.
+
+### [8/10] Cloud Operations Engineer/ SRE (AWS support) — IT Associates, Inc.
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989976542?utm_medium=api&utm_source=632a28fd
+- Why: 6-month AWS SRE contract supporting cloud operations, monitoring, and incident response aligns with candidate's SRE skills.
+
+### [8/10] Senior Azure Data & DevOps Engineer - Remote / Telecommute — Cynet Systems
+- Location: Remote
+- URL: https://www.adzuna.com/details/5989970379?utm_medium=api&utm_source=632a28fd
+- Why: Senior Azure DevOps role with CI/CD infrastructure automation focus matches candidate's Azure expertise and experience level.
+
+### [8/10] Remote Senior Azure DevOps Engineer — IKS Health Career
+- Location: Remote
+- URL: https://www.adzuna.com/details/5972470472?utm_medium=api&utm_source=632a28fd
+- Why: Senior Azure DevOps Engineer for healthcare leader fits candidate's Azure pipeline, infrastructure automation, and senior experience.
+
+### [8/10] Senior DevOps Engineer Remote (Chicago) — Jobgether
+- Location: Chicago, Remote (USA)
+- URL: https://www.adzuna.com/details/5987542178?utm_medium=api&utm_source=632a28fd
+- Why: Senior-level DevOps role with remote option; direct experience match, though generic partner listing lacks specifics.
+
+### [8/10] Senior DevOps Engineer Remote (Boston) — Jobgether
+- Location: Boston, Remote (USA)
+- URL: https://www.adzuna.com/details/5987674310?utm_medium=api&utm_source=632a28fd
+- Why: Senior DevOps with remote flexibility; meets role and location preferences, though partner listing has limited detail.
+
+### [8/10] Senior Cloud DevOps Engineer — Strategic Staffing Solutions
+- Location: St. Louis, MO (Remote, CST)
+- URL: https://www.adzuna.com/details/5976298030?utm_medium=api&utm_source=632a28fd
+- Why: Senior-level cloud DevOps with full remote option; contract role in target seniority range.
+
+### [8/10] Senior DevOps Engineer Remote (New York) — Jobgether
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5987661046?utm_medium=api&utm_source=632a28fd
+- Why: Senior DevOps role, remote-first; direct experience match, limited detail from partner listing.
+
+### [8/10] Cloud DevOps Engineer – Scientific Applications — Select Source Solutions
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5962229972?utm_medium=api&utm_source=632a28fd
+- Why: Cloud DevOps modernization and migration work matches infrastructure automation and cloud migration expertise.
+
+### [8/10] DevOps Engineer (Remote) — Smartsuite
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5956837665?utm_medium=api&utm_source=632a28fd
+- Why: Senior DevOps role with hands-on reliability, security, and scalability focus; direct alignment with SRE and infrastructure expertise.
+
+### [8/10] Infrastructure Engineer — TEKsystems c/o Allegis Group
+- Location: Remote (EST, USA)
+- URL: https://www.adzuna.com/details/5993331825?utm_medium=api&utm_source=632a28fd
+- Why: Azure infrastructure engineer designing and deploying cloud solutions remotely; matches Azure and infrastructure background.
+
+### [8/10] Cloud Infrastructure Platform Engineer — 1mind
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5990566669?utm_medium=api&utm_source=632a28fd
+- Why: Cloud infrastructure platform engineer fully remote, unrestricted location; direct platform engineering expertise match.
+
+### [8/10] Senior Devops Engineer — Yakshna Solutions, Inc.
+- Location: Herndon, VA / Remote (USA)
+- URL: https://www.adzuna.com/details/5993464947?utm_medium=api&utm_source=632a28fd
+- Why: Senior Cloud DevOps role with remote flexibility; CMMI/ISO certifications suggest enterprise governance maturity.
+
+### [8/10] DevOps Engineer — Pavago
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5971969215?utm_medium=api&utm_source=632a28fd
+- Why: Full-time remote DevOps role with on-call rotation and incident response; hands-on reliability and production support aligned.
+
+### [8/10] Platform Engineer III - Remote — Genesis10
+- Location: Akron, OH (Remote, 24-month contract)
+- URL: https://www.adzuna.com/details/5993846967?utm_medium=api&utm_source=632a28fd
+- Why: Platform Engineer III with high compensation ($110-$126/hr); long-term contract, excellent seniority match for platform role.
+
+### [8/10] Senior DevOps Engineer Remote (San Francisco Bay Area) — Jobgether
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5987463627?utm_medium=api&utm_source=632a28fd
+- Why: Senior DevOps role with remote flexibility; direct experience level match, generic partner listing.
+
+### [8/10] Platform Engineer III - Remote — Genesis10
+- Location: Akron, OH (Remote, 24-month contract)
+- URL: https://www.adzuna.com/details/5989979505?utm_medium=api&utm_source=632a28fd
+- Why: Duplicate of #28—Platform Engineer III remote role, 24-month utility company contract, strong compensation.
+
+### [8/10] GitOps Platform Engineer — Bright Vision Technologies
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5986051333?utm_medium=api&utm_source=632a28fd
+- Why: GitOps platform engineer role; Argo CD and Flux expertise directly relevant, full remote opportunity.
+
+### [8/10] Senior Cloud Engineer – Ransomware Protection (Azure)—Remote — DELTASOFT SOLUTIONS LLC
 - Location: Remote, US
-- URL: https://www.adzuna.com/details/5989971199?utm_medium=api&utm_source=632a28fd
-- Why: SRE target role with 5-7 years experience requirement matching candidate profile; GCP is secondary skill but AWS/Kubernetes expertise transfers well.
+- URL: https://www.adzuna.com/details/5968052579?utm_medium=api&utm_source=632a28fd
+- Why: Senior Azure cloud role with security focus aligns with Azure infrastructure and DevSecOps expertise, though title says "Senior" and candidate prefers non-lead roles.
 
-### [8/10] Sr. DevOps Engineer — Forta Solutions
-- Location: Remote, Colorado
-- URL: https://www.adzuna.com/details/5958262690?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps role, remote eligible, competitive $125-150K salary range, strong technical fit with candidate's Fortune 100 background.
+### [8/10] DevOps Engineer — Knowledge Management, Inc.
+- Location: Woodbridge, Prince William County, US
+- URL: https://www.adzuna.com/details/5981202411?utm_medium=api&utm_source=632a28fd
+- Why: DevOps Engineer role at minority-owned defense contractor aligns with core DevOps skillset and experience with Fortune 100 companies.
 
-### [8/10] Senior DevOps Engineer — BitSight Technologies
-- Location: Remote (Boston-based), US
-- URL: https://www.adzuna.com/details/5956657459?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps role at cybersecurity/risk management company with implied remote work; aligns with security expertise and senior level experience.
+### [8/10] DevOps Engineer — Initiate Government Solutions
+- Location: Remote, US (Washington, D.C.)
+- URL: https://www.adzuna.com/details/5955394100?utm_medium=api&utm_source=632a28fd
+- Why: Fully remote federal IT services DevOps role matches 6+ years experience and government sector familiarity with security-focused background.
 
-### [8/10] Advisor AWS Cloud Engineer - 100% Remote — Floga technologies
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989980827?utm_medium=api&utm_source=632a28fd
-- Why: AWS Cloud Engineer role matching candidate's core AWS expertise (EKS, EC2, RDS, Lambda) with explicit 100% remote US position.
+### [8/10] Site Reliability Engineer (Top Secret Clearance) - Remote US — ICF
+- Location: Remote, US (Reston, VA)
+- URL: https://www.adzuna.com/details/5975004391?utm_medium=api&utm_source=632a28fd
+- Why: Senior SRE role supporting federal systems matches target SRE career path and federal/security expertise, though clearance requirement may be barrier.
 
-### [8/10] DevOps Engineer IV - REMOTE — Net Health
-- Location: Remote (Pittsburgh-based), US
-- URL: https://www.adzuna.com/details/5947789699?utm_medium=api&utm_source=632a28fd
-- Why: DevOps IV role explicitly remote eligible, healthcare tech company, senior level matches candidate's Fortune 100 experience and certifications.
-
-### [8/10] Cloud Engineer - Remote - US — Valsoft Corporation
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5986934953?utm_medium=api&utm_source=632a28fd
-- Why: Cloud Engineer target role managing Azure Government environments, remote US, strong government/compliance focus matching FedRAMP expertise.
-
-### [8/10] Sr. DevOps Engineer (REMOTE) — Cyware
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5904893654?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps role at cybersecurity company, explicit remote option, VP-level reporting suggests substantial technical leadership opportunity.
+### [8/10] Engineer II - Site Reliability, Kubernetes (Remote, CST) — CrowdStrike
+- Location: Remote, US (Texas)
+- URL: https://www.adzuna.com/details/5989786513?utm_medium=api&utm_source=632a28fd
+- Why: Kubernetes-focused SRE role at cybersecurity leader matches CKA certification and Kubernetes mastery from 6+ years DevOps background.
 
 ### [8/10] Engineer II - Site Reliability, Kubernetes (Remote, CST) — CrowdStrike
 - Location: Remote, US
 - URL: https://www.adzuna.com/details/5990961344?utm_medium=api&utm_source=632a28fd
-- Why: Duplicate SRE/Kubernetes role with CrowdStrike, perfect technical match (CKA, Kubernetes, security focus), 100% remote US-based.
+- Why: Kubernetes-focused SRE role at cybersecurity leader matches CKA certification and Kubernetes mastery from 6+ years DevOps background.
 
-### [8/10] Platform Engineer (Fully Remote USA) — STAND 8
+### [8/10] Sr. DevOps Engineer (REMOTE) — Cyware
 - Location: Remote, US
-- URL: https://www.adzuna.com/details/5989971657?utm_medium=api&utm_source=632a28fd
-- Why: Platform Engineer target role with explicit fully remote USA designation, IT solutions provider aligns with infrastructure/DevOps career path.
+- URL: https://www.adzuna.com/details/5904893654?utm_medium=api&utm_source=632a28fd
+- Why: Senior DevOps role in cybersecurity organization matches core expertise and security focus, though senior title may exceed target level.
+
+### [7/10] GCP DevOps Engineer — Conquest Tech Solutions Inc
+- Location: Remote (CST/EST)
+- URL: https://www.adzuna.com/details/5987223317?utm_medium=api&utm_source=632a28fd
+- Why: GCP, Kubernetes, Terraform match well, though candidate has only basic GCP experience; still strong fit for other skills.
 
 ### [7/10] Senior Azure Data & DevOps Engineer - Remote / Telecommute — CYNET SYSTEMS
-- Location: Remote, US
+- Location: Remote
 - URL: https://www.adzuna.com/details/5989004988?utm_medium=api&utm_source=632a28fd
-- Why: Remote role building data pipelines with CI/CD and cloud infrastructure automation, though data platform focus is secondary to pure DevOps.
+- Why: Azure infrastructure automation and CI/CD focus aligns well, though data pipeline specialization (Fabric) is secondary skill area.
 
-### [7/10] Senior DevOps / Data Platform Engineer – GitHub & Databricks — Nexiva Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5990439432?utm_medium=api&utm_source=632a28fd
-- Why: 6-month remote contract requiring 8-12 years IT engineering with GitHub and DevOps focus, though Databricks specialization is less aligned with your core skills.
+### [7/10] Azure DevOps Engineer with GitHub - Dallas, TX — Saksoft
+- Location: Remote (Hybrid onsite option)
+- URL: https://www.adzuna.com/details/5989971924?utm_medium=api&utm_source=632a28fd
+- Why: Azure DevOps and GitHub skills match well, though 15 years requirement exceeds candidate's 6 years and Spanish language required.
 
-### [7/10] Cloud and DevOps Engineer — Akaasa Technologies
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5985662535?utm_medium=api&utm_source=632a28fd
-- Why: Remote cloud and DevOps role with ASAP start date, though listing mentions 3 days onsite which conflicts with your US-remote-only preference.
-
-### [7/10] Cloud Platform Engineer (AWS) — Akaasa Technologies
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989004665?utm_medium=api&utm_source=632a28fd
-- Why: 100% remote AWS platform engineer role, though it requires specific domain experience in Health & Life Sciences or Payment Integrity, which isn't mentioned in your background.
-
-### [7/10] Senior DevOps / Data Platform Engineer GitHub & Databricks — Innoppl, Inc
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5989968811?utm_medium=api&utm_source=632a28fd
-- Why: 6-month remote contract requiring 10 years IT engineering with GitHub and DevOps focus, though Databricks specialization adds complexity beyond your core DevOps expertise.
-
-### [7/10] Senior Application Developer / AWS DevOps Engineer — VetRamp
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5977881648?utm_medium=api&utm_source=632a28fd
-- Why: Remote role emphasizing application development over pure DevOps/infrastructure, though AWS expertise requirement aligns with your background.
-
-### [7/10] Cloud DevOps Engineer – Scientific Applications — Select Source Solutions
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5962229972?utm_medium=api&utm_source=632a28fd
-- Why: Cloud modernization and migration role matching infrastructure expertise; remote US position fits target criteria.
-
-### [7/10] Senior DevOps — KēSTA I.T.
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5960194906?utm_medium=api&utm_source=632a28fd
-- Why: Production reliability and monitoring focus aligns with SRE mindset; remote US position.
+### [7/10] DevOps Engineer — Apex Systems
+- Location: Sacramento, CA (Partial Remote)
+- URL: https://www.adzuna.com/details/5989976565?utm_medium=api&utm_source=632a28fd
+- Why: DevOps engineer supporting cloud CI/CD aligns with skills; partial remote acceptable as hybrid option available.
 
 ### [7/10] DevOps Engineer (Remote) — Koniag Government Services
-- Location: Remote (Washington D.C.)
-- URL: https://www.adzuna.com/details/5970128320?utm_medium=api&utm_source=632a28fd
-- Why: Cloud DevOps configuration role; remote US-based government contracting with FedRAMP experience likely valued.
+- Location: Remote (Washington, D.C., USA)
+- URL: https://www.adsuna.com/details/5970128320?utm_medium=api&utm_source=632a28fd
+- Why: Cloud DevOps configuration engineer for government work; FedRAMP experience valuable, government contracting context good fit.
 
 ### [7/10] Infrastructure Engineer — Tap Growth ai
-- Location: Remote (Jersey City area, US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5986265440?utm_medium=api&utm_source=632a28fd
-- Why: Kubernetes and infrastructure support requirements match; Kafka experience adds operational depth.
+- Why: Kubernetes infrastructure with strong technical communication; good fit for platform engineering and cloud infrastructure expertise.
 
 ### [7/10] Infrastructure Engineer — Apex Systems
-- Location: Partial Remote (Greenville, South Carolina)
+- Location: Greenville, SC (Partial Remote)
 - URL: https://www.adzuna.com/details/5969538980?utm_medium=api&utm_source=632a28fd
-- Why: Infrastructure ownership and automation focus; partial remote acceptable with Greenville SC location.
+- Why: Infrastructure engineer as primary owner of cloud operations; partial remote acceptable, aligns with infrastructure target roles.
 
 ### [7/10] DevOps Engineer — QUANTUM TECHNOLOGIES LLC
-- Location: Remote (US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5989974539?utm_medium=api&utm_source=632a28fd
-- Why: 12-month contract role with general DevOps build/deploy/monitor responsibilities; C2C/1099 with GC-EAD eligibility.
+- Why: 12-month contract remote DevOps role; general scope matches core skills, though limited details provided.
 
-### [7/10] OpenShift Platform Engineer — Bright Vision Technologies
-- Location: Remote (Cincinnati, Hamilton County, US)
-- URL: https://www.adzuna.com/details/5985743323?utm_medium=api&utm_source=632a28fd
-- Why: OpenShift container platform expertise matches RHEL/Kubernetes background; remote consulting role.
+### [7/10] Technical Consultant - DevOps Engineer — Xoriant Corporation
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5936672099?utm_medium=api&utm_source=632a28fd
+- Why: 4-month DevOps technical consultant role; short-term contract, matches infrastructure automation and cloud expertise.
+
+### [7/10] Site Reliability Engineer (Top Secret Clearance) - Remote US — ICF
+- Location: Remote (USA, Federal)
+- URL: https://www.adzuna.com/details/5974703827?utm_medium=api&utm_source=632a28fd
+- Why: Senior SRE for mission-critical federal systems; clearance requirement and government work aligned with FedRAMP background.
 
 ### [7/10] DevOps Engineer (MCCF- Healthcare Systems) — HigherEchelon
-- Location: Remote (US)
+- Location: Remote (USA)
 - URL: https://www.adzuna.com/details/5931733852?utm_medium=api&utm_source=632a28fd
-- Why: DevOps for healthcare systems supporting Department of Veterans Affairs; remote US position with government focus.
+- Why: DevOps for healthcare/federal systems supporting VA; relevant government experience, remote option available.
 
-### [7/10] Google Cloud Platform Engineer — Bright Vision Technologies
-- Location: Remote (Dallas, Texas)
-- URL: https://www.adzuna.com/details/5983532761?utm_medium=api&utm_source=632a28fd
-- Why: GCP specialist role; consulting company with remote flexibility, though GCP is secondary skill in resume.
+### [7/10] Site Reliability Engineer (SRE) – AI / GPU Infrastructure - REMOTE — Synersys Technologies
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5989974720?utm_medium=api&utm_source=632a28fd
+- Why: Senior SRE role for AI infrastructure at high contract rate ($120/hr 1099); infrastructure focus matches, AI/GPU specialization less common.
+
+### [7/10] L5 Network Engineer (AWS Cloud) — Vaco LLC
+- Location: Remote, US (Dallas)
+- URL: https://www.adzuna.com/details/5970055644?utm_medium=api&utm_source=632a28fd
+- Why: 3-month remote AWS contract has strong salary and AWS expertise match, though "Network Engineer" role title differs from target DevOps/Cloud Engineering focus.
 
 ### [7/10] Senior Cloud Engineer – Ransomware Protection (Azure)—Remote — DELTASOFT SOLUTIONS LLC
-- Location: Remote (US)
+- Location: Remote, US
 - URL: https://www.adzuna.com/details/5968052579?utm_medium=api&utm_source=632a28fd
-- Why: Azure cloud engineering with security focus (ransomware protection); remote US role matches Azure AZ-104 certification.
+- Why: Azure cloud engineering role with security specialization matches infrastructure expertise, though "Senior" title preference leans toward non-lead positions.
 
-### [7/10] DevOps Engineer — Knowledge Management, Inc.
-- Location: Woodbridge, Prince William County, US
-- URL: https://www.adzuna.com/details/5981202411?utm_medium=api&utm_source=632a28fd
-- Why: DevOps target role at defense-focused company; location unclear if remote-eligible but within US, candidate should verify remote flexibility.
+### [7/10] DevOps Engineer — Bowman
+- Location: Remote, US (Reston, VA)
+- URL: https://www.adzuna.com/details/5964470141?utm_medium=api&utm_source=632a28fd
+- Why: Remote DevOps role at established defense/government contractor aligns with core skillset and federal sector experience.
 
 ### [7/10] Senior DevOps Engineer (Jenkins) — iSpace, Inc
-- Location: Remote (Brentwood, TN with optional 3 days/month onsite)
+- Location: Remote, US (Brentwood, TN option available)
 - URL: https://www.adzuna.com/details/5989975456?utm_medium=api&utm_source=632a28fd
-- Why: Strong DevOps match with Jenkins expertise and primarily remote option; seniority level and certification portfolio align well.
+- Why: Senior Jenkins-focused DevOps role with remote/hybrid flexibility matches CI/CD expertise (Jenkins, GitHub Actions, Azure DevOps).
 
-### [7/10] Senior DevOps / Data Platform Engineer — Aneka Talent Solutions
+### [7/10] Sr. DevOps Engineer — Forta Solutions
+- Location: Remote, US (Colorado)
+- URL: https://www.adzuna.com/details/5958262690?utm_medium=api&utm_source=632a28fd
+- Why: Senior DevOps role at mortgage tech company in remote Colorado location with strong salary range ($125-150k) matches experience level.
+
+### [7/10] DevOps Engineer — CrowdStrike
 - Location: Remote, US
-- URL: https://www.adzuna.com/details/5989977473?utm_medium=api&utm_source=632a28fd
-- Why: DevOps platform engineer focus with GitHub expertise and 6-month contract; "Data Platform" element is secondary to core DevOps responsibilities.
+- URL: https://www.adzuna.com/details/5980361073?utm_medium=api&utm_source=632a28fd
+- Why: DevOps Engineer role at global cybersecurity leader matches core skillset and remote US requirement, strong company reputation.
 
-### [7/10] DevOps Engineer — Initiate Government Solutions
-- Location: Remote, Washington D.C., US
-- URL: https://www.adzuna.com/details/5955394100?utm_medium=api&utm_source=632a28fd
-- Why: DevOps target role at woman-owned government IT services provider, fully remote nationwide, strong government sector alignment.
-
-### [7/10] DevOps Engineer — ABC Legal Services
+### [7/10] Cloud Engineer - Remote - US — Valsoft Corporation
 - Location: Remote, US
-- URL: https://www.adzuna.com/details/5945436814?utm_medium=api&utm_source=632a28fd
-- Why: DevOps target role at national services company with implied remote option; limited technical detail but remote US eligibility confirmed.
+- URL: https://www.adzuna.com/details/5986934953?utm_medium=api&utm_source=632a28fd
+- Why: Microsoft Azure Government cloud engineer role building state rehabilitation agency systems matches Azure expertise and infrastructure focus.
 
-### [6/10] Azure DevOps Engineer — SSN Group LLC
+### [7/10] Platform Engineer (Fully Remote USA) — STAND 8
 - Location: Remote, US
-- URL: https://www.adzuna.com/details/5872303758?utm_medium=api&utm_source=632a28fd
-- Why: Long-term remote Azure role, but requires 8 years specifically with Azure DevOps Pipelines/Repos, which is more specialized than your broader DevOps skill set.
+- URL: https://www.adzuna.com/details/5989971657?utm_medium=api&utm_source=632a28fd
+- Why: Fully remote Platform Engineer role at multi-office IT solutions firm aligns with platform engineering target role and DevOps background.
 
-### [6/10] Mobile DevOps Engineer — Talent Groups
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5989981117?utm_medium=api&utm_source=632a28fd
-- Why: CI/CD pipeline focus matches core skills, though mobile-specific specialization is narrow for general DevOps background.
+### [6/10] Cloud and DevOps Engineer — Akaasa Technologies
+- Location: Remote
+- URL: https://www.adzuna.com/details/5985662535?utm_medium=api&utm_source=632a28fd
+- Why: DevOps role requires 3 days onsite in NYC which conflicts with candidate's remote preference, though skills otherwise align.
+
+### [6/10] Sr. Network DevOps Engineer — Sunrise Systems, Inc.
+- Location: Remote (USA)
+- URL: https://www.adzuna.com/details/5989975150?utm_medium=api&utm_source=632a28fd
+- Why: Network-focused DevOps is adjacent; 7-month contract remote, but network specialization outside core cloud/container focus.
+
+### [6/10] AI Agent & Platform Engineer — Apex Systems
+- Location: Chicago, IL (Partial Remote)
+- URL: https://www.adzuna.com/details/5989976129?utm_medium=api&utm_source=632a28fd
+- Why: AI/ML platform engineering is specialized niche; partial remote acceptable, but AI-specific infrastructure less aligned with core DevOps.
+
+### [6/10] Dynatrace Platform Engineer — Bright Vision Technologies
+- Location: Cincinnati, OH (USA)
+- URL: https://www.adzuna.com/details/5986316150?utm_medium=api&utm_source=632a28fd
+- Why: Dynatrace-focused platform engineer; monitoring tool specialization (Prometheus/Grafana/Datadog experience exists), but location not explicitly remote.
+
+### [6/10] Google Cloud Platform Engineer — Bright Vision Technologies
+- Location: Dallas, TX (USA)
+- URL: https://www.adzuna.com/details/5986091686?utm_medium=api&utm_source=632a28fd
+- Why: GCP platform engineer; candidate has GCP basic skills, but role lacks explicit remote confirmation and location not in Minnesota.
+
+### [6/10] DevOps Engineer — C&F
+- Location: Remote, US (Loveland, CO)
+- URL: https://www.adzuna.com/details/5961366538?utm_medium=api&utm_source=632a28fd
+- Why: DevOps Engineer at data management/analytics company matches core role, though limited job description details provided.
