@@ -1,7 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-08 01:42 UTC
-Total jobs (24h window): 453
+Generated: 2026-12-08 23:18 UTC
+Total jobs (24h window): 490
 
 - [Cloud / DevOps Engineer (AWS) — W2 — USA](https://www.adzuna.com/details/5993820717?utm_medium=api&utm_source=632a28fd)
   - Company: Kani Solutions | US
@@ -1814,3 +1814,151 @@ Total jobs (24h window): 453
 - [Kubernetes Engineer](https://www.adzuna.com/details/5727641551?utm_medium=api&utm_source=632a28fd)
   - Company: Ascension Federal Services | Orlando, Orange County
   - Kubernetes Engineer (Remote) Location: Orlando, FL, 32801 Job Description: We are seeking a highly skilled Kubernetes En...
+
+- [Kubernetes DevOps Engineer - W2 Only - CITIZENS ONLY](https://www.adzuna.com/land/ad/5995031019?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=5CB4510443FE378532CFC378730F923485E61933)
+  - Company: Symphony Corporation | US
+  - Title: Kubernetes DevOps Engineer - REMOTE ROLE W2 Only CITIZENS ONLY Role Description Kubernetes Platform Administrator...
+
+- [DevOps Engineer with Workday Environment](https://www.adzuna.com/land/ad/5994980181?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=A2BB02424FFDE1C29D622931A35808A4001C66C4)
+  - Company: P2PSoftTek Inc | US
+  - Job role: DevOps Engineer. Location: Remote Job Description: Well versed with AWS in a Workday environment and has manag...
+
+- [DevOps Engineer](https://www.adzuna.com/land/ad/5994978688?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=A7C0B62A40779F28713D2C59AAE7D3DF1292950F)
+  - Company: Triad Technology Group | US
+  - SNAPSHOT: Title: DevOps Engineer Location: 100% Remote Comp: $100-125k ITAR Requirement: This position may involve acces...
+
+- [Google Cloud Platform Cloud Migration / DevOps Engineer](https://www.adzuna.com/land/ad/5994976415?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=B98EA0301505F4868276AACACEDE46FFCAF4503F)
+  - Company: Kforce Technology Staffing | Greenwood Village, Arapahoe County
+  - RESPONSIBILITIES: Kforce has a client that is seeking a Google Cloud Platform Cloud Migration/DevOps Engineer for a 100%...
+
+- [Google Cloud Platform Cloud Migration / DevOps Engineer](https://www.adzuna.com/land/ad/5994890707?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=C01333C1233ED6F41E4EF5C17179F33C372A8F8D)
+  - Company: Innovative Information Technologies, Inc | US
+  - Google Cloud Platform Cloud Migration / DevOps Engineer Location: 100% Remote Employment Type: 11 months Contract We are...
+
+- [Client Platform Engineer (DevOps / SRE)](https://www.adzuna.com/land/ad/5994563721?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=D3768F712809EB2C7B2D281DE64BDBAB6D6903C2)
+  - Company: TEKsystems | Alameda Pt, Alameda County
+  - Description Client Platform Engineer (DevOps / SRE) Contract (Remote US) We need a hands-on Client Platform Engineer wit...
+
+- [Senior Devops Engineer](https://www.adzuna.com/land/ad/5994489383?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=0458AA077C20F3D1D9A5D20A9B712D5A20B463B9)
+  - Company: Yakshna Solutions, Inc. | US
+  - Job Title: Senior Cloud Devops Engineer Location: Herndon, VA/Remote Yakshna Solutions, Inc., (YSI) is a CMMI Level 3 as...
+
+- [Senior Cloud Devops Engineer](https://www.adzuna.com/land/ad/5994486179?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=1D2186CE57C5BCD336F2E1081F716CC6C90920BC)
+  - Company: Yakshna Solutions, Inc. | US
+  - Job Title: Senior Cloud Devops Engineer Location: Herndon, VA/Remote Yakshna Solutions, Inc., (YSI) is a CMMI Level 3 as...
+
+- [DevOps Engineer - Remote](https://www.adzuna.com/land/ad/5993927131?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=EC86E07A72CAAB2D3093DE71D509B4FDD49335DB)
+  - Company: ApTask Global Workforce | Hayes Valley, San Francisco
+  - Aptask Global Workforce (AGW) is seeking a DevOps Engineer for a Remote position with a Leading Technology Firm located ...
+
+- [DevOps Engineer](https://www.adzuna.com/land/ad/5977680413?se=xvAQsl3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=66DD3DBD6EF465312906E3D8F9C7436B82DDCE96)
+  - Company: Knowledge Management, Inc | Woodbridge, Prince William County
+  - Knowledge Management, Inc. (KMI) has the leadership and experience to deliver innovative technology, logistics and manag...
+
+- [Senior DevOps Engineer, Azure](https://www.adzuna.com/details/5966766730?utm_medium=api&utm_source=632a28fd)
+  - Company: Motion Recruitment | Philadelphia, Philadelphia County
+  - Philadelphia, Pennsylvania 100% Remote Full Time $150k - $170k This smaller SaaS company is hiring a Senior DevOps Engin...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/land/ad/5994786681?se=CgXfs13z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=B765AD9AE3B55BACF7F58C041192E5524A95D908)
+  - Company: SitusAMC | Concord, Merrimack County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Site Reliability Engineer (Public Safety Software) - Remote](https://www.adzuna.com/details/5994059842?utm_medium=api&utm_source=632a28fd)
+  - Company: CentralSquare Technologies | US
+  - What We’re About At CentralSquare, we don’t just build software - we power public servants and uplift communities with H...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955729733?se=etrUtF3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=60F786E145F0D945B566B06E8E4BD1F37182909F)
+  - Company: SitusAMC | Nashville, Davidson County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Remote](https://www.adzuna.com/land/ad/5955728942?se=etrUtF3z8RGl-7ufoE8BoQ&utm_medium=api&utm_source=632a28fd&v=E8E4A49DB390DA60527F30BB5E7A466AA83BB316)
+  - Company: SitusAMC | Uptown, Marion County
+  - Remote Remote Full time JR03313 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [AWS Data Engineer- Remote-USC Only](https://www.adzuna.com/land/ad/5995029920?se=SCULtl3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=CE80A6FF1305A492680546BE8B8F84E906A14E0B)
+  - Company: Pilvi Systems | US
+  - Job Title : Data Platform Engineer – Terraform & AWS REMOTE Skill Cluster : Data-AWS Redshift with AWS NativeServices,EM...
+
+- [Data Platform Engineer](https://www.adzuna.com/land/ad/5994976653?se=SCULtl3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=F227F66DC5DB4A4DE680D3ABCBF095EA6CB3386A)
+  - Company: Sensiple Inc. | US
+  - Hello, This is Kiruthika from Sensiple. Please share your resume if you are interested with the below role. Job Title: D...
+
+- [Platform Engineer II](https://www.adzuna.com/details/5994904191?utm_medium=api&utm_source=632a28fd)
+  - Company: ISI Enterprises | US
+  - Platform Engineer II Location: Remote (hybrid option in Reston, VA) Type: Full Time About the Role IsI Enterprises is se...
+
+- [OpenShift Platform Engineer](https://www.adzuna.com/details/5994903845?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Kearney, Buffalo County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Google Cloud Platform Engineer](https://www.adzuna.com/details/5994903831?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | San Antonio, Bexar County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [GitOps Platform Engineer](https://www.adzuna.com/details/5994903838?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | San Antonio, Bexar County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Data Platform Engineer – Terraform & AWS](https://www.adzuna.com/land/ad/5994891702?se=SCULtl3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=6CA8F23B059145D46F899D36C8F4BFB40EC5EEC3)
+  - Company: HPTech Inc. | US
+  - Data Platform Engineer – Terraform & AWS Location: 100% Remote – USA (  Primary Skill : Snowflake, Python, SQL, dbt, AWS...
+
+- [Power Platform Engineer](https://www.adzuna.com/land/ad/5994891043?se=SCULtl3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=FD9C24C61F11277A4F436C5213DC54748D967D3B)
+  - Company: Vision Square | US
+  - Title: Power Platform Engineer Location: Remote Description: The Platform Engineer will be responsible for ensure the pl...
+
+- [Senior Automotive Linux Platform & Container Engineer](https://www.adzuna.com/land/ad/5994732713?se=SCULtl3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=D7A711B1213E3B5A731F09C7470F8AF88A4C32F4)
+  - Company: Diverse Lynx | Lisle, DuPage County
+  - Job Description Job Description Disclaimer: Diverse Lynx LLC is an Equal Opportunity Employer. All applicants and employ...
+
+- [Google Cloud Platform - AI/ML Engineer II (Fulltime Remote)](https://www.adzuna.com/land/ad/5994692940?se=SCULtl3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=32B5C49FE1CBF9CEBEC2B534BD8A5EBA166ECBBD)
+  - Company: TEKsystems c/o Allegis Group | Highland Park, Dallas
+  - Description Think of TEKsystems Global Services (TGS) as the growth solution for enterprises today. We unleash growth th...
+
+- [Senior OpenShift Platform Engineer (1.6 Migration), Remote](https://www.adzuna.com/details/5994066034?utm_medium=api&utm_source=632a28fd)
+  - Company: Stellent IT LLC | US
+  - Hello, I hope you are doing well! My name is Aditya Kumar from Stellent IT LLC. I am reaching out to you on an new job o...
+
+- [Cloud Landing Zone Engineer](https://www.adzuna.com/details/5994903817?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Omaha, Douglas County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Genesys Cloud CX Engineer | Remote](https://www.adzuna.com/land/ad/5994890696?se=2uEFuF3z8RGQ_dNvClMZTQ&utm_medium=api&utm_source=632a28fd&v=6270294A542BFB9408F3E6EABE13C81AF3EAFE57)
+  - Company: Healthcare Triangle Inc | US
+  - Role: Genesys Cloud CX Configuration & Engineering Specialist Location: Remote Employment Type: Contract Key Technical R...
+
+- [QA Engineer – Application Migration & Cloud Validation :: 100% Remote](https://www.adzuna.com/details/5994066036?utm_medium=api&utm_source=632a28fd)
+  - Company: Stellent IT LLC | US
+  - Job Title: QA Engineer Application Migration & Cloud Validation Location: 100% Remote Experience: 10 years overall Descr...
+
+- [Datacenter Infrastructure Engineer with VXLAN and Arista | Must work on W2](https://www.adzuna.com/land/ad/5994781418?se=ppvYuV3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=9635ADA550A2E3E94104B3BAAB969B1DAA36CD37)
+  - Company: Pull Skill Technologies | US
+  - Role: Datacenter Infrastructure Engineers with VXLAN and Arista Location: Remote There are 20 openings, minimum 2-to-5-y...
+
+- [Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home - M](https://www.adzuna.com/land/ad/5994434037?se=ppvYuV3z8RGDc8eY4TavbQ&utm_medium=api&utm_source=632a28fd&v=155DDD08F22D8E041C1D1C18DDA1B6356FA37BB7)
+  - Company: Next Step Systems | US
+  - Chief Technology Officer (CTO), Artificial Intelligence (AI) Required, Work From Home We are looking for a Chief Technol...
+
+- [AI Infrastructure Engineer – AWS Bedrock](https://www.adzuna.com/details/5994244598?utm_medium=api&utm_source=632a28fd)
+  - Company: Creative Global Consulting llc | US
+  - Job Details: Role: AI Infrastructure Engineer Location: Remote – USA Duration: 12 Months Contract Client: IBM/DCSA Work ...
+
+- [Senior Systems Engineer](https://www.adzuna.com/details/5980238294?utm_medium=api&utm_source=632a28fd)
+  - Company: Apex Systems | Charlottesville, Virginia
+  - Senior Systems Engineer Job: 3056505 Job Description: Sr Infrastructure Engineer - Remote (EST Time Zone) If interested,...
+
+- [Lead Cybersecurity Engineer | AWS, Azure, AppSec, SAST/DAST, DevSecOps, OWASP | Remote | W2](https://www.adzuna.com/land/ad/5994889309?se=thevu13z8RGvVa4LAu3T8g&utm_medium=api&utm_source=632a28fd&v=BB796BEF18BF30D2F9832DDBF546B13B97CAF4CC)
+  - Company: Shiro Technologies | US
+  - We are seeking an experienced Lead Cybersecurity Engineer to support application security, cloud security, vulnerability...
+
+- [DevSecOps Developer :: 100% Remote](https://www.adzuna.com/details/5994067858?utm_medium=api&utm_source=632a28fd)
+  - Company: DMS Vision Inc | Alaska, US
+  - Hi, Hope all is well, Please find the job description given below and let me know your interest. Position: DevSecOps Dev...
+
+- [DevSecOps Developer _ Remote](https://www.adzuna.com/land/ad/5993822061?se=thevu13z8RGvVa4LAu3T8g&utm_medium=api&utm_source=632a28fd&v=92CB90FB87AA32699BD956C4C5DC2338CE82CF28)
+  - Company: iFLOW | Plano, Collin County
+  - Role: DevSecOps Developer Location: Remote - Plano, TX Duration: Long-term Position Summary: We are seeking a highly ski...
+
+- [Ontology / Knowledge Graph Engineer ( Kubernetes & Agentic AI)](https://www.adzuna.com/details/5994066012?utm_medium=api&utm_source=632a28fd)
+  - Company: Intone Networks Inc | Maryland, Anne Arundel County
+  - REQUIREMENT:- Job Title:- Ontology / Knowledge Graph Engineer ( Kubernetes & Agentic AI) Location:- Remote Duration:- 9 ...
