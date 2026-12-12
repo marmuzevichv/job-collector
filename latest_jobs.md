@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-11 05:19 UTC
+Generated: 2026-12-12 05:08 UTC
 
-Total new jobs: 102
+Total new jobs: 107
 
 ## greenhouse
 
@@ -39,6 +39,10 @@ Total new jobs: 102
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://job-boards.greenhouse.io/canonical/jobs/3029798)
+  - Company: canonical
+  - Location: Remote
+
+- [Senior Site Reliability Engineer - Public Cloud](https://job-boards.greenhouse.io/canonical/jobs/8476430)
   - Company: canonical
   - Location: Remote
 
@@ -284,6 +288,11 @@ Total new jobs: 102
 
 ## jobicy
 
+- [DevOps & Atlassian Engineer](https://jobicy.com/jobs/168450-devops-atlassian-engineer)
+  - Company: Agile Defense
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Operations Engineer II](https://jobicy.com/jobs/168026-operations-engineer-ii)
   - Company: AWeber
   - Location: USA
@@ -293,6 +302,11 @@ Total new jobs: 102
   - Company: Cresta
   - Location: USA
   - Level/Team: DevOps & Infrastructure
+
+- [Senior Platform Engineer, Quality Platform](https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform)
+  - Company: MaintainX
+  - Location: Canada
+  - Level/Team: QA & Testing
 
 - [DevSecOps Engineer](https://jobicy.com/jobs/159463-devsecops-engineer)
   - Company: Oddball
@@ -329,6 +343,11 @@ Total new jobs: 102
   - Location: UK,  USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Software Engineer, Infrastructure Foundations](https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations)
+  - Company: Temporal Technologies
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [IT Systems Engineer II](https://jobicy.com/jobs/168309-it-systems-engineer-ii)
   - Company: Thumbtack
   - Location: USA
@@ -337,6 +356,11 @@ Total new jobs: 102
 - [DevOps Engineer (Observability)](https://jobicy.com/jobs/154900-devops-engineer-observability)
   - Company: Twilio
   - Location: Ireland
+  - Level/Team: DevOps & Infrastructure
+
+- [DevOps Engineer](https://jobicy.com/jobs/154974-devops-engineer-7)
+  - Company: WalkMe
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 ## lever

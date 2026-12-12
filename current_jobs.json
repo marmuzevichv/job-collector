@@ -13,6 +13,21 @@
     "collected_at_utc": "2026-12-11 05:18:30"
   },
   {
+    "source_type": "jobicy",
+    "company": "Agile Defense",
+    "title": "DevOps & Atlassian Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/168450-devops-atlassian-engineer",
+    "external_id": "jobicy::168450",
+    "description_snippet": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers. Our teams support critical missions around the",
+    "posted_at": "2026-12-11T08:20:56+00:00",
+    "collected_at_utc": "2026-12-12 05:07:52"
+  },
+  {
     "source_type": "greenhouse",
     "company": "anthropic",
     "title": "DevOps / AgentOps Engineer, GTM Systems",
@@ -195,6 +210,19 @@
     "description_snippet": "",
     "posted_at": "2026-08-05T18:23:33-04:00",
     "collected_at_utc": "2026-12-11 05:18:30"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "canonical",
+    "title": "Senior Site Reliability Engineer - Public Cloud",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
+    "external_id": "greenhouse::8476430",
+    "description_snippet": "",
+    "posted_at": "2026-12-11T09:39:36-05:00",
+    "collected_at_utc": "2026-12-12 05:07:52"
   },
   {
     "source_type": "greenhouse",
@@ -842,6 +870,21 @@
     "collected_at_utc": "2026-12-11 05:18:30"
   },
   {
+    "source_type": "jobicy",
+    "company": "MaintainX",
+    "title": "Senior Platform Engineer, Quality Platform",
+    "location": "Canada",
+    "team": "QA & Testing",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform",
+    "external_id": "jobicy::160720",
+    "description_snippet": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million",
+    "posted_at": "2026-12-11T03:21:12+00:00",
+    "collected_at_utc": "2026-12-12 05:07:52"
+  },
+  {
     "source_type": "lever",
     "company": "metabase",
     "title": "Senior SRE/DevOps Engineer",
@@ -1289,6 +1332,21 @@
     "collected_at_utc": "2026-12-11 05:18:30"
   },
   {
+    "source_type": "jobicy",
+    "company": "Temporal Technologies",
+    "title": "Senior Software Engineer, Infrastructure Foundations",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations",
+    "external_id": "jobicy::168451",
+    "description_snippet": "Summary Infrastructure Foundations builds and operates the multi-cloud platform underneath Temporal Cloud, turning the complexity of AWS, Google Cloud (GCP), and Azure into one cohesive platform the rest of Temporal builds on. Every cell we run is provisioned, managed, and safely changed by systems ",
+    "posted_at": "2026-12-11T08:20:58+00:00",
+    "collected_at_utc": "2026-12-12 05:07:52"
+  },
+  {
     "source_type": "remoteok",
     "company": "The Nielsen Company",
     "title": "Senior Security AI Solutions Engineer",
@@ -1358,5 +1416,20 @@
     "description_snippet": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forwa",
     "posted_at": "Tue, 01 Dec 2026 06:01:51 +0000",
     "collected_at_utc": "2026-12-11 05:18:30"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "WalkMe",
+    "title": "DevOps Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/154974-devops-engineer-7",
+    "external_id": "jobicy::154974",
+    "description_snippet": "Industry leader? Well, how about an industry creator?! WalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stay",
+    "posted_at": "2026-12-11T03:22:17+00:00",
+    "collected_at_utc": "2026-12-12 05:07:52"
   }
 ]

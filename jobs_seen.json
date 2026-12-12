@@ -610,5 +610,35 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-11 05:18:30"
+  },
+  "jobicy::168450": {
+    "company": "Agile Defense",
+    "title": "DevOps & Atlassian Engineer",
+    "url": "https://jobicy.com/jobs/168450-devops-atlassian-engineer",
+    "first_seen_utc": "2026-12-12 05:07:52"
+  },
+  "jobicy::154974": {
+    "company": "WalkMe",
+    "title": "DevOps Engineer",
+    "url": "https://jobicy.com/jobs/154974-devops-engineer-7",
+    "first_seen_utc": "2026-12-12 05:07:52"
+  },
+  "jobicy::160720": {
+    "company": "MaintainX",
+    "title": "Senior Platform Engineer, Quality Platform",
+    "url": "https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform",
+    "first_seen_utc": "2026-12-12 05:07:52"
+  },
+  "jobicy::168451": {
+    "company": "Temporal Technologies",
+    "title": "Senior Software Engineer, Infrastructure Foundations",
+    "url": "https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations",
+    "first_seen_utc": "2026-12-12 05:07:52"
+  },
+  "greenhouse::8476430": {
+    "company": "canonical",
+    "title": "Senior Site Reliability Engineer - Public Cloud",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
+    "first_seen_utc": "2026-12-12 05:07:52"
   }
 }
