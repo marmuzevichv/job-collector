@@ -1,7 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-11 05:33 UTC
-Total jobs (24h window): 411
+Generated: 2026-12-12 05:29 UTC
+Total jobs (24h window): 519
 
 - [Devops SRE Engineer](https://www.adzuna.com/details/5998963775?utm_medium=api&utm_source=632a28fd)
   - Company: 7Th Sky technologies llc | US
@@ -1646,3 +1646,435 @@ Total jobs (24h window): 411
 - [Kubernetes Engineer](https://www.adzuna.com/details/5727641551?utm_medium=api&utm_source=632a28fd)
   - Company: Ascension Federal Services | Orlando, Orange County
   - Kubernetes Engineer (Remote) Location: Orlando, FL, 32801 Job Description: We are seeking a highly skilled Kubernetes En...
+
+- [Senior DevOps / SRE Engineer](https://www.adzuna.com/details/6000600889?utm_medium=api&utm_source=632a28fd)
+  - Company: 7Th Sky technologies llc | US
+  - Senior DevOps / SRE Engineer Location: Remote (Preference for candidates near San Jose, CA) Experience: 10–15 Years Empl...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6000585186?utm_medium=api&utm_source=632a28fd)
+  - Company: Tech3pillars Technologies | New Jersey, US
+  - Job Posting: DevOps Engineer Location: Remote Employment Type: CTH Job Summary Enterprise Automation Team is seeking a h...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6000585179?utm_medium=api&utm_source=632a28fd)
+  - Company: Tech3pillars Technologies | Alaska, US
+  - Hi, Hope you are doing great and keeping safe, I am Subodh Kumar from Tech3Pillars Technologies LLC . We have an immedia...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6000585188?utm_medium=api&utm_source=632a28fd)
+  - Company: Tech3pillars Technologies | US
+  - Title - DevOps Engineer Location - Remote Exp - 8yrs Job Summary Enterprise Automation Team is seeking a highly skilled ...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6000585181?utm_medium=api&utm_source=632a28fd)
+  - Company: Tech3pillars Technologies | Alaska, US
+  - Job Title: DevOps Engineer Location: Remote Job Summary Enterprise Automation Team is seeking a highly skilled DevOps En...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6000584789?utm_medium=api&utm_source=632a28fd)
+  - Company: Akaasa Technologies | Tenderloin, San Francisco
+  - DevOps Engineer San Francisco, CA remote ( Local only ) Must have current california project Must have current healthcar...
+
+- [AI/ML Engineer](https://www.adzuna.com/details/6000570378?utm_medium=api&utm_source=632a28fd)
+  - Company: BC Forward | Eagle Creek, Marion County
+  - Job Title: Platform/DevOps Engineer Location: Remote Duration: Contract - 11 months Pay Range: $50/hr - $56/hr (W2) Job ...
+
+- [Technical Analyst - Kubernetes DevOps Engineer](https://www.adzuna.com/land/ad/6000295162?se=Pgfj--z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=741FB52F86774813D9C433412AFA793640E6C842)
+  - Company: SoftPath Technologies LLC | US
+  - Technical Analyst - Kubernetes DevOps Engineer Location-Remote Secret Clearance W2 Candidates Only Position details Kube...
+
+- [Lead DevOps Engineer (REMOTE)](https://www.adzuna.com/land/ad/5999716162?se=Pgfj--z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=5F837A9179BBA808E6BDAEA159BF5611A0AB0EA2)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Applications for this position will be accepted through 12/30/26 Koniag Data Solutions, LLC a Koniag Government Services...
+
+- [Lead DevOps Engineer (REMOTE)](https://www.adzuna.com/details/5999238141?utm_medium=api&utm_source=632a28fd)
+  - Company: Koniag Government Services | Washington, Washington, D.C.
+  - Applications for this position will be accepted through 12/30/26 Koniag Data Solutions, LLC a Koniag Government Services...
+
+- [DevOps Engineer (Remote)](https://www.adzuna.com/details/5970128320?utm_medium=api&utm_source=632a28fd)
+  - Company: Koniag Government Services | Washington, Washington, D.C.
+  - Applications for this position will be accepted through December 16, 2026. Arlluk Technology Solutions, a Koniag Governm...
+
+- [Site Reliability Engineer - ThousandEyes (Remote)](https://www.adzuna.com/details/6000646302?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | Austin, Travis County
+  - The application window is expected to close on: 12/30/2026 As part of this role you will be responsible for building and...
+
+- [Senior Site Reliability Engineer - ThousandEyes (Remote)](https://www.adzuna.com/details/5999906021?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | Tarrytown, Travis County
+  - The application window is expected to close on: 12/30/2026 As part of this role you will be responsible for building and...
+
+- [Site Reliability Engineer - ThousandEyes (Remote)](https://www.adzuna.com/details/5999906041?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | Highland Park, Dallas
+  - The application window is expected to close on: 12/30/2026 As part of this role you will be responsible for building and...
+
+- [Site Reliability Engineer - ThousandEyes (Remote)](https://www.adzuna.com/details/5999906034?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | Tarrytown, Travis County
+  - The application window is expected to close on: 12/30/2026 As part of this role you will be responsible for building and...
+
+- [Site Reliability Engineer - ThousandEyes (Remote)](https://www.adzuna.com/details/5999906012?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | Tarrytown, Travis County
+  - The application window is expected to close on: 12/30/2026 As part of this role, you will be responsible for maintaining...
+
+- [Senior Site Reliability Engineer - ThousandEyes (Remote)](https://www.adzuna.com/details/5999906013?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | Highland Park, Dallas
+  - The application window is expected to close on: 12/30/2026 As part of this role you will be responsible for building and...
+
+- [Platform Engineer, AI Ops](https://www.adzuna.com/land/ad/6000640420?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=652FA3E884DA2DBEADAFAC77C516A7E72F72811B)
+  - Company: Ensono | Pierre, Hughes County
+  - Platform Engineer, AI OpsRemote - United Kingdom; Remote - United States; Remote - PolandJR014735 Platform Engineer, AI ...
+
+- [Platform Engineer, Agentic AI](https://www.adzuna.com/land/ad/6000640423?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=5114770E3993DB6B8DFE4B9D8F71222313C72244)
+  - Company: Ensono | Pierre, Hughes County
+  - Platform Engineer, Agentic AIGdansk, Poland; Remote - United States; United KingdomJR014734 Platform Engineer, Agentic A...
+
+- [Platform Engineer, Agentic AI](https://www.adzuna.com/land/ad/6000640225?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=A98F77ECD431DEAB4758592B4B43F4676388C731)
+  - Company: Ensono | Providence, Providence County
+  - Platform Engineer, Agentic AIGdansk, Poland; Remote - United States; United KingdomJR014734 Platform Engineer, Agentic A...
+
+- [Platform Engineer, AI Ops](https://www.adzuna.com/land/ad/6000640223?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=942CF9E427CF3832521EE86906A6C4BD2C88D934)
+  - Company: Ensono | Providence, Providence County
+  - Platform Engineer, AI OpsRemote - United Kingdom; Remote - United States; Remote - PolandJR014735 Platform Engineer, AI ...
+
+- [Platform Engineer, Agentic AI](https://www.adzuna.com/land/ad/6000639341?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=5F6703E644ED51F948B5CE9E4FCD07E70C777F49)
+  - Company: Ensono | Wyoming, Kent County
+  - Platform Engineer, Agentic AIGdansk, Poland; Remote - United States; United KingdomJR014734 Platform Engineer, Agentic A...
+
+- [Platform Engineer, AI Ops](https://www.adzuna.com/land/ad/6000601162?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=035BBAB5585E7FE0AE6E9F03FB8C0B5637920B2E)
+  - Company: Ensono | Augusta, Kennebec County
+  - Platform Engineer, AI OpsRemote - United Kingdom; Remote - United States; Remote - PolandJR014735 Platform Engineer, AI ...
+
+- [Platform Engineer, Agentic AI](https://www.adzuna.com/land/ad/6000601154?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=BC8EFE36474FF93634F591F5C27632C3745C566A)
+  - Company: Ensono | Augusta, Kennebec County
+  - Platform Engineer, Agentic AIGdansk, Poland; Remote - United States; United KingdomJR014734 Platform Engineer, Agentic A...
+
+- [Platform Engineer, Agentic AI](https://www.adzuna.com/details/5999915690?utm_medium=api&utm_source=632a28fd)
+  - Company: Ensono | Old Sixth Ward, Houston
+  - Platform Engineer, Agentic AIGdansk, Poland; Remote - United States; United KingdomJR014734 Platform Engineer, Agentic A...
+
+- [Platform Engineer, AI Ops](https://www.adzuna.com/details/5999915706?utm_medium=api&utm_source=632a28fd)
+  - Company: Ensono | Old Sixth Ward, Houston
+  - Platform Engineer, AI OpsRemote - United Kingdom; Remote - United States; Remote - PolandJR014735 Platform Engineer, AI ...
+
+- [Edifecs Platform & EDI Engineer](https://www.adzuna.com/land/ad/5999908857?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=BFA5F7AF1A89DBA1120430620600BDB5930A3D27)
+  - Company: Lorven Technologies, Inc. | US
+  - Role: Edifecs Platform & EDI Engineer Location: USA – Remote Contract Role Job description: We are seeking an experience...
+
+- [Platform Engineer, Agentic AI](https://www.adzuna.com/land/ad/5999901272?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=82E9C8619C8F7593AB61989A008668E058A6B336)
+  - Company: Ensono | Concord, Merrimack County
+  - Platform Engineer, Agentic AIGdansk, Poland; Remote - United States; United KingdomJR014734 Platform Engineer, Agentic A...
+
+- [Platform Engineer, AI Ops](https://www.adzuna.com/land/ad/5999901242?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=B0183A09754B00DF28CB38C11361D9E69AA742E6)
+  - Company: Ensono | Concord, Merrimack County
+  - Platform Engineer, AI OpsRemote - United Kingdom; Remote - United States; Remote - PolandJR014735 Platform Engineer, AI ...
+
+- [Lakehouse Platform Engineer](https://www.adzuna.com/details/5999509901?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Seybold, Miami-Dade County
+  - Lakehouse Platform Engineer Bright Vision Technologies is a technology consulting and software development company deliv...
+
+- [Platform Engineer, Data and AI](https://www.adzuna.com/details/5999322660?utm_medium=api&utm_source=632a28fd)
+  - Company: First Quality | US
+  - Founded over 35 years ago, First Quality is a family-owned company that has grown from a small business in McElhattan, P...
+
+- [Senior Software Engineer, Agentic Platform Interfaces - ThousandEyes (Remote)](https://www.adzuna.com/land/ad/5993397220?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=9DF93A9DCDEE91C1B8310E6CFEB9A464E80C534A)
+  - Company: Cisco | Durham, Durham County
+  - The application window is expected to close on: 01/07/2027 As part of this role, you will be responsible for maintaining...
+
+- [Senior Software Engineer, Agentic Platform Interfaces - ThousandEyes (Remote)](https://www.adzuna.com/land/ad/5993392946?se=PrGo_-z18RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=0194DB85828092EFF8903E88EE6EE34A8F4DCDC7)
+  - Company: Cisco | Boston, Suffolk County
+  - The application window is expected to close on: 01/07/2027 As part of this role, you will be responsible for maintaining...
+
+- [Senior Software Engineer, Agentic Platform Interfaces - ThousandEyes (Remote)](https://www.adzuna.com/land/ad/5993391932?se=hoXCAO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=C3C6B51125F5A6A09C00A66D95342EA7F2C04DD4)
+  - Company: Cisco | Atlanta, Fulton County
+  - The application window is expected to close on: 01/07/2027 As part of this role, you will be responsible for maintaining...
+
+- [Senior Software Engineer, Agentic Platform Interfaces – ThousandEyes (Remote)](https://www.adzuna.com/details/5992346039?utm_medium=api&utm_source=632a28fd)
+  - Company: Cisco | US
+  - The application window is expected to close on: 01/07/2027 As part of this role, you will be responsible for maintaining...
+
+- [Google Gemini Enterprise & GCP Cloud Engineer](https://www.adzuna.com/details/6000583696?utm_medium=api&utm_source=632a28fd)
+  - Company: Agile Tech Labs | US
+  - Job Title: Google Gemini Enterprise & GCP Cloud Engineer Job Location: Remote Job Type: Contract Job Description: Design...
+
+- [Cloud Engineer](https://www.adzuna.com/details/6000570211?utm_medium=api&utm_source=632a28fd)
+  - Company: ARCTICOM LLC | Big Lake, Matanuska-Susitna
+  - About this position Cloud Engineer, Remote, Arcticom, LLC The Essential Duties and Responsibilities are intended to pres...
+
+- [Network Engineer](https://www.adzuna.com/details/6000450562?utm_medium=api&utm_source=632a28fd)
+  - Company: 5C Data Centers USA, Inc. | Springfield, Clark County
+  - 5C DATA CENTERS Join the Future of Digital Infrastructure Are you a passionate Network Engineer looking to make a meanin...
+
+- [Cloud Security & Automation Engineer - Public Trust, Remote](https://www.adzuna.com/details/6000038259?utm_medium=api&utm_source=632a28fd)
+  - Company: Maania Consultancy Services | Washington, Washington, D.C.
+  - Job Role: Cloud Security & Automation Engineer Location: Washington DC/Remote Duration: Full time Clearance: Public Trus...
+
+- [Sr. Cloud Developer](https://www.adzuna.com/land/ad/6000038059?se=RBDTAe318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=122951DC30D424077107EF836E2EED6E5AB528B7)
+  - Company: WB Solutions LLC | US
+  - Greetings from WB Solutions We have an Urgent requirement for a Sr. Cloud Engineer at Remote Long-term contract. Role: S...
+
+- [Security Operations Engineer](https://www.adzuna.com/land/ad/5999908512?se=RBDTAe318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=1D1155D3903E80A66452D36F426C24A6DB786879)
+  - Company: Pristinno Technology LLC | US
+  - Hi, We are looking for a senior, hands-on Security Operations Engineer with 8 years of experience in Security Operations...
+
+- [Cloud Systems Engineer (Remote)](https://www.adzuna.com/details/5999795389?utm_medium=api&utm_source=632a28fd)
+  - Company: Alliant Insurance Services | US
+  - SUMMARY Responsible for being the senior, hands-on engineer responsible for designing, implementing, and improving infra...
+
+- [Cloud Network Engineer (REMOTE)](https://www.adzuna.com/land/ad/5999716204?se=RBDTAe318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=2A297600675F0A84CD80743D0DF23AFF741892FC)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Applications for this position will be accepted through 12/30/26. Koniag Data Solutions, LLC a Koniag Government Service...
+
+- [Senior Cloud Engineer (REMOTE)](https://www.adzuna.com/land/ad/5999716149?se=RBDTAe318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=8E62D55CEA92F5F4E51F72ED14C2B503AB4F2654)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Applications for this position will be accepted through 12/30/26 Koniag Data Solutions, LLC a Koniag Government Services...
+
+- [Senior Cloud Infrastructure Engineer (REMOTE)](https://www.adzuna.com/land/ad/5999716089?se=RBDTAe318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=D045BBA3FD91045991A24945C7EFAE3B5BC99ABF)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Applications for this position will be accepted through 12/30/26. Koniag Data Solutions, LLC a Koniag Government Service...
+
+- [Senior Cloud Infrastructure Engineer (HYBRID / Remote)](https://www.adzuna.com/details/5999690553?utm_medium=api&utm_source=632a28fd)
+  - Company: OnTrac | Orlando, Orange County
+  - OnTrac is hiring a Senior Cloud Infrastructure Engineer! Are you eager to join a dynamic and expanding company where you...
+
+- [Senior Cloud Engineer (REMOTE)](https://www.adzuna.com/details/5999407298?utm_medium=api&utm_source=632a28fd)
+  - Company: Koniag Government Services | Washington, Washington, D.C.
+  - Applications for this position will be accepted through 12/30/26 Koniag Data Solutions, LLC a Koniag Government Services...
+
+- [Cloud Network Engineer (REMOTE)](https://www.adzuna.com/details/5999308096?utm_medium=api&utm_source=632a28fd)
+  - Company: Koniag Government Services | Washington, Washington, D.C.
+  - Applications for this position will be accepted through 12/30/26. Koniag Data Solutions, LLC a Koniag Government Service...
+
+- [Supervisor Cloud Engineer](https://www.adzuna.com/details/5994612437?utm_medium=api&utm_source=632a28fd)
+  - Company: Westinghouse Electric - USA | Cranberry Township, Butler County
+  - About the role: As theTeam LeadCloud Engineer, you will deliver secure, scalable, and reliable enterprise cloud services...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000640630?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=CED9420498535D60374D66F731C140E8DEA24755)
+  - Company: GovCIO | Pierre, Hughes County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000640413?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=E71F5F02956166CF339A1428754F9CD8AD4A2785)
+  - Company: GovCIO | Providence, Providence County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000639792?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=98E67CC1FF4587C01306844682306B165705D903)
+  - Company: GovCIO | Archer, Laramie County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000639673?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=D1E04C5A4CBC791C8BB1DCCD6812194AC8BA82C9)
+  - Company: GovCIO | Bismarck, Burleigh County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000639481?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=E7CD17DB439A59B570170424F0A71F35AD091E3F)
+  - Company: GovCIO | Wyoming, Kent County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/details/6000639107?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Douglas, Juneau
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000601342?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=2FC93F20C07CAC33B58CA7BB300BA7BA7100EF09)
+  - Company: GovCIO | Augusta, Kennebec County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000601221?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=BB153B3918A692EC2F6957163E34FACD24E3FBB9)
+  - Company: GovCIO | Helena, Lewis and Clark County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/6000601113?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=0F8DBFF81A8468441593E2CE04CF3F86849122BD)
+  - Company: GovCIO | Wake Island, Honolulu
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [AI Infrastructure Engineer](https://www.adzuna.com/land/ad/5999919443?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=461DC280522431BFF36A94AFF649794A9393EA8A)
+  - Company: Cloud Destinations LLC | US
+  - Job Title: AI Infrastructure Engineer Number of Roles: 2 Location: Remote Duration: 6 months (1000 hours) Note : This is...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/details/5999917470?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Tarrytown, Travis County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Database Engineer (Remote)](https://www.adzuna.com/land/ad/5999901770?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=50141C387E7496BE69F1819A2019B7CA820D79BC)
+  - Company: GovCIO | Concord, Merrimack County
+  - United States Suitability/Public Trust Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999782463?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=BD7598F978C411BC6075D207453BD3641B0C07A3)
+  - Company: GovCIO | Ny State Campus, Albany County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999781535?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=2A15954BF431CEE3BDD7606265A7032900885280)
+  - Company: GovCIO | Grandview Heights, Franklin County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999773004?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Springfield, Sangamon County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999772068?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Tallahassee, Leon County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999768901?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=DCC3E4531A4A9412AEFF9C559CD0D49471FEEE19)
+  - Company: GovCIO | Five Points, Wake County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999766654?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=852C2C54D5CF3F4A6D6E5C82BE487C518C12BD5A)
+  - Company: GovCIO | Tumwater, Thurston County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999763504?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=087CA589E45C513B6DDFC3639A2BD917F1AC6D28)
+  - Company: GovCIO | Atlanta, Fulton County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999762729?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=546CA784CACDB7B623CE3CBA4C4F0714127B84F3)
+  - Company: GovCIO | Nashville, Davidson County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999756909?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=2DC7EE4C06C01B188814600395B227898BFA4903)
+  - Company: GovCIO | Cedar, Cole County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999756115?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=8CA342588D73E6F2396E08BBCED7EE180C2650BF)
+  - Company: GovCIO | Lansing, Ingham County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999753578?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=3DDB65CCC372AA869C69AFB009CAB735A4051529)
+  - Company: GovCIO | Uptown, Marion County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999750127?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=298869A22E83BB137D133C87A5B4274FD65370DE)
+  - Company: GovCIO | Madison, Dane County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999749815?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=9AD0167FC1CF8A8BC44EC3CBAEFFFC032CFFFB76)
+  - Company: GovCIO | Boston, Suffolk County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999749047?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=3933A240A5C376DD3A70059AF58987E285B6526F)
+  - Company: GovCIO | Trenton, Mercer County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999747600?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=98E9A4757D2F3265F8BFBEBE4AACF9C99B451ED8)
+  - Company: GovCIO | Oklahoma City, Oklahoma County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999746333?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=F37186AFFED3149E1C6D8C861D331404F23E7BD7)
+  - Company: GovCIO | Edgewood, Richland County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999740979?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=EE9204DF1F0FA73C5975A65E9A25C31C239F39BC)
+  - Company: GovCIO | Salem, Marion County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999739357?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Penbrook, Dauphin County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999734768?se=LjcQBO318RGtX7yeciEipw&utm_medium=api&utm_source=632a28fd&v=1C67B77401317A12954FED23F4B7D664D05784AE)
+  - Company: GovCIO | Saint Paul, Ramsey County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999730188?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=F2FD6A6FB421F057F248082828DAB761A84477DF)
+  - Company: GovCIO | Annapolis, Anne Arundel County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999729817?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=1E725F12C6A0FF3C852F1C3B627F58CD2D19F228)
+  - Company: GovCIO | Charleston, Kanawha County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999729411?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=5A626FD0DC22CDF1C2A805690D3C900E50AB0379)
+  - Company: GovCIO | Jackson, Hinds County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999728885?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=4CB58CE81A50E7C335E3C22FBAF947B71AFDEE31)
+  - Company: GovCIO | Frankfort, Franklin County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999728104?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=B28DE265BFFF678CBF07C1A0E94C5550056AAAE2)
+  - Company: GovCIO | Topeka, Shawnee County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999727798?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=E6FBF31E50C3F8EE82D2766DB25FBB37242EBDD0)
+  - Company: GovCIO | Talcott Village, Hartford County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999727320?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=932F5798795948DFBF32F1EED3781313908DE929)
+  - Company: GovCIO | La Cienga, Santa Fe County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999727235?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=C61FE2BA1987DF3CA8B6BBFC0189AAFC7DD0C499)
+  - Company: GovCIO | Carson Mall, Carson City
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999727274?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=56B49195E65CFA4016E07CE0C49B6611FA86007B)
+  - Company: GovCIO | Bonnie, Utah County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999727252?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=BC6CC69CF8BB94551DF85430AB5FEF1C2CE3A77A)
+  - Company: GovCIO | Phoenix, Maricopa County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999726481?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=7FA912DEDF8F3B413D524B041448E4F7667C7156)
+  - Company: GovCIO | Chisolm, Montgomery County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999726141?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=E360CBC91C126EE7B360C14BD269D51EB30A734A)
+  - Company: GovCIO | State House, Lancaster County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999722666?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=4626D77DADAA9A089E5B08FB3B13DDEB2B7CBC81)
+  - Company: GovCIO | Des Moines, Polk County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999717727?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=BB871B726543C5CBF3AE6B8E804404C0402FB965)
+  - Company: GovCIO | Cammack Village, Pulaski County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Network & Infrastructure Engineering (REMOTE)](https://www.adzuna.com/land/ad/5999716140?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=279BA4DE9762CFFF2B0B4C57208E91C72560309A)
+  - Company: Koniag Government Services | Washington, D.C., US
+  - Applications for this position will be accepted through January 8, 2027. Kadiak LLC, a Koniag Government Services compan...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999714618?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=75E96C794D9B39C328797F65CA1163DF25E1BBC4)
+  - Company: GovCIO | Washington, D.C., US
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999713854?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=0C5CA9347BE4675D3D168FAF81A94287DC0D0CDD)
+  - Company: GovCIO | Boise, Ada County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999705286?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=77FCE98CBFF7A2EF369A7FDFE0405EBDF1DC5B3B)
+  - Company: GovCIO | Glendale, Denver
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999681192?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=2F58FFA31757A664C376DC7BABE8DFE147AA0D60)
+  - Company: GovCIO | Sacramento, Sacramento County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999647703?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Capitol, Richmond
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/land/ad/5999150138?se=eJwABe318RGj6o5JssM-ew&utm_medium=api&utm_source=632a28fd&v=F061DBF72E24D979C158E5DBDD7787AC70B2F9B4)
+  - Company: GovCIO | Montpelier, Washington County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Senior DevSecOps SME GitHub & Databricks](https://www.adzuna.com/land/ad/6000394739?se=jvPTBe318RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=0677BEACA18B7B4E68D5B44DAAD66A5741830D50)
+  - Company: DCM Infotech Limited | US
+  - Senior DevSecOps SME – GitHub & Databricks Remote(EST) 12 months conrtract Specialization: GitHub Enterprise, DevSecOps,...
+
+- [Senior CyberSecurity Engineer](https://www.adzuna.com/land/ad/6000392108?se=jvPTBe318RG4zv5KZxeD7A&utm_medium=api&utm_source=632a28fd&v=5E2EFC42A5CBD2F58F69931DE161780904CF247C)
+  - Company: Corporation Service Company | Wilmington, New Castle County
+  - Job Description Senior DevSecOps Engineer Wilmington, DE Monday - Friday 8:00 - 5:00 EST Remote The Senior DevSecOps Eng...
+
+- [Senior CyberSecurity Engineer](https://www.adzuna.com/details/5999788982?utm_medium=api&utm_source=632a28fd)
+  - Company: CSC | Marshallton, New Castle County
+  - Description Senior DevSecOps Engineer Wilmington, DE Monday – Friday 8:00 – 5:00 EST Remote The Senior DevSecOps Enginee...
+
+- [Lead DevSecOps Engineer (Copado) - Remote USA](https://www.adzuna.com/details/5999651513?utm_medium=api&utm_source=632a28fd)
+  - Company: ICF | Reston, Fairfax County
+  - Description ICF is a mission-driven company filled with people who care deeply about improving the lives of others and m...
+
+- [Lead DevSecOps Engineer (Copado) - Remote USA](https://www.adzuna.com/details/5999602897?utm_medium=api&utm_source=632a28fd)
+  - Company: ICF | Reston, Fairfax County
+  - ICF is a mission-driven company filled with people who care deeply about improving the lives of others and making the wo...
+
+- [DevSecOps Engineer](https://www.adzuna.com/details/5999138201?utm_medium=api&utm_source=632a28fd)
+  - Company: RapidFort | US
+  - DevSecOps Engineer Full-Time | Remote U.S. citizenship and an active U.S. Department of War security clearance at the Se...
+
+- [DevOps Engineer III](https://www.adzuna.com/details/6000564738?utm_medium=api&utm_source=632a28fd)
+  - Company: Pinnacle Technical Resources | Queen Anne, King County
+  - Job Title: Devops/ SRE Engineer (AI/ML) Location: Seattle, WA (Remote) Duration: 12 months Job Id: 171076 Job Descriptio...
