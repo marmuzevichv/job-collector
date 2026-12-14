@@ -25,7 +25,7 @@
     "external_id": "jobicy::168450",
     "description_snippet": "About Us - Agile Defense is now Maximus. As of November 2026, Agile Defense brings its expertise in cybersecurity, digital engineering, and mission-focused innovation to Maximus, expanding what we can deliver for defense and national security customers. Our teams support critical missions around the",
     "posted_at": "2026-12-11T08:20:56+00:00",
-    "collected_at_utc": "2026-12-12 05:07:52"
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "greenhouse",
@@ -207,7 +207,7 @@
     "external_id": "greenhouse::8476430",
     "description_snippet": "",
     "posted_at": "2026-12-11T09:39:36-05:00",
-    "collected_at_utc": "2026-12-12 05:07:52"
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "greenhouse",
@@ -234,6 +234,36 @@
     "description_snippet": "",
     "posted_at": "2026-08-05T18:23:33-04:00",
     "collected_at_utc": "2026-12-13 03:56:15"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Caylent",
+    "title": "Senior IT Engineer",
+    "location": "Mexico",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/161619-senior-it-engineer",
+    "external_id": "jobicy::161619",
+    "description_snippet": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
+    "posted_at": "2026-12-13T03:31:35+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Caylent",
+    "title": "Senior Platform Engineer",
+    "location": "Mexico",
+    "team": "Software Engineering",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/161624-senior-platform-engineer-8",
+    "external_id": "jobicy::161624",
+    "description_snippet": "Caylent is an AI-first cloud services company that helps organizations turn ambitious ideas into meaningful business impact. As an AWS Premier Tier Services Partner and a charter member of Anthropic’s Claude Partner Network, we combine deep expertise in AWS, artificial intelligence, and Anthropic’s ",
+    "posted_at": "2026-12-13T03:31:16+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "remoteok",
@@ -407,6 +437,19 @@
     "description_snippet": "",
     "posted_at": "2026-12-11T13:03:00-05:00",
     "collected_at_utc": "2026-12-13 03:56:15"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "Dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
+    "description_snippet": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity &amp; Collaboration organization, you'll take a leading role in evolving ",
+    "posted_at": "Sun, 13 Dec 2026 18:31:50 +0000",
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "greenhouse",
@@ -721,6 +764,21 @@
     "collected_at_utc": "2026-12-13 03:56:15"
   },
   {
+    "source_type": "jobicy",
+    "company": "Fleetio",
+    "title": "Senior Platform Engineer (Infrastructure)",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/161526-senior-platform-engineer-infrastructure",
+    "external_id": "jobicy::161526",
+    "description_snippet": "A little about us…Fleetio is a modern software platform that helps thousands of organizations worldwide manage their fleet operations. Transportation technology is a hot market, and we’re leading the charge with raving fans and new customers signing up every day. We raised $450M in our Series D fund",
+    "posted_at": "2026-12-13T03:29:45+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
+  },
+  {
     "source_type": "greenhouse",
     "company": "gitlab",
     "title": "Senior Backend Engineer, Core DevOps",
@@ -799,6 +857,21 @@
     "collected_at_utc": "2026-12-13 03:56:15"
   },
   {
+    "source_type": "jobicy",
+    "company": "Horizon3.ai",
+    "title": "Federal IT Enterprise Services Administrator",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/161696-federal-it-enterprise-services-administrator",
+    "external_id": "jobicy::161696",
+    "description_snippet": "Get to Know Us Horizon3 is a fast-growing, remote cybersecurity company dedicated to the mission of enabling organizations to proactively find and fix and verify exploitable attack vectors before criminals exploit them. Our flagship product, the NodeZeroTM platform, delivers production-safe autonomo",
+    "posted_at": "2026-12-13T03:32:20+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
+  },
+  {
     "source_type": "remoteok",
     "company": "Intermedia",
     "title": "Core Systems Automation Engineer",
@@ -852,7 +925,7 @@
     "external_id": "jobicy::160720",
     "description_snippet": "MaintainX is a leading mobile-first work execution platform for industrial and frontline teams. More than 15,000 customers, including McDonalds, Michaels, Cintas, Redimix, and U.S. LBM, use MaintainX to cut unplanned downtime and run better operations, across 16 million managed assets and 92 million",
     "posted_at": "2026-12-11T03:21:12+00:00",
-    "collected_at_utc": "2026-12-12 05:07:52"
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "lever",
@@ -972,6 +1045,21 @@
     "description_snippet": "",
     "posted_at": "2026-12-08T14:28:38-05:00",
     "collected_at_utc": "2026-12-13 03:56:15"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Nearform",
+    "title": "Senior DevOps Engineer",
+    "location": "UK",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/161653-senior-devops-engineer-13",
+    "external_id": "jobicy::161653",
+    "description_snippet": "About Nearform Nearform is an independent team of data &amp; AI experts, engineers, and designers who build intelligent digital solutions and capability at pace. We create AI-enabled solutions that enhance digital experiences, empower developers, and deliver measurable results. In these ways, we par",
+    "posted_at": "2026-12-13T03:31:40+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "greenhouse",
@@ -1134,6 +1222,21 @@
     "collected_at_utc": "2026-12-13 03:56:15"
   },
   {
+    "source_type": "jobicy",
+    "company": "Particle41",
+    "title": "Lead DevOps Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/161625-lead-devops-engineer",
+    "external_id": "jobicy::161625",
+    "description_snippet": "Lead DevOps Engineer As a Lead DevOps Engineer at Particle41, you will own the DevOps strategy and the design, automation, and operation of the cloud infrastructure that powers our clients’ most complex digital projects. Working closely with cross-functional teams, you will champion DevOps culture a",
+    "posted_at": "2026-12-13T03:31:17+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
+  },
+  {
     "source_type": "weworkremotely",
     "company": "Prove",
     "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
@@ -1213,6 +1316,21 @@
   },
   {
     "source_type": "jobicy",
+    "company": "Tailscale",
+    "title": "Documentation Platform Engineer",
+    "location": "USA",
+    "team": "Software Engineering",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/168800-documentation-platform-engineer",
+    "external_id": "jobicy::168800",
+    "description_snippet": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
+    "posted_at": "2026-12-13T12:00:19+00:00",
+    "collected_at_utc": "2026-12-14 03:16:40"
+  },
+  {
+    "source_type": "jobicy",
     "company": "Teleport",
     "title": "IT Systems Engineer",
     "location": "USA",
@@ -1239,7 +1357,7 @@
     "external_id": "jobicy::168451",
     "description_snippet": "Summary Infrastructure Foundations builds and operates the multi-cloud platform underneath Temporal Cloud, turning the complexity of AWS, Google Cloud (GCP), and Azure into one cohesive platform the rest of Temporal builds on. Every cell we run is provisioned, managed, and safely changed by systems ",
     "posted_at": "2026-12-11T08:20:58+00:00",
-    "collected_at_utc": "2026-12-12 05:07:52"
+    "collected_at_utc": "2026-12-14 03:16:40"
   },
   {
     "source_type": "remoteok",
@@ -1310,6 +1428,6 @@
     "external_id": "jobicy::154974",
     "description_snippet": "Industry leader? Well, how about an industry creator?! WalkMe, an SAP company, pioneered the world's leading Digital Adoption Platform, helping organizations navigate change across any application or system. Today it is the platform that drives AI adoption across the enterprise. Enterprise work stay",
     "posted_at": "2026-12-11T03:22:17+00:00",
-    "collected_at_utc": "2026-12-12 05:07:52"
+    "collected_at_utc": "2026-12-14 03:16:40"
   }
 ]

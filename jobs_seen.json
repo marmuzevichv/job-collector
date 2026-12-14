@@ -1,34 +1,4 @@
 {
-  "jobicy::168450": {
-    "company": "Agile Defense",
-    "title": "DevOps & Atlassian Engineer",
-    "url": "https://jobicy.com/jobs/168450-devops-atlassian-engineer",
-    "first_seen_utc": "2026-12-12 05:07:52"
-  },
-  "jobicy::154974": {
-    "company": "WalkMe",
-    "title": "DevOps Engineer",
-    "url": "https://jobicy.com/jobs/154974-devops-engineer-7",
-    "first_seen_utc": "2026-12-12 05:07:52"
-  },
-  "jobicy::160720": {
-    "company": "MaintainX",
-    "title": "Senior Platform Engineer, Quality Platform",
-    "url": "https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform",
-    "first_seen_utc": "2026-12-12 05:07:52"
-  },
-  "jobicy::168451": {
-    "company": "Temporal Technologies",
-    "title": "Senior Software Engineer, Infrastructure Foundations",
-    "url": "https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations",
-    "first_seen_utc": "2026-12-12 05:07:52"
-  },
-  "greenhouse::8476430": {
-    "company": "canonical",
-    "title": "Senior Site Reliability Engineer - Public Cloud",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
-    "first_seen_utc": "2026-12-12 05:07:52"
-  },
   "remoteok::1138844": {
     "company": "The Nielsen Company",
     "title": "Senior Security AI Solutions Engineer",
@@ -592,5 +562,83 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-13 03:56:15"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": {
+    "company": "Dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::161653": {
+    "company": "Nearform",
+    "title": "Senior DevOps Engineer",
+    "url": "https://jobicy.com/jobs/161653-senior-devops-engineer-13",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::161619": {
+    "company": "Caylent",
+    "title": "Senior IT Engineer",
+    "url": "https://jobicy.com/jobs/161619-senior-it-engineer",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::161625": {
+    "company": "Particle41",
+    "title": "Lead DevOps Engineer",
+    "url": "https://jobicy.com/jobs/161625-lead-devops-engineer",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::161624": {
+    "company": "Caylent",
+    "title": "Senior Platform Engineer",
+    "url": "https://jobicy.com/jobs/161624-senior-platform-engineer-8",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::161526": {
+    "company": "Fleetio",
+    "title": "Senior Platform Engineer (Infrastructure)",
+    "url": "https://jobicy.com/jobs/161526-senior-platform-engineer-infrastructure",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::168450": {
+    "company": "Agile Defense",
+    "title": "DevOps & Atlassian Engineer",
+    "url": "https://jobicy.com/jobs/168450-devops-atlassian-engineer",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::160720": {
+    "company": "MaintainX",
+    "title": "Senior Platform Engineer, Quality Platform",
+    "url": "https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::168451": {
+    "company": "Temporal Technologies",
+    "title": "Senior Software Engineer, Infrastructure Foundations",
+    "url": "https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::154974": {
+    "company": "WalkMe",
+    "title": "DevOps Engineer",
+    "url": "https://jobicy.com/jobs/154974-devops-engineer-7",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::168800": {
+    "company": "Tailscale",
+    "title": "Documentation Platform Engineer",
+    "url": "https://jobicy.com/jobs/168800-documentation-platform-engineer",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "jobicy::161696": {
+    "company": "Horizon3.ai",
+    "title": "Federal IT Enterprise Services Administrator",
+    "url": "https://jobicy.com/jobs/161696-federal-it-enterprise-services-administrator",
+    "first_seen_utc": "2026-12-14 03:16:40"
+  },
+  "greenhouse::8476430": {
+    "company": "canonical",
+    "title": "Senior Site Reliability Engineer - Public Cloud",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
+    "first_seen_utc": "2026-12-14 03:16:40"
   }
 }

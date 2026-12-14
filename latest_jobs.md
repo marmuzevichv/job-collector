@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-13 03:56 UTC
+Generated: 2026-12-14 03:16 UTC
 
-Total new jobs: 99
+Total new jobs: 107
 
 ## greenhouse
 
@@ -293,8 +293,28 @@ Total new jobs: 99
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior IT Engineer](https://jobicy.com/jobs/161619-senior-it-engineer)
+  - Company: Caylent
+  - Location: Mexico
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Platform Engineer](https://jobicy.com/jobs/161624-senior-platform-engineer-8)
+  - Company: Caylent
+  - Location: Mexico
+  - Level/Team: Software Engineering
+
 - [Platform Engineer](https://jobicy.com/jobs/161246-platform-engineer-3)
   - Company: Defense Unicorns
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Platform Engineer (Infrastructure)](https://jobicy.com/jobs/161526-senior-platform-engineer-infrastructure)
+  - Company: Fleetio
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Federal IT Enterprise Services Administrator](https://jobicy.com/jobs/161696-federal-it-enterprise-services-administrator)
+  - Company: Horizon3.ai
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -302,6 +322,11 @@ Total new jobs: 99
   - Company: MaintainX
   - Location: Canada
   - Level/Team: QA & Testing
+
+- [Senior DevOps Engineer](https://jobicy.com/jobs/161653-senior-devops-engineer-13)
+  - Company: Nearform
+  - Location: UK
+  - Level/Team: DevOps & Infrastructure
 
 - [Devops Engineer (AWS)](https://jobicy.com/jobs/161429-devops-engineer-aws)
   - Company: Particle41
@@ -312,6 +337,16 @@ Total new jobs: 99
   - Company: Particle41
   - Location: Mexico
   - Level/Team: DevOps & Infrastructure
+
+- [Lead DevOps Engineer](https://jobicy.com/jobs/161625-lead-devops-engineer)
+  - Company: Particle41
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Documentation Platform Engineer](https://jobicy.com/jobs/168800-documentation-platform-engineer)
+  - Company: Tailscale
+  - Location: USA
+  - Level/Team: Software Engineering
 
 - [IT Systems Engineer](https://jobicy.com/jobs/168167-it-systems-engineer-2)
   - Company: Teleport
@@ -378,6 +413,10 @@ Total new jobs: 99
 
 - [Senior Platform Engineer](https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer)
   - Company: Coder Technologies Inc.
+  - Location: Remote
+
+- [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement)
+  - Company: Dropbox
   - Location: Remote
 
 - [Senior Client Platform Engineer, Endpoint Platform & Automation](https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation)
