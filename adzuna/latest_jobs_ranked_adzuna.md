@@ -1,352 +1,162 @@
 # Top DevOps Jobs — Ranked by AI
 
-Generated: 2026-12-13 04:07 UTC
-Total jobs analyzed: 428
-Candidates sent to AI: 71
+Generated: 2026-12-14 03:31 UTC
+Total jobs analyzed: 175
+Candidates sent to AI: 31
 
 ---
 
-### [9/10] DevOps Engineer AWS — Openkyber
-- Location: Remote
-- URL: https://www.adzuna.com/details/5996887331?utm_medium=api&utm_source=632a28fd
-- Why: Perfect alignment with AWS expertise, automation, and deployment focus matching candidate's 6+ years and strong AWS certification.
-
-### [9/10] DevOps Engineer, Remote - Contract — Xperteez Technology
-- Location: Remote
-- URL: https://www.adzuna.com/details/5967588655?utm_medium=api&utm_source=632a28fd
-- Why: Excellent match with required Kubernetes, Terraform, CI/CD, and Python skills all core to candidate's expertise.
-
-### [9/10] DevOps Engineer (Remote) — Smartsuite
-- Location: Remote
-- URL: https://www.adzuna.com/details/5956837665?utm_medium=api&utm_source=632a28fd
-- Why: Hands-on AWS, CI/CD, containerized services, and observability role perfectly matches candidate's core skill set and experience.
-
-### [9/10] Senior AWS DevSecOps / Platform Engineer — Select Source Solutions
-- Location: Remote
-- URL: https://www.adzuna.com/details/5952083848?utm_medium=api&utm_source=632a28fd
-- Why: Excellent fit with AWS, security, and platform engineering focus; candidate's FedRAMP and security expertise directly applicable.
-
-### [9/10] AWS DevOps Engineer - 8 Yrs Exp — ACS Consultancy Services
-- Location: Remote
-- URL: https://www.adzuna.com/details/5998946299?utm_medium=api&utm_source=632a28fd
-- Why: Strong AWS systems engineering background required; candidate exceeds baseline skills with EC2, VPC, and infrastructure expertise.
-
-### [9/10] Data Observability Engineer — Openkyber
+### [9/10] Senior DevOps Engineer, Azure — Kelly Services
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/5998948694?utm_medium=api&utm_source=632a28fd
-- Why: Observability pipeline design with Prometheus, Grafana, and monitoring expertise are core strengths in candidate's resume.
+- URL: https://www.adzuna.com/details/5930519325?utm_medium=api&utm_source=632a28fd
+- Why: Fully remote, Azure-focused role matching your Azure certifications (AZ-104) and 6+ years experience; salary $150-170K is solid for senior IC role.
 
-### [9/10] Senior DevOps Engineer, Azure — Motion Recruitment
-- Location: Remote
-- URL: https://www.adzuna.com/details/5966766730?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote SaaS DevOps role with Azure focus matches candidate's skills and preferences perfectly.
+### [9/10] Senior Cloud Engineer (REMOTE) — Koniag Government Services
+- Location: Remote (Washington, D.C., US)
+- URL: https://www.adzuna.com/details/5999407298?utm_medium=api&utm_source=632a28fd
+- Why: Remote senior cloud engineer role with government sector and your FedRAMP/security background; excellent match for DevOps IC trajectory.
 
-### [9/10] Site Reliability Engineer III — LexisNexis Reed Tech
-- Location: Remote (U.S.)
-- URL: https://www.adzuna.com/details/5995885949?utm_medium=api&utm_source=632a28fd
-- Why: Government SRE role perfectly matches candidate's target SRE role, remote US location, and infrastructure expertise.
+### [9/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
+- Location: Remote-Eligible (Multiple US locations listed)
+- URL: https://www.adzuna.com/details/6002579585?utm_medium=api&utm_source=632a28fd
+- Why: Fortune 100 SRE role at major bank directly matches your target SRE domain, 6+ years experience, and remote eligibility; similar scale to your Walgreens background.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (USA)
-- URL: https://www.adzuna.com/details/5971672028?utm_medium=api&utm_source=632a28fd
-- Why: Senior Kubernetes and platform engineering role perfectly matches candidate's CKA certification and container expertise.
+### [9/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
+- Location: Remote-Eligible (Tallahassee, FL)
+- URL: https://www.adzuna.com/details/6002572697?utm_medium=api&utm_source=632a28fd
+- Why: Same SRE 5 role at Capital One with remote eligibility; perfect fit for your SRE target and Fortune 100 experience.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (USA)
-- URL: https://www.adzuna.com/details/5969802978?utm_medium=api&utm_source=632a28fd
-- Why: Same CrowdStrike role; Sr. Platform Engineer with Kubernetes focus matches candidate's CKA and container orchestration skills.
+### [9/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
+- Location: Remote-Eligible (Richmond, VA)
+- URL: https://www.adzuna.com/details/6002496906?utm_medium=api&utm_source=632a28fd
+- Why: Same SRE 5 Capital One role; remote-eligible matches your preferences and directly aligns with target SRE position.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (USA)
-- URL: https://www.adzuna.com/details/5952969552?utm_medium=api&utm_source=632a28fd
-- Why: Same CrowdStrike role; Sr. Platform Engineer with Kubernetes focus matches candidate's CKA and container orchestration skills.
+### [9/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
+- Location: Remote-Eligible (Penbrook, PA)
+- URL: https://www.adzuna.com/details/6002550742?utm_medium=api&utm_source=632a28fd
+- Why: Same SRE 5 Capital One role with remote eligibility; Pennsylvania location near your target region adds bonus.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (USA)
-- URL: https://www.adzuna.com/details/5969224231?utm_medium=api&utm_source=632a28fd
-- Why: Same CrowdStrike role; Sr. Platform Engineer with Kubernetes focus matches candidate's CKA and container orchestration skills.
+### [9/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
+- Location: Remote-Eligible (Douglas, AK)
+- URL: https://www.adzuna.com/details/6002097211?utm_medium=api&utm_source=632a28fd
+- Why: Same SRE 5 Capital One role; remote-eligible matches your preferences and directly targets SRE domain.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (USA)
-- URL: https://www.adzuna.com/details/5954177975?utm_medium=api&utm_source=632a28fd
-- Why: Same CrowdStrike role; Sr. Platform Engineer with Kubernetes focus matches candidate's CKA and container orchestration skills.
+### [9/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
+- Location: Remote-Eligible (Tysons Corner, VA)
+- URL: https://www.adzuna.com/details/6002496880?utm_medium=api&utm_source=632a28fd
+- Why: Same SRE 5 Capital One role with remote eligibility; excellent fit for SRE target and Fortune 100 background.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (USA)
-- URL: https://www.adzuna.com/details/5952963761?utm_medium=api&utm_source=632a28fd
-- Why: Same CrowdStrike role; Sr. Platform Engineer with Kubernetes focus matches candidate's CKA and container orchestration skills.
+### [9/10] Site Reliability Engineer - ThousandEyes (Remote) — Cisco
+- Location: Remote (Austin, TX, US)
+- URL: https://www.adzuna.com/details/6000646302?utm_medium=api&utm_source=632a28fd
+- Why: Remote SRE role at Fortune 100 tech leader with FedRAMP/IL5 security compliance directly matches your Cisco experience, security expertise, and SRE target.
 
-### [9/10] Cloud DevOps Engineer – Scientific Applications — Select Source Solutions
-- Location: Remote
-- URL: https://www.adzuna.com/details/5962229972?utm_medium=api&utm_source=632a28fd
-- Why: Cloud modernization and migration with DevOps automation directly match candidate's AWS and infrastructure expertise.
+### [9/10] Site Reliability Engineer - ThousandEyes (Remote) — Cisco
+- Location: Remote (Tarrytown, TX, US)
+- URL: https://www.adzuna.com/details/5999906034?utm_medium=api&utm_source=632a28fd
+- Why: Same Cisco ThousandEyes remote SRE role with FedRAMP compliance; perfect match for SRE domain and security background.
 
-### [9/10] Senior DevOps — KēSTA I.T.
+### [9/10] Senior Site Reliability Engineer - ThousandEyes (Remote) — Cisco
+- Location: Remote (Tarrytown, TX, US)
+- URL: https://www.adzuna.com/details/5999906021?utm_medium=api&utm_source=632a28fd
+- Why: Senior SRE role at Cisco with FedRAMP/IL5 and remote flexibility; excellent fit for your 6+ years, security expertise, and SRE career progression.
+
+### [9/10] Senior Site Reliability Engineer - ThousandEyes (Remote) — Cisco
+- Location: Remote (Highland Park, Dallas, TX, US)
+- URL: https://www.adzuna.com/details/5999906013?utm_medium=api&utm_source=632a28fd
+- Why: Same senior Cisco SRE role; remote eligible with FedRAMP compliance matches your target SRE domain and Fortune 100 experience.
+
+### [9/10] Site Reliability Engineer - ThousandEyes (Remote) — Cisco
+- Location: Remote (Highland Park, Dallas, TX, US)
+- URL: https://www.adzuna.com/details/5999906041?utm_medium=api&utm_source=632a28fd
+- Why: Cisco ThousandEyes SRE role at Fortune 100; remote, FedRAMP-compliant, matches your security expertise and SRE target.
+
+### [9/10] Site Reliability Engineer - ThousandEyes (Remote) — Cisco
+- Location: Remote (Tarrytown, TX, US)
+- URL: https://www.adzuna.com/details/5999906012?utm_medium=api&utm_source=632a28fd
+- Why: Remote SRE role at Cisco with FedRAMP compliance and US citizenship requirement met; directly aligns with your SRE domain and security background.
+
+### [8/10] DevOps Engineer III — Pinnacle Technical Resources
+- Location: Seattle, WA (Remote)
+- URL: https://www.adzuna.com/details/6002984242?utm_medium=api&utm_source=632a28fd
+- Why: Remote 12-month contract aligns with your Kubernetes and CI/CD expertise; ML platform experience adds value to your SRE background.
+
+### [8/10] DevOps Engineer — Tech3pillars Technologies
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/5960194906?utm_medium=api&utm_source=632a28fd
-- Why: Production reliability, CI/CD, and monitoring role perfectly matches candidate's DevOps focus and observability skills.
+- URL: https://www.adzuna.com/details/6000585188?utm_medium=api&utm_source=632a28fd
+- Why: Remote CI/CD and enterprise automation role requiring 8+ years matches your Terraform, Jenkins, and GitHub Actions expertise.
 
-### [9/10] DevOps Engineer — Diligent Solutions
-- Location: Remote
-- URL: https://www.adzuna.com/details/5998941519?utm_medium=api&utm_source=632a28fd
-- Why: 7 years DevOps requirement met; infrastructure automation and build/deployment focus align with candidate's experience.
+### [8/10] DevOps Engineer — Tech3pillars Technologies
+- Location: Remote (New Jersey, US)
+- URL: https://www.adzuna.com/details/6000585186?utm_medium=api&utm_source=632a28fd
+- Why: Remote contract DevOps role with same BAMOE/CI/CD focus matches your extensive pipeline and IaC skills; CTH arrangement available.
 
-### [9/10] DevOps Engineering / Cloud Modernization — duvari group
+### [8/10] Senior Cloud Engineer — Golden Pet Brands
+- Location: US Remote or Hybrid (Burbank, CA area)
+- URL: https://www.adzuna.com/details/6002239941?utm_medium=api&utm_source=632a28fd
+- Why: Remote or hybrid senior cloud role matches your AWS/Azure expertise and 6+ years experience; well-suited for IC career progression.
+
+### [8/10] Senior Cloud Infrastructure Engineer — OnTrac
+- Location: Remote/Hybrid (Orlando, FL option)
+- URL: https://www.adzuna.com/details/5999690553?utm_medium=api&utm_source=632a28fd
+- Why: Senior cloud infrastructure role with remote/hybrid flexibility matches your certifications (AWS SAA, AZ-104) and DevOps background.
+
+### [7/10] DevOps Engineer (Remote) — Koniag Government Services
+- Location: Washington, D.C. (Remote)
+- URL: https://www.adzuna.com/details/5970128320?utm_medium=api&utm_source=632a28fd
+- Why: Remote cloud DevOps role matching your FedRAMP security background; government sector experience valuable, though clearance requirements unclear.
+
+### [7/10] DevOps Engineer — Tech3pillars Technologies
+- Location: Remote (Alaska, US)
+- URL: https://www.adzuna.com/details/6000585179?utm_medium=api&utm_source=632a28fd
+- Why: Remote role with CI/CD and enterprise automation focus aligns with your skills; lacks detailed job description but remote status meets criteria.
+
+### [7/10] DevOps Engineer — Tech3pillars Technologies
+- Location: Remote (Alaska, US)
+- URL: https://www.adzuna.com/details/6000585181?utm_medium=api&utm_source=632a28fd
+- Why: Remote BAMOE/IBM Business Automation role matching your CI/CD pipeline expertise and Kubernetes/container skills.
+
+### [7/10] Cloud Engineer — ARCTICOM LLC
+- Location: Remote (Alaska, US)
+- URL: https://www.adzuna.com/details/6002989929?utm_medium=api&utm_source=632a28fd
+- Why: Remote cloud engineer role aligns with your AWS/Azure infrastructure skills; job description snippet minimal but remote status confirmed.
+
+### [7/10] Senior DevOps / SRE Engineer — 7Th Sky technologies llc
+- Location: Remote (US, preference for San Jose area)
+- URL: https://www.adzuna.com/details/6000600889?utm_medium=api&utm_source=632a28fd
+- Why: 10-15 years senior DevOps/SRE contract role directly matches your target SRE domain and remote preference; USC requirement met.
+
+### [6/10] Platform Engineer, Agentic AI — Ensono
+- Location: Remote (United States option available)
+- URL: https://www.adzuna.com/details/6001281160?utm_medium=api&utm_source=632a28fd
+- Why: US Remote option available for platform engineering; Agentic AI focus adds emerging tech exposure, though may differ from pure infrastructure work.
+
+### [6/10] DevSecOps Engineer — RapidFort
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/5997821155?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps with cloud modernization and scalable infrastructure focus directly matches candidate's 6+ year background.
+- URL: https://www.adzuna.com/details/5999138201?utm_medium=api&utm_source=632a28fd
+- Why: DevSecOps remote role aligns with your security expertise (Vault, Trivy, Checkov) and target domain; requires Secret clearance you may not hold.
 
-### [9/10] Site Reliability Engineer - 8 Yrs Exp — ACS Consultancy Services
-- Location: Remote
-- URL: https://www.adzuna.com/details/5998946312?utm_medium=api&utm_source=632a28fd
-- Why: SRE role with cloud operations experience matches candidate's target SRE role and infrastructure expertise.
-
-### [9/10] Senior OpenShift Platform Engineer (1.6 Migration), Remote — Stellent IT LLC
+### [5/10] Google Gemini Enterprise & GCP Cloud Engineer — Agile Tech Labs
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/5994066034?utm_medium=api&utm_source=632a28fd
-- Why: OpenShift platform engineering expertise aligns with candidate's container orchestration and Kubernetes background.
+- URL: https://www.adzuna.com/details/6000583696?utm_medium=api&utm_source=632a28fd
+- Why: GCP focus underutilizes your strong AWS/Azure expertise (you list GCP as "basic"); Gemini AI component outside traditional DevOps scope.
 
-### [9/10] Site Reliability Engineer (Top Secret Clearance) - Remote US — ICF
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5974703827?utm_medium=api&utm_source=632a28fd
-- Why: Senior SRE for federal systems matches candidate's target role, FedRAMP experience, and mission-critical infrastructure expertise.
+### [4/10] MD DevOps Engineer 3-TS/SCI w/ Polygraph — Sunayu
+- Location: Annapolis Junction, MD (On-site, No Remote)
+- URL: https://www.adzuna.com/details/5907961072?utm_medium=api&utm_source=632a28fd
+- Why: On-site Maryland role conflicts with your remote/Minnesota hybrid preference; requires TS/SCI clearance you don't currently hold.
 
-### [9/10] DevSecOps Engineer — Qbadvisory
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5918982836?utm_medium=api&utm_source=632a28fd
-- Why: Federal government technology modernization on AWS with security focus perfectly matches candidate's DevSecOps skills.
+### [3/10] DevOps Engineer — Akaasa Technologies
+- Location: San Francisco, CA (Local only)
+- URL: https://www.adzuna.com/details/6000584789?utm_medium=api&utm_source=632a28fd
+- Why: Local-only requirement conflicts with your remote-only or Minnesota hybrid preference; requires current California project residency.
 
-### [9/10] Defender for Cloud Engineer — Openkyber
-- Location: Remote
-- URL: https://www.adzuna.com/details/5995394948?utm_medium=api&utm_source=632a28fd
-- Why: Sr. AWS Cloud Engineer designing secure, high-availability cloud environments aligns with candidate's security and infrastructure expertise.
+### [2/10] Supervisor Cloud Engineer — Westinghouse Electric - USA
+- Location: Cranberry Township, Butler County
+- URL: https://www.adzuna.com/details/5994612437?utm_medium=api&utm_source=632a28fd
+- Why: Team Lead/Supervisor role conflicts with your preference for individual contributor positions, not management track.
 
-### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5970113176?utm_medium=api&utm_source=632a28fd
-- Why: Same CrowdStrike role; Sr. Platform Engineer with Kubernetes focus matches candidate's CKA certification and platform expertise.
-
-### [8/10] Cloud Services – Cloud Engineer — VDart Inc
-- Location: Remote
-- URL: https://www.adzuna.com/details/5995393645?utm_medium=api&utm_source=632a28fd
-- Why: Strong AWS and EKS requirements align with candidate's cloud and container orchestration expertise.
-
-### [8/10] Devops engineer — VDart Inc
-- Location: Remote
-- URL: https://www.adzuna.com/details/5989003862?utm_medium=api&utm_source=632a28fd
-- Why: Direct match with Azure DevOps, Kubernetes, Terraform, and Python requirements; aligns with candidate's Azure and DevOps expertise.
-
-### [8/10] Azure Platform Engineer — Openkyber
-- Location: Remote (Interview in Omaha, NE)
-- URL: https://www.adzuna.com/details/5996887314?utm_medium=api&utm_source=632a28fd
-- Why: Azure skills and C2H contract match candidate's experience; travel for interview is acceptable per listing.
-
-### [8/10] Devops engineer — VDart Inc
-- Location: Remote
-- URL: https://www.adzuna.com/details/5996875917?utm_medium=api&utm_source=632a28fd
-- Why: 8 years DevOps, Platform Engineering, Infrastructure Security directly match candidate's experience and skill set.
-
-### [8/10] Cloud Platform Engineer (AWS) — Akaasa Technologies
-- Location: Remote
-- URL: https://www.adzuna.com/details/5989004665?utm_medium=api&utm_source=632a28fd
-- Why: 6 years AWS requirement met; end-to-end design and infrastructure automation directly match candidate's expertise.
-
-### [8/10] Senior Azure DevOps Engineer — Cooperdyne Tech
-- Location: Remote
-- URL: https://www.adzuna.com/details/5967393686?utm_medium=api&utm_source=632a28fd
-- Why: Senior Azure DevOps role in higher education aligns with candidate's Azure expertise and DevOps background.
-
-### [8/10] Remote Senior Azure DevOps Engineer — IKS Health Career
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5972470472?utm_medium=api&utm_source=632a28fd
-- Why: Senior Azure DevOps role matches candidate's AZ-104 certification and Azure infrastructure expertise.
-
-### [8/10] Platform Engineer (FedD145) — Defense Unicorns
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5921586935?utm_medium=api&utm_source=632a28fd
-- Why: Federal government contractor platform engineering role aligns with candidate's FedRAMP experience and security expertise.
-
-### [8/10] DevOps Engineer — Pavago
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5971969215?utm_medium=api&utm_source=632a28fd
-- Why: Full-time remote DevOps with incident response and on-call alignment matches candidate's operational expertise.
-
-### [8/10] DevOps Engineer IV - REMOTE — Net Health
-- Location: Remote, US (Pittsburgh headquarters)
-- URL: https://www.adzuna.com/details/5947789699?utm_medium=api&utm_source=632a28fd
-- Why: Remote US role with strong DevOps alignment; "Engineer IV" level matches experience and cloud/container/CI-CD skills fit well.
-
-### [8/10] Engineer II - Site Reliability, Kubernetes — CrowdStrike
-- Location: Remote, US (CST)
-- URL: https://www.adzuna.com/details/5989786513?utm_medium=api&utm_source=632a28fd
-- Why: Remote SRE role with explicit Kubernetes focus, strong skill match (CKA certified, EKS, Kubernetes expertise), and "Engineer II" level appropriate.
-
-### [8/10] DevOps Engineer (Remote) — CrowdStrike
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5980361073?utm_medium=api&utm_source=632a28fd
-- Why: Explicit remote US DevOps role at top-tier company; strong skill alignment with AWS, Kubernetes, CI/CD, and security expertise.
-
-### [8/10] Engineer II - Site Reliability, Kubernetes — CrowdStrike
-- Location: Remote, US
-- URL: https://www.adzuna.com/details/5990961344?utm_medium=api&utm_source=632a28fd
-- Why: Remote SRE role with explicit Kubernetes requirement; CKA certification, EKS expertise, and "Engineer II" level provide excellent match.
-
-### [7/10] Senior Azure Data & DevOps Engineer - Remote / Telecommute — CYNET SYSTEMS
-- Location: Remote
-- URL: https://www.adzuna.com/details/5989004988?utm_medium=api&utm_source=632a28fd
-- Why: Azure and CI/CD expertise match, though data pipeline focus (Microsoft Fabric) is tangential to core DevOps role.
-
-### [7/10] Azure Platform Engineer — Openkyber
-- Location: Remote (Occasional travel to Buffalo, NY)
-- URL: https://www.adzuna.com/details/5996887304?utm_medium=api&utm_source=632a28fd
-- Why: Azure and DevOps skills align, though GenAI focus adds some tangential requirements beyond core DevOps.
-
-### [7/10] DevOps Engineer III — Pinnacle Technical Resources
-- Location: Remote (Seattle, WA)
-- URL: https://www.adzuna.com/details/6002042894?utm_medium=api&utm_source=632a28fd
-- Why: 12-month remote DevOps/SRE contract matches, though AI/ML specialization is tangential to core DevOps focus.
-
-### [7/10] Sr. DevOps Engineer — Forta Solutions
-- Location: Denver, Colorado (Remote)
-- URL: https://www.adzuna.com/details/5958262690?utm_medium=api&utm_source=632a28fd
-- Why: Remote role with strong skill alignment (AWS, Kubernetes, CI/CD) but "Sr." title and Colorado location preference slightly differ from target.
-
-### [7/10] DevOps Engineer - Remote, US — Bowman
-- Location: Remote, US (Reston, VA headquarters)
-- URL: https://www.adzuna.com/details/5964470141?utm_medium=api&utm_source=632a28fd
-- Why: Explicit remote US role with solid DevOps focus; alignment is strong but job details are sparse.
-
-### [7/10] Site Reliability Engineer — Momento USA
-- Location: Remote, New Jersey, US
-- URL: https://www.adzuna.com/details/5995393696?utm_medium=api&utm_source=632a28fd
-- Why: Remote SRE role (target job type) with solid skill alignment; lacks detailed requirements but fits target role profile.
-
-### [7/10] Digital Site Reliability Engineer — VDart Inc
-- Location: Remote, US (Memphis, TN client)
-- URL: https://www.adzuna.com/details/5995393638?utm_medium=api&utm_source=632a28fd
-- Why: Remote SRE contract role (target job type); strong alignment with reliability/infrastructure focus and cloud operations skills.
-
-### [7/10] Systems Engineer II - Azure Infrastructure SaaS (Remote USA) — Riskonnect
-- Location: Remote, USA
-- URL: https://www.adzuna.com/details/6000891380?utm_medium=api&utm_source=632a28fd
-- Why: Remote US role with Azure focus; strong alignment (AZ-104 certified, Azure DevOps, AKS experience) though Azure-specific rather than multi-cloud.
-
-### [6/10] Senior DevOps / Data Platform Engineer – GitHub & Databricks - Remote Independent Candidate — Nexiva Inc
-- Location: Remote
-- URL: https://www.adzuna.com/details/5990439432?utm_medium=api&utm_source=632a28fd
-- Why: DevOps and GitHub expertise match, but Databricks specialization is data-engineering focused outside candidate's target.
-
-### [6/10] Platform Engineer, AI Ops — Ensono
-- Location: Remote (United States; UK, Poland also available)
-- URL: https://www.adzuna.com/details/6001281156?utm_medium=api&utm_source=632a28fd
-- Why: Platform engineering matches, but AI Ops specialization and international location options make it tangential to core DevOps.
-
-### [6/10] Platform Engineer, AI Ops — Ensono
-- Location: Remote (United States; UK, Poland also available)
-- URL: https://www.adzuna.com/details/6001264487?utm_medium=api&utm_source=632a28fd
-- Why: Same position as #18; Platform engineering matches but international location options and AI Ops focus tangential.
-
-### [6/10] Platform Engineer, AI Ops — Ensono
-- Location: Remote (United States; UK, Poland also available)
-- URL: https://www.adzuna.com/details/6001229174?utm_medium=api&utm_source=632a28fd
-- Why: Same position as #18 and #21; Platform engineering matches but international options and AI Ops focus tangential.
-
-### [6/10] Platform Engineer, AI Ops — Ensono
-- Location: Remote (United States; UK, Poland also available)
-- URL: https://www.adzuna.com/details/6001171366?utm_medium=api&utm_source=632a28fd
-- Why: Same position as #18, #21, and #23; Platform engineering matches but international location options and AI Ops focus tangential.
-
-### [6/10] Senior Application Developer / AWS DevOps Engineer — VetRamp
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5977881648?utm_medium=api&utm_source=632a28fd
-- Why: AWS DevOps component matches candidate skills, but primary "Application Developer" focus shifts away from pure DevOps.
-
-### [6/10] Google Cloud Platform Engineer — Bright Vision Technologies
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5997224806?utm_medium=api&utm_source=632a28fd
-- Why: GCP focus is candidate's weakest cloud area (listed as "basic"); AWS/Azure strengths more valuable to candidate.
-
-### [6/10] Google Cloud Platform Engineer — Bright Vision Technologies
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5994903831?utm_medium=api&utm_source=632a28fd
-- Why: Same BVT role; GCP focus is candidate's weakest cloud area; AWS/Azure strengths more aligned.
-
-### [6/10] DevOps Engineer — C&F
-- Location: Loveland, CO
-- URL: https://www.adzuna.com/details/5961366538?utm_medium=api&utm_source=632a28fd
-- Why: Relevant DevOps role but on-site in Loveland conflicts with remote-only or Minnesota hybrid requirement.
-
-### [6/10] DevOps Engineer — ABC Legal Services
-- Location: US (national)
-- URL: https://www.adzuna.com/details/5945436814?utm_medium=api&utm_source=632a28fd
-- Why: US-based with remote option likely; relevant DevOps role but limited job details provided.
-
-### [5/10] DevOps Engineer — Akaasa Technologies
-- Location: Remote (CA candidates only)
-- URL: https://www.adzuna.com/details/5998947093?utm_medium=api&utm_source=632a28fd
-- Why: Requires 8-15 years (candidate has 6+) and CA-only restriction conflicts with candidate's Minnesota location preference, though role type matches.
-
-### [5/10] DevOps Engineer (remote preference is California based) — Cansel Group of companies
-- Location: Remote (CA preference)
-- URL: https://www.adzuna.com/details/5961718008?utm_medium=api&utm_source=632a28fd
-- Why: DevOps role type matches, but CA location preference conflicts with candidate's Minnesota/US-only remote preference.
-
-### [5/10] Splunk ES Engineer — Openkyber
-- Location: Remote
-- URL: https://www.adzuna.com/details/5996887394?utm_medium=api&utm_source=632a28fd
-- Why: Job title says "Splunk ES Engineer" but description mentions SRE with 15 years required; requirements exceed candidate's experience.
-
-### [5/10] DevOps Engineer — Auria Space
-- Location: Colorado Springs, CO
-- URL: https://www.adzuna.com/details/5979982550?utm_medium=api&utm_source=632a28fd
-- Why: On-site in Colorado Springs conflicts with remote-only or Minnesota hybrid preference; role is relevant but location is a dealbreaker.
-
-### [4/10] Urgent Hiring SAP DevSecOps Engineer Needed Remote Job — DELTASOFT SOLUTIONS LLC
-- Location: Remote
-- URL: https://www.adzuna.com/details/5983553212?utm_medium=api&utm_source=632a28fd
-- Why: SAP S/4HANA and OpenText ECM expertise required is highly specialized outside candidate's DevOps background.
-
-### [4/10] Senior Mainframe DevOps Migration Engineer — Momento USA
-- Location: Remote
-- URL: https://www.adzuna.com/details/5995393695?utm_medium=api&utm_source=632a28fd
-- Why: Mainframe-specific expertise (Endevor, CA7) is outside candidate's cloud-native DevOps specialization.
-
-### [4/10] DevSecOps Engineer — Quantum Business Advisory USA Corp
-- Location: Washington, D.C.
-- URL: https://www.adzuna.com/details/5967902794?utm_medium=api&utm_source=632a28fd
-- Why: Strong skill alignment (AWS, security) but on-site in D.C. conflicts with remote-only preference; federal work requires clearance not mentioned in resume.
-
-### [4/10] Senior DevOps Engineer (Security) — SunCore Digital
-- Location: Scottsdale, AZ
-- URL: https://www.adzuna.com/details/5967702422?utm_medium=api&utm_source=632a28fd
-- Why: Security focus aligns with skills but on-site in Scottsdale conflicts with remote/Minnesota preference.
-
-### [4/10] Senior Data Platform Engineer, AACR Project GENIE — American Association for Cancer Research
-- Location: Philadelphia, PA
-- URL: https://www.adzuna.com/details/6001408479?utm_medium=api&utm_source=632a28fd
-- Why: "Data Platform Engineer" role is primarily data engineering, not core DevOps; outside target job types.
-
-### [3/10] Platform Engineer — Openkyber
-- Location: Remote / Reston, VA
-- URL: https://www.adzuna.com/details/5996887327?utm_medium=api&utm_source=632a28fd
-- Why: "Lead" title disqualifies per candidate's explicit "NOT interested in: Lead" roles.
-
-### [3/10] Software Developer / DevOps Engineer – SIEM & Cloud Analytics — Diligent Solutions
-- Location: Remote; National Capital Region (NCR) candidates preferred
-- URL: https://www.adzuna.com/details/6001331391?utm_medium=api&utm_source=632a28fd
-- Why: Remote is available but requires Active Secret clearance and emphasizes "Software Developer" role; SIEM/analytics is outside core DevOps focus.
-
-### [3/10] Software Developer / DevOps Engineer – SIEM & Cloud Analytics — Diligent Solutions
-- Location: Remote / Joint Base Andrews (NCR preferred)
-- URL: https://www.adzuna.com/details/5998941521?utm_medium=api&utm_source=632a28fd
-- Why: Remote option available but Active Secret clearance required and "Software Developer" primary focus; SIEM/analytics skills not highlighted in resume.
-
-### [2/10] Devops SRE Engineer — 7Th Sky technologies llc
-- Location: Remote (Preference for candidates near San Jose, CA)
-- URL: https://www.adzuna.com/details/5998963775?utm_medium=api&utm_medium=api&utm_source=632a28fd
-- Why: Requires 10–15 years experience (candidate has 6+) and contract-only position; experience level mismatch is significant.
-
-### [2/10] Devops SRE Engineer — American IT Systems
-- Location: Anywhere in USA, Remote
-- URL: https://www.adzuna.com/details/5996889922?utm_medium=api&utm_source=632a28fd
-- Why: Requires 10–15 years experience (candidate has 6+); contract-only senior role exceeds candidate's seniority level.
+### [2/10] Semantic Platform Engineer — Experis
+- Location: Boston, MA
+- URL: https://www.adzuna.com/details/6002442156?utm_medium=api&utm_source=632a28fd
+- Why: "Semantic Platform Engineer" title suggests AI/NLP specialization outside core DevOps/SRE/Cloud domains; lacks remote confirmation.
