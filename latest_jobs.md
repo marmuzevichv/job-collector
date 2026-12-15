@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-14 03:16 UTC
+Generated: 2026-12-15 09:29 UTC
 
-Total new jobs: 107
+Total new jobs: 100
 
 ## greenhouse
 
@@ -94,15 +94,11 @@ Total new jobs: 107
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
-  - Company: dropbox
-  - Location: Remote
-
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
-  - Company: dropbox
-  - Location: Remote
-
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
+  - Company: dropbox
+  - Location: Remote
+
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
   - Company: dropbox
   - Location: Remote
 
@@ -110,11 +106,7 @@ Total new jobs: 107
   - Company: dropbox
   - Location: Remote
 
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
-  - Company: dropbox
-  - Location: Remote
-
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
   - Company: dropbox
   - Location: Remote
 
@@ -122,11 +114,19 @@ Total new jobs: 107
   - Company: dropbox
   - Location: Remote
 
-- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094)
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942)
+  - Company: dropbox
+  - Location: Remote
+
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
   - Company: dropbox
   - Location: Remote
 
 - [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093)
+  - Company: dropbox
+  - Location: Remote
+
+- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094)
   - Company: dropbox
   - Location: Remote
 
@@ -142,15 +142,7 @@ Total new jobs: 107
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -158,7 +150,15 @@ Total new jobs: 107
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
   - Company: elastic
   - Location: Remote
 
@@ -166,11 +166,11 @@ Total new jobs: 107
   - Company: fastly
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8461754)
+- [Senior Site Reliability Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8471893)
   - Company: fastly
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8471893)
+- [Senior Site Reliability Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8461754)
   - Company: fastly
   - Location: Remote
 
@@ -238,7 +238,7 @@ Total new jobs: 107
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242984)
   - Company: okta
   - Location: Remote
 
@@ -246,15 +246,11 @@ Total new jobs: 107
   - Company: okta
   - Location: Remote
 
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
+  - Company: okta
+  - Location: Remote
+
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242984)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer (Auth0)](https://www.okta.com/company/careers/job-listing/?gh_jid=7418982)
   - Company: okta
   - Location: Remote
 
@@ -288,11 +284,6 @@ Total new jobs: 107
 
 ## jobicy
 
-- [DevOps & Atlassian Engineer](https://jobicy.com/jobs/168450-devops-atlassian-engineer)
-  - Company: Agile Defense
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior IT Engineer](https://jobicy.com/jobs/161619-senior-it-engineer)
   - Company: Caylent
   - Location: Mexico
@@ -308,13 +299,18 @@ Total new jobs: 107
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Platform Engineer - FedD180/FedD181](https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181)
+  - Company: Defense Unicorns
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Senior Platform Engineer (Infrastructure)](https://jobicy.com/jobs/161526-senior-platform-engineer-infrastructure)
   - Company: Fleetio
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Federal IT Enterprise Services Administrator](https://jobicy.com/jobs/161696-federal-it-enterprise-services-administrator)
-  - Company: Horizon3.ai
+- [Senior Software Engineer](https://jobicy.com/jobs/168887-senior-software-engineer-37)
+  - Company: Helm.ai
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -326,6 +322,11 @@ Total new jobs: 107
 - [Senior DevOps Engineer](https://jobicy.com/jobs/161653-senior-devops-engineer-13)
   - Company: Nearform
   - Location: UK
+  - Level/Team: DevOps & Infrastructure
+
+- [Field CTO, Financial Services AI Infrastructure](https://jobicy.com/jobs/169091-field-cto-financial-services-ai-infrastructure-2)
+  - Company: Nebius
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Devops Engineer (AWS)](https://jobicy.com/jobs/161429-devops-engineer-aws)
@@ -343,28 +344,13 @@ Total new jobs: 107
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Documentation Platform Engineer](https://jobicy.com/jobs/168800-documentation-platform-engineer)
-  - Company: Tailscale
-  - Location: USA
-  - Level/Team: Software Engineering
-
-- [IT Systems Engineer](https://jobicy.com/jobs/168167-it-systems-engineer-2)
-  - Company: Teleport
-  - Location: USA
+- [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure)
+  - Company: Supabase
+  - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Software Engineer, Infrastructure Foundations](https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations)
   - Company: Temporal Technologies
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [DevOps Engineer (Observability)](https://jobicy.com/jobs/154900-devops-engineer-observability)
-  - Company: Twilio
-  - Location: Ireland
-  - Level/Team: DevOps & Infrastructure
-
-- [DevOps Engineer](https://jobicy.com/jobs/154974-devops-engineer-7)
-  - Company: WalkMe
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -390,22 +376,6 @@ Total new jobs: 107
   - Location: US Only
 
 ## weworkremotely
-
-- [Enterprise Platform Engineer, EMEA](https://weworkremotely.com/remote-jobs/abnormal-enterprise-platform-engineer-emea)
-  - Company: Abnormal
-  - Location: Remote
-
-- [IT Systems Engineer, Client Platform Engineer, ChromeOS](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-chromeos)
-  - Company: Anthropic
-  - Location: Remote
-
-- [IT Systems Engineer, Client Platform Engineer, macOS](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-client-platform-engineer-macos)
-  - Company: Anthropic
-  - Location: Remote
-
-- [IT Systems Engineer, Mobile Client Platform Engineer](https://weworkremotely.com/remote-jobs/anthropic-it-systems-engineer-mobile-client-platform-engineer)
-  - Company: Anthropic
-  - Location: Remote
 
 - [Cloud DevOps Engineer](https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer)
   - Company: AppGate Cybersecurity, Inc.
