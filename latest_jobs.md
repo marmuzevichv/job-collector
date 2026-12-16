@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-15 09:29 UTC
+Generated: 2026-12-16 05:35 UTC
 
-Total new jobs: 100
+Total new jobs: 107
 
 ## greenhouse
 
@@ -254,6 +254,14 @@ Total new jobs: 100
   - Company: okta
   - Location: Remote
 
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
+  - Company: okta
+  - Location: Remote
+
+- [Senior Site Reliability Engineer (Auth0)](https://www.okta.com/company/careers/job-listing/?gh_jid=8486261)
+  - Company: okta
+  - Location: Remote
+
 - [Senior Site Reliability Engineer  - EPG](https://www.okta.com/company/careers/job-listing/?gh_jid=8268917)
   - Company: okta
   - Location: Remote
@@ -270,6 +278,10 @@ Total new jobs: 100
   - Company: okta
   - Location: Remote
 
+- [Sr. Site Reliability Engineer, Kubernetes](https://www.okta.com/company/careers/job-listing/?gh_jid=8359941)
+  - Company: okta
+  - Location: Remote
+
 - [Database Reliability Engineer](https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018)
   - Company: rubrik
   - Location: Remote
@@ -283,6 +295,11 @@ Total new jobs: 100
   - Location: Remote
 
 ## jobicy
+
+- [Field CTO, AI Factory](https://jobicy.com/jobs/169180-field-cto-ai-factory)
+  - Company: Armada
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
 
 - [Senior IT Engineer](https://jobicy.com/jobs/161619-senior-it-engineer)
   - Company: Caylent
@@ -371,8 +388,16 @@ Total new jobs: 100
   - Company: Intermedia
   - Location: US Only
 
+- [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937)
+  - Company: Kagi
+  - Location: Worldwide
+
 - [Senior Security AI Solutions Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844)
   - Company: The Nielsen Company
+  - Location: US Only
+
+- [Splunk SOAR Engineer II](https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965)
+  - Company: UV Cyber
   - Location: US Only
 
 ## weworkremotely
@@ -427,4 +452,8 @@ Total new jobs: 100
 
 - [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer)
   - Company: Upstart
+  - Location: Remote
+
+- [DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)](https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity)
+  - Company: VetsEZ
   - Location: Remote
