@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-16 05:35 UTC
+Generated: 2026-12-16 20:47 UTC
 
-Total new jobs: 107
+Total new jobs: 104
 
 ## greenhouse
 
@@ -62,10 +62,6 @@ Total new jobs: 107
   - Company: cloudflare
   - Location: Remote
 
-- [Senior Customer Reliability Engineer](https://boards.greenhouse.io/cloudflare/jobs/8331153?gh_jid=8331153)
-  - Company: cloudflare
-  - Location: Remote
-
 - [Senior Database Reliability Engineer](https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016)
   - Company: cloudflare
   - Location: Remote
@@ -94,7 +90,7 @@ Total new jobs: 107
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
   - Company: dropbox
   - Location: Remote
 
@@ -102,11 +98,11 @@ Total new jobs: 107
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
   - Company: dropbox
   - Location: Remote
 
@@ -138,6 +134,14 @@ Total new jobs: 107
   - Company: elastic
   - Location: Remote
 
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+  - Company: elastic
+  - Location: Remote
+
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
   - Company: elastic
   - Location: Remote
@@ -146,19 +150,11 @@ Total new jobs: 107
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
-  - Company: elastic
-  - Location: Remote
-
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
   - Company: elastic
   - Location: Remote
 
@@ -171,10 +167,6 @@ Total new jobs: 107
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8461754)
-  - Company: fastly
-  - Location: Remote
-
-- [Senior SRE - Networks](https://www.fastly.com/about/jobs/apply?gh_jid=8045052)
   - Company: fastly
   - Location: Remote
 
@@ -194,7 +186,11 @@ Total new jobs: 107
   - Company: gitlab
   - Location: Remote
 
-- [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002)
+- [Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8989026002)
+  - Company: gitlab
+  - Location: Remote
+
+- [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002)
   - Company: gitlab
   - Location: Remote
 
@@ -238,7 +234,7 @@ Total new jobs: 107
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242984)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
@@ -250,11 +246,11 @@ Total new jobs: 107
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242984)
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
   - Company: okta
   - Location: Remote
 
@@ -311,11 +307,6 @@ Total new jobs: 107
   - Location: Mexico
   - Level/Team: Software Engineering
 
-- [Platform Engineer](https://jobicy.com/jobs/161246-platform-engineer-3)
-  - Company: Defense Unicorns
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Platform Engineer - FedD180/FedD181](https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181)
   - Company: Defense Unicorns
   - Location: USA
@@ -326,15 +317,15 @@ Total new jobs: 107
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Software Engineer - Infrastructure](https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure)
+  - Company: Headway.co
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Senior Software Engineer](https://jobicy.com/jobs/168887-senior-software-engineer-37)
   - Company: Helm.ai
   - Location: USA
   - Level/Team: DevOps & Infrastructure
-
-- [Senior Platform Engineer, Quality Platform](https://jobicy.com/jobs/160720-senior-platform-engineer-quality-platform)
-  - Company: MaintainX
-  - Location: Canada
-  - Level/Team: QA & Testing
 
 - [Senior DevOps Engineer](https://jobicy.com/jobs/161653-senior-devops-engineer-13)
   - Company: Nearform
@@ -344,11 +335,6 @@ Total new jobs: 107
 - [Field CTO, Financial Services AI Infrastructure](https://jobicy.com/jobs/169091-field-cto-financial-services-ai-infrastructure-2)
   - Company: Nebius
   - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Devops Engineer (AWS)](https://jobicy.com/jobs/161429-devops-engineer-aws)
-  - Company: Particle41
-  - Location: Argentina
   - Level/Team: DevOps & Infrastructure
 
 - [Devops Engineer (Azure)](https://jobicy.com/jobs/161433-devops-engineer-azure)
@@ -361,14 +347,24 @@ Total new jobs: 107
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Platform Engineer, Managed Postgres](https://jobicy.com/jobs/155389-platform-engineer-managed-postgres)
+  - Company: Supabase
+  - Location: Anywhere
+  - Level/Team: DevOps & Infrastructure
+
+- [Site Reliability Engineer](https://jobicy.com/jobs/155391-site-reliability-engineer-4)
+  - Company: Supabase
+  - Location: Anywhere
+  - Level/Team: DevOps & Infrastructure
+
 - [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure)
   - Company: Supabase
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Software Engineer, Infrastructure Foundations](https://jobicy.com/jobs/168451-senior-software-engineer-infrastructure-foundations)
-  - Company: Temporal Technologies
-  - Location: USA
+- [Lead Engineer, Dev Ops - WWE 2K](https://jobicy.com/jobs/169275-lead-engineer-dev-ops-wwe-2k)
+  - Company: Visual Concepts
+  - Location: Canada,  USA
   - Level/Team: DevOps & Infrastructure
 
 ## lever
@@ -380,20 +376,12 @@ Total new jobs: 107
 
 ## remoteok
 
-- [Senior Platform Engineer, Postgres Branching](https://remoteOK.com/remote-jobs/remote-senior-platform-engineer-postgres-branching-clickhouse-1138822)
-  - Company: ClickHouse
-  - Location: US Only
-
-- [Core Systems Automation Engineer](https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803)
-  - Company: Intermedia
-  - Location: US Only
-
 - [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937)
   - Company: Kagi
   - Location: Worldwide
 
-- [Senior Security AI Solutions Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844)
-  - Company: The Nielsen Company
+- [Senior Reliability Engineer, DGX Cloud](https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991)
+  - Company: NVIDIA
   - Location: US Only
 
 - [Splunk SOAR Engineer II](https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965)
