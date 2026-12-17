@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-16 20:47 UTC
+Generated: 2026-12-17 17:40 UTC
 
-Total new jobs: 104
+Total new jobs: 105
 
 ## greenhouse
 
@@ -234,10 +234,6 @@ Total new jobs: 104
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
-  - Company: okta
-  - Location: Remote
-
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=7963271)
   - Company: okta
   - Location: Remote
@@ -251,6 +247,10 @@ Total new jobs: 104
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
+  - Company: okta
+  - Location: Remote
+
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
@@ -292,11 +292,6 @@ Total new jobs: 104
 
 ## jobicy
 
-- [Field CTO, AI Factory](https://jobicy.com/jobs/169180-field-cto-ai-factory)
-  - Company: Armada
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior IT Engineer](https://jobicy.com/jobs/161619-senior-it-engineer)
   - Company: Caylent
   - Location: Mexico
@@ -325,6 +320,11 @@ Total new jobs: 104
 - [Senior Software Engineer](https://jobicy.com/jobs/168887-senior-software-engineer-37)
   - Company: Helm.ai
   - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Site Reliability Engineer (Remote)(Located in the United Kingdom)](https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom)
+  - Company: KnowBe4, Inc.
+  - Location: UK
   - Level/Team: DevOps & Infrastructure
 
 - [Senior DevOps Engineer](https://jobicy.com/jobs/161653-senior-devops-engineer-13)
@@ -386,6 +386,10 @@ Total new jobs: 104
 
 - [Splunk SOAR Engineer II](https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965)
   - Company: UV Cyber
+  - Location: US Only
+
+- [HealthShare Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034)
+  - Company: VetsEZ
   - Location: US Only
 
 ## weworkremotely

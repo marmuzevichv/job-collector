@@ -78,21 +78,6 @@
     "collected_at_utc": "2026-12-16 20:47:03"
   },
   {
-    "source_type": "jobicy",
-    "company": "Armada",
-    "title": "Field CTO, AI Factory",
-    "location": "USA",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/169180-field-cto-ai-factory",
-    "external_id": "jobicy::169180",
-    "description_snippet": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
-    "posted_at": "2026-12-15T13:22:07+00:00",
-    "collected_at_utc": "2026-12-16 05:34:21"
-  },
-  {
     "source_type": "greenhouse",
     "company": "canonical",
     "title": "Kernel Build Automation Engineer - Ubuntu Linux",
@@ -835,7 +820,7 @@
     "external_id": "remoteok::1138937",
     "description_snippet": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Sear",
     "posted_at": "2026-12-14T15:17:14+00:00",
-    "collected_at_utc": "2026-12-16 05:34:21"
+    "collected_at_utc": "2026-12-17 17:39:22"
   },
   {
     "source_type": "weworkremotely",
@@ -849,6 +834,21 @@
     "description_snippet": "Headquarters: County Cork, Ireland; Remote, Ireland Description Keeper Security is hiring an experienced Senior DevOps Engineer to join our Engineering team and help build, automate and operate the cloud infrastructure that supports Keeper’s global cybersecurity platform. Qualified candidates must p",
     "posted_at": "Sun, 06 Dec 2026 06:04:53 +0000",
     "collected_at_utc": "2026-12-16 20:47:03"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "KnowBe4, Inc.",
+    "title": "Site Reliability Engineer (Remote)(Located in the United Kingdom)",
+    "location": "UK",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom",
+    "external_id": "jobicy::162686",
+    "description_snippet": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+    "posted_at": "2026-12-17T02:44:06+00:00",
+    "collected_at_utc": "2026-12-17 17:39:22"
   },
   {
     "source_type": "lever",
@@ -1034,19 +1034,6 @@
     "location": "",
     "team": "",
     "categories": [],
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
-    "external_id": "greenhouse::8469232",
-    "description_snippet": "",
-    "posted_at": "2026-12-15T15:51:56-05:00",
-    "collected_at_utc": "2026-12-16 05:34:21"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer",
-    "location": "",
-    "team": "",
-    "categories": [],
     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7963271",
     "external_id": "greenhouse::7963271",
     "description_snippet": "",
@@ -1095,6 +1082,19 @@
   {
     "source_type": "greenhouse",
     "company": "okta",
+    "title": "Senior Site Reliability Engineer",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
+    "external_id": "greenhouse::8469232",
+    "description_snippet": "",
+    "posted_at": "2026-12-15T15:51:56-05:00",
+    "collected_at_utc": "2026-12-17 17:39:22"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "okta",
     "title": "Senior Site Reliability Engineer (Auth0)",
     "location": "",
     "team": "",
@@ -1103,7 +1103,7 @@
     "external_id": "greenhouse::8486261",
     "description_snippet": "",
     "posted_at": "2026-12-15T13:16:02-05:00",
-    "collected_at_utc": "2026-12-16 05:34:21"
+    "collected_at_utc": "2026-12-17 17:39:22"
   },
   {
     "source_type": "greenhouse",
@@ -1168,7 +1168,7 @@
     "external_id": "greenhouse::8359941",
     "description_snippet": "",
     "posted_at": "2026-12-15T16:54:58-05:00",
-    "collected_at_utc": "2026-12-16 05:34:21"
+    "collected_at_utc": "2026-12-17 17:39:22"
   },
   {
     "source_type": "jobicy",
@@ -1362,7 +1362,7 @@
     "external_id": "remoteok::1138965",
     "description_snippet": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform com",
     "posted_at": "2026-12-15T00:20:23+00:00",
-    "collected_at_utc": "2026-12-16 05:34:21"
+    "collected_at_utc": "2026-12-17 17:39:22"
   },
   {
     "source_type": "weworkremotely",
@@ -1375,7 +1375,22 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
     "description_snippet": "Headquarters: Atlanta, GA We are currently looking for a DevSecOps Engineer, Configuration and Release Management SME for a 100% remote position supporting a large federal government healthcare modernization project. This role will support the Department of Veterans Affairs (VA) Health Data Manageme",
     "posted_at": "Tue, 15 Dec 2026 20:40:07 +0000",
-    "collected_at_utc": "2026-12-16 05:34:21"
+    "collected_at_utc": "2026-12-17 17:39:22"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "VetsEZ",
+    "title": "HealthShare Engineer (Remote Opportunity)",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+    "external_id": "remoteok::1139034",
+    "description_snippet": "We are currently looking for a HealthShare Engineer for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare integration environments using InterSystems HealthShare, IRIS, and related middleware techn",
+    "posted_at": "2026-12-16T05:40:06+00:00",
+    "collected_at_utc": "2026-12-17 17:39:22"
   },
   {
     "source_type": "jobicy",

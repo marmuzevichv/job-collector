@@ -1,46 +1,4 @@
 {
-  "remoteok::1138965": {
-    "company": "UV Cyber",
-    "title": "Splunk SOAR Engineer II",
-    "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
-  "remoteok::1138937": {
-    "company": "Kagi",
-    "title": "Platform Engineer",
-    "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity": {
-    "company": "VetsEZ",
-    "title": "DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
-    "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
-  "jobicy::169180": {
-    "company": "Armada",
-    "title": "Field CTO, AI Factory",
-    "url": "https://jobicy.com/jobs/169180-field-cto-ai-factory",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
-  "greenhouse::8469232": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
-  "greenhouse::8486261": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer (Auth0)",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
-  "greenhouse::8359941": {
-    "company": "okta",
-    "title": "Sr. Site Reliability Engineer, Kubernetes",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941",
-    "first_seen_utc": "2026-12-16 05:34:21"
-  },
   "remoteok::1138991": {
     "company": "NVIDIA",
     "title": "Senior Reliability Engineer, DGX Cloud",
@@ -622,5 +580,53 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-16 20:47:03"
+  },
+  "remoteok::1139034": {
+    "company": "VetsEZ",
+    "title": "HealthShare Engineer (Remote Opportunity)",
+    "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "remoteok::1138965": {
+    "company": "UV Cyber",
+    "title": "Splunk SOAR Engineer II",
+    "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "remoteok::1138937": {
+    "company": "Kagi",
+    "title": "Platform Engineer",
+    "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity": {
+    "company": "VetsEZ",
+    "title": "DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
+    "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "jobicy::162686": {
+    "company": "KnowBe4, Inc.",
+    "title": "Site Reliability Engineer (Remote)(Located in the United Kingdom)",
+    "url": "https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "greenhouse::8469232": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "greenhouse::8486261": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer (Auth0)",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
+    "first_seen_utc": "2026-12-17 17:39:22"
+  },
+  "greenhouse::8359941": {
+    "company": "okta",
+    "title": "Sr. Site Reliability Engineer, Kubernetes",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941",
+    "first_seen_utc": "2026-12-17 17:39:22"
   }
 }
