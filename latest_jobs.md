@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-17 17:40 UTC
+Generated: 2026-12-18 17:24 UTC
 
-Total new jobs: 105
+Total new jobs: 96
 
 ## greenhouse
 
@@ -90,11 +90,11 @@ Total new jobs: 105
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
   - Company: dropbox
   - Location: Remote
 
@@ -102,7 +102,11 @@ Total new jobs: 105
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
+  - Company: dropbox
+  - Location: Remote
+
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
   - Company: dropbox
   - Location: Remote
 
@@ -111,10 +115,6 @@ Total new jobs: 105
   - Location: Remote
 
 - [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942)
-  - Company: dropbox
-  - Location: Remote
-
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
   - Company: dropbox
   - Location: Remote
 
@@ -134,7 +134,7 @@ Total new jobs: 105
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -142,19 +142,19 @@ Total new jobs: 105
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
-  - Company: elastic
-  - Location: Remote
-
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
   - Company: elastic
   - Location: Remote
 
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+  - Company: elastic
+  - Location: Remote
+
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
   - Company: elastic
   - Location: Remote
 
@@ -179,22 +179,6 @@ Total new jobs: 105
   - Location: Remote
 
 - [Senior Backend Engineer, Core DevOps: Artifact Central](https://job-boards.greenhouse.io/gitlab/jobs/8687958002)
-  - Company: gitlab
-  - Location: Remote
-
-- [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8973337002)
-  - Company: gitlab
-  - Location: Remote
-
-- [Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8989026002)
-  - Company: gitlab
-  - Location: Remote
-
-- [Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8773546002)
-  - Company: gitlab
-  - Location: Remote
-
-- [Site Reliability Engineer, Infrastructure Platforms —(Intermediate to Staff)](https://job-boards.greenhouse.io/gitlab/jobs/8623389002)
   - Company: gitlab
   - Location: Remote
 
@@ -234,7 +218,7 @@ Total new jobs: 105
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=7963271)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
@@ -247,10 +231,6 @@ Total new jobs: 105
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
@@ -292,23 +272,8 @@ Total new jobs: 105
 
 ## jobicy
 
-- [Senior IT Engineer](https://jobicy.com/jobs/161619-senior-it-engineer)
-  - Company: Caylent
-  - Location: Mexico
-  - Level/Team: DevOps & Infrastructure
-
-- [Senior Platform Engineer](https://jobicy.com/jobs/161624-senior-platform-engineer-8)
-  - Company: Caylent
-  - Location: Mexico
-  - Level/Team: Software Engineering
-
 - [Platform Engineer - FedD180/FedD181](https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181)
   - Company: Defense Unicorns
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Senior Platform Engineer (Infrastructure)](https://jobicy.com/jobs/161526-senior-platform-engineer-infrastructure)
-  - Company: Fleetio
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -332,19 +297,19 @@ Total new jobs: 105
   - Location: UK
   - Level/Team: DevOps & Infrastructure
 
-- [Field CTO, Financial Services AI Infrastructure](https://jobicy.com/jobs/169091-field-cto-financial-services-ai-infrastructure-2)
-  - Company: Nebius
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Devops Engineer (Azure)](https://jobicy.com/jobs/161433-devops-engineer-azure)
-  - Company: Particle41
-  - Location: Mexico
-  - Level/Team: DevOps & Infrastructure
-
 - [Lead DevOps Engineer](https://jobicy.com/jobs/161625-lead-devops-engineer)
   - Company: Particle41
   - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Site Reliability Engineer](https://jobicy.com/jobs/169728-site-reliability-engineer-9)
+  - Company: Ping Identity
+  - Location: UK
+  - Level/Team: DevOps & Infrastructure
+
+- [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute)
+  - Company: Supabase
+  - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
 - [Platform Engineer, Managed Postgres](https://jobicy.com/jobs/155389-platform-engineer-managed-postgres)
@@ -362,11 +327,6 @@ Total new jobs: 105
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
-- [Lead Engineer, Dev Ops - WWE 2K](https://jobicy.com/jobs/169275-lead-engineer-dev-ops-wwe-2k)
-  - Company: Visual Concepts
-  - Location: Canada,  USA
-  - Level/Team: DevOps & Infrastructure
-
 ## lever
 
 - [Senior SRE/DevOps Engineer](https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee)
@@ -382,6 +342,10 @@ Total new jobs: 105
 
 - [Senior Reliability Engineer, DGX Cloud](https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991)
   - Company: NVIDIA
+  - Location: US Only
+
+- [OpenShift Sales Specialist](https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103)
+  - Company: Red Hat
   - Location: US Only
 
 - [Splunk SOAR Engineer II](https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965)
@@ -412,10 +376,6 @@ Total new jobs: 105
 
 - [Senior Corporate Enterprise Platform Engineer, Windows](https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows)
   - Company: Dropbox
-  - Location: Remote
-
-- [Site Reliability Engineer](https://weworkremotely.com/remote-jobs/gusto-inc-site-reliability-engineer)
-  - Company: Gusto, Inc.
   - Location: Remote
 
 - [Site Reliability Engineer (DevOps)](https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops)
