@@ -431,6 +431,21 @@
     "collected_at_utc": "2026-12-18 17:23:24"
   },
   {
+    "source_type": "jobicy",
+    "company": "Dropbox",
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "location": "Ireland",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
+    "external_id": "jobicy::170021",
+    "description_snippet": "Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with technical planning, partnering with Windows, macOS",
+    "posted_at": "2026-12-19T12:20:27+00:00",
+    "collected_at_utc": "2026-12-19 16:31:51"
+  },
+  {
     "source_type": "weworkremotely",
     "company": "Dropbox",
     "title": "Senior Corporate Enterprise Platform Engineer, Windows",
@@ -468,6 +483,21 @@
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
     "collected_at_utc": "2026-12-18 17:23:24"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "EDB",
+    "title": "Platform Engineer-Kubernetes Operators",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators",
+    "external_id": "jobicy::163175",
+    "description_snippet": "A Little About Us EDB provides a data and AI platform that enables organizations to harness the full power of Postgres for transactional, analytical, and AI workloads across any cloud, anywhere. EDB empowers enterprises to control risk, manage costs and scale efficiently for a data and AI led world.",
+    "posted_at": "2026-12-19T02:50:36+00:00",
+    "collected_at_utc": "2026-12-19 16:31:51"
   },
   {
     "source_type": "greenhouse",
@@ -613,6 +643,21 @@
     "collected_at_utc": "2026-12-18 17:23:24"
   },
   {
+    "source_type": "jobicy",
+    "company": "Five9",
+    "title": "Senior DevOps Engineer - Storage Platforms",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms",
+    "external_id": "jobicy::153466",
+    "description_snippet": "Join us in bringing joy to customer experience. Five9 is a leading provider of cloud contact center software, bringing the power of cloud innovation to customers worldwide. Living our values everyday results in our team-first culture and enables us to innovate, grow, and thrive while enjoying the jo",
+    "posted_at": "2026-12-19T02:46:58+00:00",
+    "collected_at_utc": "2026-12-19 16:31:51"
+  },
+  {
     "source_type": "greenhouse",
     "company": "fivetran",
     "title": "Senior Site Reliability Engineer",
@@ -695,24 +740,6 @@
     "collected_at_utc": "2026-12-18 17:23:24"
   },
   {
-    "source_type": "remoteok",
-    "company": "Kagi",
-    "title": "Platform Engineer",
-    "location": "Worldwide",
-    "team": "",
-    "categories": [
-      "dev",
-      "engineer",
-      "programming",
-      "api"
-    ],
-    "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
-    "external_id": "remoteok::1138937",
-    "description_snippet": "About Kagi Kagi is your companion for a better web. We're building a friendly internet where you can explore, learn, and interact with confidence - free from ads, tracking, and distractions. Kagi builds advanced, user-centric technology to empower you, not replace you. Our products include Kagi Sear",
-    "posted_at": "2026-12-14T15:17:14+00:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
-  },
-  {
     "source_type": "weworkremotely",
     "company": "Keeper Security",
     "title": "Senior DevOps Engineer, EMEA",
@@ -738,7 +765,22 @@
     "external_id": "jobicy::162686",
     "description_snippet": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
     "posted_at": "2026-12-17T02:44:06+00:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
+    "collected_at_utc": "2026-12-19 16:31:51"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Kong Inc.",
+    "title": "Senior SRE, Managed Gateways",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/155629-senior-sre-managed-gateways",
+    "external_id": "jobicy::155629",
+    "description_snippet": "Are you ready to unlock intelligence? If you don’t think you meet all of the criteria below but are still interested in the job, please apply. Nobody checks every box - we’re looking for candidates that are particularly strong in a few areas, and have some interest and capabilities in others. Senior",
+    "posted_at": "2026-12-19T02:47:25+00:00",
+    "collected_at_utc": "2026-12-19 16:31:51"
   },
   {
     "source_type": "lever",
@@ -909,19 +951,6 @@
     "location": "",
     "team": "",
     "categories": [],
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
-    "external_id": "greenhouse::8469232",
-    "description_snippet": "",
-    "posted_at": "2026-12-15T15:51:56-05:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer",
-    "location": "",
-    "team": "",
-    "categories": [],
     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
     "external_id": "greenhouse::8184826",
     "description_snippet": "",
@@ -957,6 +986,19 @@
   {
     "source_type": "greenhouse",
     "company": "okta",
+    "title": "Senior Site Reliability Engineer",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
+    "external_id": "greenhouse::8469232",
+    "description_snippet": "",
+    "posted_at": "2026-12-15T15:51:56-05:00",
+    "collected_at_utc": "2026-12-19 16:31:51"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "okta",
     "title": "Senior Site Reliability Engineer (Auth0)",
     "location": "",
     "team": "",
@@ -964,8 +1006,8 @@
     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
     "external_id": "greenhouse::8486261",
     "description_snippet": "",
-    "posted_at": "2026-12-15T13:16:02-05:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
+    "posted_at": "2026-12-19T04:01:44-05:00",
+    "collected_at_utc": "2026-12-19 16:31:51"
   },
   {
     "source_type": "greenhouse",
@@ -1030,7 +1072,7 @@
     "external_id": "greenhouse::8359941",
     "description_snippet": "",
     "posted_at": "2026-12-15T16:54:58-05:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
+    "collected_at_utc": "2026-12-19 16:31:51"
   },
   {
     "source_type": "jobicy",
@@ -1254,7 +1296,7 @@
     "external_id": "remoteok::1138965",
     "description_snippet": "Make a difference here. UltraViolet Cyber is a leading platform-enabled unified security operations company providing a comprehensive suite of security operations solutions. Founded and operated by security practitioners with decades of experience, the UltraViolet Cyber security-as-code platform com",
     "posted_at": "2026-12-15T00:20:23+00:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
+    "collected_at_utc": "2026-12-19 16:31:51"
   },
   {
     "source_type": "weworkremotely",
@@ -1267,7 +1309,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
     "description_snippet": "Headquarters: Atlanta, GA We are currently looking for a DevSecOps Engineer, Configuration and Release Management SME for a 100% remote position supporting a large federal government healthcare modernization project. This role will support the Department of Veterans Affairs (VA) Health Data Manageme",
     "posted_at": "Tue, 15 Dec 2026 20:40:07 +0000",
-    "collected_at_utc": "2026-12-17 17:39:22"
+    "collected_at_utc": "2026-12-19 16:31:51"
   },
   {
     "source_type": "remoteok",
@@ -1282,6 +1324,6 @@
     "external_id": "remoteok::1139034",
     "description_snippet": "We are currently looking for a HealthShare Engineer for a 100% remote position supporting a large federal government healthcare modernization project. The selected candidate will support enterprise healthcare integration environments using InterSystems HealthShare, IRIS, and related middleware techn",
     "posted_at": "2026-12-16T05:40:06+00:00",
-    "collected_at_utc": "2026-12-17 17:39:22"
+    "collected_at_utc": "2026-12-19 16:31:51"
   }
 ]

@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-18 17:24 UTC
+Generated: 2026-12-19 16:32 UTC
 
-Total new jobs: 96
+Total new jobs: 99
 
 ## greenhouse
 
@@ -218,10 +218,6 @@ Total new jobs: 96
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
-  - Company: okta
-  - Location: Remote
-
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
   - Company: okta
   - Location: Remote
@@ -231,6 +227,10 @@ Total new jobs: 96
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
+  - Company: okta
+  - Location: Remote
+
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
@@ -277,6 +277,21 @@ Total new jobs: 96
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2)
+  - Company: Dropbox
+  - Location: Ireland
+  - Level/Team: DevOps & Infrastructure
+
+- [Platform Engineer-Kubernetes Operators](https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators)
+  - Company: EDB
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior DevOps Engineer - Storage Platforms](https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms)
+  - Company: Five9
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Senior Software Engineer - Infrastructure](https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure)
   - Company: Headway.co
   - Location: USA
@@ -290,6 +305,11 @@ Total new jobs: 96
 - [Site Reliability Engineer (Remote)(Located in the United Kingdom)](https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom)
   - Company: KnowBe4, Inc.
   - Location: UK
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior SRE, Managed Gateways](https://jobicy.com/jobs/155629-senior-sre-managed-gateways)
+  - Company: Kong Inc.
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Senior DevOps Engineer](https://jobicy.com/jobs/161653-senior-devops-engineer-13)
@@ -335,10 +355,6 @@ Total new jobs: 96
   - Level/Team: Engineering
 
 ## remoteok
-
-- [Platform Engineer](https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937)
-  - Company: Kagi
-  - Location: Worldwide
 
 - [Senior Reliability Engineer, DGX Cloud](https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991)
   - Company: NVIDIA
