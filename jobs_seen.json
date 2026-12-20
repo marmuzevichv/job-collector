@@ -1,596 +1,578 @@
 {
+  "remoteok::1139277": {
+    "company": "CDW",
+    "title": "Onboarding Engineer - MEXICO",
+    "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "remoteok::1139276": {
+    "company": "CrowdStrike",
+    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
   "remoteok::1139103": {
     "company": "Red Hat",
     "title": "OpenShift Sales Specialist",
     "url": "https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "remoteok::1138991": {
-    "company": "NVIDIA",
-    "title": "Senior Reliability Engineer, DGX Cloud",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": {
-    "company": "Dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer": {
-    "company": "AppGate Cybersecurity, Inc.",
-    "title": "Cloud DevOps Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows": {
-    "company": "Dropbox",
-    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1": {
-    "company": "Sezzle",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer": {
-    "company": "Sezzle",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation": {
-    "company": "Dropbox",
-    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea": {
-    "company": "Keeper Security",
-    "title": "Senior DevOps Engineer, EMEA",
-    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops": {
-    "company": "Jibble Group",
-    "title": "Site Reliability Engineer (DevOps)",
-    "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer": {
-    "company": "Upstart",
-    "title": "Senior Data Platform Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer": {
-    "company": "Coder Technologies Inc.",
-    "title": "Senior Platform Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform": {
-    "company": "Upgrade",
-    "title": "Senior QA Automation Engineer (Platform)",
-    "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "wwr::https://weworkremotely.com/remote-jobs/prove-site-reliability-engineer-sr-site-reliability-engineer": {
-    "company": "Prove",
-    "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
-    "url": "https://weworkremotely.com/remote-jobs/prove-site-reliability-engineer-sr-site-reliability-engineer",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::169728": {
-    "company": "Ping Identity",
-    "title": "Site Reliability Engineer",
-    "url": "https://jobicy.com/jobs/169728-site-reliability-engineer-9",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::162137": {
-    "company": "Defense Unicorns",
-    "title": "Platform Engineer - FedD180/FedD181",
-    "url": "https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::169431": {
-    "company": "Headway.co",
-    "title": "Senior Software Engineer - Infrastructure",
-    "url": "https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::155391": {
-    "company": "Supabase",
-    "title": "Site Reliability Engineer",
-    "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::168891": {
-    "company": "Supabase",
-    "title": "Software Engineer - AI Tooling Infrastructure",
-    "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::161625": {
-    "company": "Particle41",
-    "title": "Lead DevOps Engineer",
-    "url": "https://jobicy.com/jobs/161625-lead-devops-engineer",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::162979": {
-    "company": "Supabase",
-    "title": "Platform Engineer - Compute",
-    "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::155389": {
-    "company": "Supabase",
-    "title": "Platform Engineer, Managed Postgres",
-    "url": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::168887": {
-    "company": "Helm.ai",
-    "title": "Senior Software Engineer",
-    "url": "https://jobicy.com/jobs/168887-senior-software-engineer-37",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "jobicy::161653": {
-    "company": "Nearform",
-    "title": "Senior DevOps Engineer",
-    "url": "https://jobicy.com/jobs/161653-senior-devops-engineer-13",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "lever::1b702919-4d0b-4085-baec-8947f9b7e4ee": {
-    "company": "metabase",
-    "title": "Senior SRE/DevOps Engineer",
-    "url": "https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8412060": {
-    "company": "elastic",
-    "title": "Senior Platform Engineer - Developer Productivity",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8166580": {
-    "company": "elastic",
-    "title": "Senior Site Reliability Engineer (Hosted Infra)",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8232033": {
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8176967": {
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8232131": {
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8232039": {
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8232037": {
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8232032": {
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::7617976": {
-    "company": "okta",
-    "title": "Senior Database Reliability Engineer (DBRE)",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8184826": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8242984": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8260950": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8268917": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer  - EPG",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8268917",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8255907": {
-    "company": "okta",
-    "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8237695": {
-    "company": "okta",
-    "title": "Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237695",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8464073": {
-    "company": "okta",
-    "title": "Sr Site Reliability Engineer",
-    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464073",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8161018": {
-    "company": "rubrik",
-    "title": "Database Reliability Engineer",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8209928": {
-    "company": "rubrik",
-    "title": "Senior Software Engineer - Backend & Cloud Infrastructure",
-    "url": "https://www.rubrik.com/company/careers/departments/job.8209928?gh_jid=8209928",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8689243002": {
-    "company": "gitlab",
-    "title": "Senior Backend Engineer, Core DevOps",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8687958002": {
-    "company": "gitlab",
-    "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
-    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8301586": {
-    "company": "fastly",
-    "title": "Global AV Events and Production Engineer",
-    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8471893": {
-    "company": "fastly",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8471893",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8461754": {
-    "company": "fastly",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8317751": {
-    "company": "cloudflare",
-    "title": "Customer Reliability Engineer",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8317751?gh_jid=8317751",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8018536": {
-    "company": "cloudflare",
-    "title": "Senior Customer Reliability Engineer",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8018536?gh_jid=8018536",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8158016": {
-    "company": "cloudflare",
-    "title": "Senior Database Reliability Engineer",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8256332": {
-    "company": "cloudflare",
-    "title": "Senior Forward Deployed Infrastructure Engineer",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8256332?gh_jid=8256332",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::7629805": {
-    "company": "cloudflare",
-    "title": "Senior Infrastructure Engineer, Storage Platform",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/7629805?gh_jid=7629805",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8406944": {
-    "company": "cloudflare",
-    "title": "Senior Platform Engineer, Replicate",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8324908": {
-    "company": "cloudflare",
-    "title": "Systems Reliability Engineer - Core",
-    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324908?gh_jid=8324908",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8184637": {
-    "company": "mongodb",
-    "title": "Cloud Operations Engineer",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8071475": {
-    "company": "mongodb",
-    "title": "Senior Platform Engineer",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8071475",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8366599": {
-    "company": "mongodb",
-    "title": "Senior Site Reliability Engineer, Agent Engine",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8366599",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8278897": {
-    "company": "mongodb",
-    "title": "Senior Site Reliability Engineer, InfraSec",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8278897",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::7668289": {
-    "company": "mongodb",
-    "title": "Senior Site Reliability Engineer, Infrastructure Security",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=7668289",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8274765": {
-    "company": "mongodb",
-    "title": "Senior Software Engineer (SRE), Infrastructure Security",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=8274765",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::7821316": {
-    "company": "mongodb",
-    "title": "Site Reliability Engineer 3",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=7821316",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::7727964": {
-    "company": "mongodb",
-    "title": "Site Reliability Engineer (Senior or Staff), Atlas",
-    "url": "https://www.mongodb.com/careers/job/?gh_jid=7727964",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8044038003": {
-    "company": "fivetran",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://www.fivetran.com/careers/job?gh_jid=8044038003",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5416975008": {
-    "company": "starburst",
-    "title": "AI Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/starburst/jobs/5416975008",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5392856008": {
-    "company": "anthropic",
-    "title": "DevOps / AgentOps Engineer, GTM Systems",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5456018008": {
-    "company": "anthropic",
-    "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5445625008": {
-    "company": "anthropic",
-    "title": "IT Systems Engineer, Client Platform Engineer, macOS",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445625008",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5396384008": {
-    "company": "anthropic",
-    "title": "IT Systems Engineer, Mobile Client Platform Engineer",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396384008",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5364804008": {
-    "company": "anthropic",
-    "title": "Machine Learning Infrastructure Engineer, Safeguards Research",
-    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8301489": {
-    "company": "dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-    "url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8301490": {
-    "company": "dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
-    "url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8328519": {
-    "company": "dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-    "url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8328530": {
-    "company": "dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-    "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8328529": {
-    "company": "dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-    "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8328520": {
-    "company": "dropbox",
-    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-    "url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8356939": {
-    "company": "dropbox",
-    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-    "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8356941": {
-    "company": "dropbox",
-    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-    "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8356942": {
-    "company": "dropbox",
-    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-    "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8280093": {
-    "company": "dropbox",
-    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-    "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8280094": {
-    "company": "dropbox",
-    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-    "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::7334725": {
-    "company": "canonical",
-    "title": "Kernel Build Automation Engineer - Ubuntu Linux",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/7334725",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::6177790": {
-    "company": "canonical",
-    "title": "MAAS Data Center Infrastructure Engineer (Toronto area)",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/6177790",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::3029798": {
-    "company": "canonical",
-    "title": "Senior Site Reliability Engineer",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/3029798",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::8476430": {
-    "company": "canonical",
-    "title": "Senior Site Reliability Engineer - Public Cloud",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::5517891": {
-    "company": "canonical",
-    "title": "Senior Site Reliability / Gitops Engineer",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/5517891",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::4468036": {
-    "company": "canonical",
-    "title": "Site Reliability Engineer",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/4468036",
-    "first_seen_utc": "2026-12-18 17:23:24"
-  },
-  "greenhouse::1747487": {
-    "company": "canonical",
-    "title": "Site Reliability / Gitops Engineer",
-    "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
-    "first_seen_utc": "2026-12-18 17:23:24"
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "remoteok::1139034": {
     "company": "VetsEZ",
     "title": "HealthShare Engineer (Remote Opportunity)",
     "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
-    "first_seen_utc": "2026-12-19 16:31:51"
-  },
-  "remoteok::1138965": {
-    "company": "UV Cyber",
-    "title": "Splunk SOAR Engineer II",
-    "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "wwr::https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity": {
     "company": "VetsEZ",
     "title": "DevSecOps Engineer, Configuration and Release Management SME (Remote Opportunity)",
     "url": "https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement": {
+    "company": "Dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer": {
+    "company": "AppGate Cybersecurity, Inc.",
+    "title": "Cloud DevOps Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows": {
+    "company": "Dropbox",
+    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1": {
+    "company": "Sezzle",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer": {
+    "company": "Sezzle",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation": {
+    "company": "Dropbox",
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "url": "https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea": {
+    "company": "Keeper Security",
+    "title": "Senior DevOps Engineer, EMEA",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops": {
+    "company": "Jibble Group",
+    "title": "Site Reliability Engineer (DevOps)",
+    "url": "https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer": {
+    "company": "Upstart",
+    "title": "Senior Data Platform Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer": {
+    "company": "Coder Technologies Inc.",
+    "title": "Senior Platform Engineer",
+    "url": "https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform": {
+    "company": "Upgrade",
+    "title": "Senior QA Automation Engineer (Platform)",
+    "url": "https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::146254": {
+    "company": "Softgic",
+    "title": "Atlassian Administrator 1726",
+    "url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "jobicy::155629": {
     "company": "Kong Inc.",
     "title": "Senior SRE, Managed Gateways",
     "url": "https://jobicy.com/jobs/155629-senior-sre-managed-gateways",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "jobicy::153466": {
     "company": "Five9",
     "title": "Senior DevOps Engineer - Storage Platforms",
     "url": "https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::169728": {
+    "company": "Ping Identity",
+    "title": "Site Reliability Engineer",
+    "url": "https://jobicy.com/jobs/169728-site-reliability-engineer-9",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::169431": {
+    "company": "Headway.co",
+    "title": "Senior Software Engineer - Infrastructure",
+    "url": "https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::155391": {
+    "company": "Supabase",
+    "title": "Site Reliability Engineer",
+    "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::168891": {
+    "company": "Supabase",
+    "title": "Software Engineer - AI Tooling Infrastructure",
+    "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "jobicy::163175": {
     "company": "EDB",
     "title": "Platform Engineer-Kubernetes Operators",
     "url": "https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::162979": {
+    "company": "Supabase",
+    "title": "Platform Engineer - Compute",
+    "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "jobicy::162686": {
     "company": "KnowBe4, Inc.",
     "title": "Site Reliability Engineer (Remote)(Located in the United Kingdom)",
     "url": "https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
-  "jobicy::170021": {
-    "company": "Dropbox",
-    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-    "url": "https://jobicy.com/jobs/170021-senior-client-platform-engineer-endpoint-platform-automation-2",
-    "first_seen_utc": "2026-12-19 16:31:51"
+  "jobicy::155389": {
+    "company": "Supabase",
+    "title": "Platform Engineer, Managed Postgres",
+    "url": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::162137": {
+    "company": "Defense Unicorns",
+    "title": "Platform Engineer - FedD180/FedD181",
+    "url": "https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "jobicy::170088": {
+    "company": "OpenAI",
+    "title": "Field Service Engineer",
+    "url": "https://jobicy.com/jobs/170088-field-service-engineer-2",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "lever::1b702919-4d0b-4085-baec-8947f9b7e4ee": {
+    "company": "metabase",
+    "title": "Senior SRE/DevOps Engineer",
+    "url": "https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8412060": {
+    "company": "elastic",
+    "title": "Senior Platform Engineer - Developer Productivity",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8166580": {
+    "company": "elastic",
+    "title": "Senior Site Reliability Engineer (Hosted Infra)",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8176967": {
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8232037": {
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8232032": {
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8232033": {
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8232131": {
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8232039": {
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::7617976": {
+    "company": "okta",
+    "title": "Senior Database Reliability Engineer (DBRE)",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=7617976",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8242984": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242984",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8184826": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8184826",
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "greenhouse::8469232": {
     "company": "okta",
     "title": "Senior Site Reliability Engineer",
     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469232",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8260950": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8260950",
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "greenhouse::8486261": {
     "company": "okta",
     "title": "Senior Site Reliability Engineer (Auth0)",
     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486261",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8268917": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer  - EPG",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8268917",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8255907": {
+    "company": "okta",
+    "title": "Senior Site Reliability Engineer - Kubernetes & AWS",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8255907",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8237695": {
+    "company": "okta",
+    "title": "Senior Software Engineer, Developer Experience (CI/CD & Release Engineering)",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237695",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8464073": {
+    "company": "okta",
+    "title": "Sr Site Reliability Engineer",
+    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8464073",
+    "first_seen_utc": "2026-12-20 16:50:48"
   },
   "greenhouse::8359941": {
     "company": "okta",
     "title": "Sr. Site Reliability Engineer, Kubernetes",
     "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8359941",
-    "first_seen_utc": "2026-12-19 16:31:51"
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8161018": {
+    "company": "rubrik",
+    "title": "Database Reliability Engineer",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8161018?gh_jid=8161018",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8209928": {
+    "company": "rubrik",
+    "title": "Senior Software Engineer - Backend & Cloud Infrastructure",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8209928?gh_jid=8209928",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8689243002": {
+    "company": "gitlab",
+    "title": "Senior Backend Engineer, Core DevOps",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8689243002",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8687958002": {
+    "company": "gitlab",
+    "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8687958002",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8301586": {
+    "company": "fastly",
+    "title": "Global AV Events and Production Engineer",
+    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8471893": {
+    "company": "fastly",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8471893",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8461754": {
+    "company": "fastly",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8461754",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8317751": {
+    "company": "cloudflare",
+    "title": "Customer Reliability Engineer",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8317751?gh_jid=8317751",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8018536": {
+    "company": "cloudflare",
+    "title": "Senior Customer Reliability Engineer",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8018536?gh_jid=8018536",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8158016": {
+    "company": "cloudflare",
+    "title": "Senior Database Reliability Engineer",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8256332": {
+    "company": "cloudflare",
+    "title": "Senior Forward Deployed Infrastructure Engineer",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8256332?gh_jid=8256332",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::7629805": {
+    "company": "cloudflare",
+    "title": "Senior Infrastructure Engineer, Storage Platform",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/7629805?gh_jid=7629805",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8406944": {
+    "company": "cloudflare",
+    "title": "Senior Platform Engineer, Replicate",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8324908": {
+    "company": "cloudflare",
+    "title": "Systems Reliability Engineer - Core",
+    "url": "https://boards.greenhouse.io/cloudflare/jobs/8324908?gh_jid=8324908",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8184637": {
+    "company": "mongodb",
+    "title": "Cloud Operations Engineer",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8184637",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8071475": {
+    "company": "mongodb",
+    "title": "Senior Platform Engineer",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8071475",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8366599": {
+    "company": "mongodb",
+    "title": "Senior Site Reliability Engineer, Agent Engine",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8366599",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8278897": {
+    "company": "mongodb",
+    "title": "Senior Site Reliability Engineer, InfraSec",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8278897",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::7668289": {
+    "company": "mongodb",
+    "title": "Senior Site Reliability Engineer, Infrastructure Security",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=7668289",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8274765": {
+    "company": "mongodb",
+    "title": "Senior Software Engineer (SRE), Infrastructure Security",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=8274765",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::7821316": {
+    "company": "mongodb",
+    "title": "Site Reliability Engineer 3",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=7821316",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::7727964": {
+    "company": "mongodb",
+    "title": "Site Reliability Engineer (Senior or Staff), Atlas",
+    "url": "https://www.mongodb.com/careers/job/?gh_jid=7727964",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8044038003": {
+    "company": "fivetran",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://www.fivetran.com/careers/job?gh_jid=8044038003",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5416975008": {
+    "company": "starburst",
+    "title": "AI Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/starburst/jobs/5416975008",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5392856008": {
+    "company": "anthropic",
+    "title": "DevOps / AgentOps Engineer, GTM Systems",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5456018008": {
+    "company": "anthropic",
+    "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5456018008",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5445625008": {
+    "company": "anthropic",
+    "title": "IT Systems Engineer, Client Platform Engineer, macOS",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5445625008",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5396384008": {
+    "company": "anthropic",
+    "title": "IT Systems Engineer, Mobile Client Platform Engineer",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5396384008",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5364804008": {
+    "company": "anthropic",
+    "title": "Machine Learning Infrastructure Engineer, Safeguards Research",
+    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5364804008",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8301490": {
+    "company": "dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "url": "https://jobs.dropbox.com/listing/8301490?gh_jid=8301490",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8301489": {
+    "company": "dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Confluence & AI Enablement",
+    "url": "https://jobs.dropbox.com/listing/8301489?gh_jid=8301489",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8328519": {
+    "company": "dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+    "url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8328529": {
+    "company": "dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+    "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8328530": {
+    "company": "dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+    "url": "https://jobs.dropbox.com/listing/8328530?gh_jid=8328530",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8328520": {
+    "company": "dropbox",
+    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+    "url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8356941": {
+    "company": "dropbox",
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8356939": {
+    "company": "dropbox",
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8356942": {
+    "company": "dropbox",
+    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
+    "url": "https://jobs.dropbox.com/listing/8356942?gh_jid=8356942",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8280093": {
+    "company": "dropbox",
+    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+    "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8280094": {
+    "company": "dropbox",
+    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+    "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::7334725": {
+    "company": "canonical",
+    "title": "Kernel Build Automation Engineer - Ubuntu Linux",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/7334725",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::6177790": {
+    "company": "canonical",
+    "title": "MAAS Data Center Infrastructure Engineer (Toronto area)",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/6177790",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::3029798": {
+    "company": "canonical",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/3029798",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::8476430": {
+    "company": "canonical",
+    "title": "Senior Site Reliability Engineer - Public Cloud",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::5517891": {
+    "company": "canonical",
+    "title": "Senior Site Reliability / Gitops Engineer",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/5517891",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::4468036": {
+    "company": "canonical",
+    "title": "Site Reliability Engineer",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/4468036",
+    "first_seen_utc": "2026-12-20 16:50:48"
+  },
+  "greenhouse::1747487": {
+    "company": "canonical",
+    "title": "Site Reliability / Gitops Engineer",
+    "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
+    "first_seen_utc": "2026-12-20 16:50:48"
   }
 }
