@@ -1,67 +1,72 @@
 # Top DevOps Jobs — Ranked by AI
 
-Generated: 2026-12-19 16:45 UTC
-Total jobs analyzed: 81
-Candidates sent to AI: 23
+Generated: 2026-12-20 17:01 UTC
+Total jobs analyzed: 60
+Candidates sent to AI: 13
 
 ---
 
-### [9/10] Senior DevOps Engineer - Remote / Telecommute — CYNET SYSTEMS
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/6010535642?utm_medium=api&utm_source=632a28fd
-- Why: Direct match for DevOps role with emphasis on cloud infrastructure, CI/CD, and containerization across candidate's core competencies.
+- URL: https://www.adzuna.com/details/5971672028?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
 
-### [9/10] REMOTE- Kubernetes Platform Engineer - Mid-Level — Insight Global
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5969802978?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
+
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5954177975?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
+
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5952969552?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
+
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5952963761?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
+
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5969224231?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
+
+### [9/10] Engineer II - Site Reliability, Kubernetes (Remote, CST) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5989786513?utm_medium=api&utm_source=632a28fd
+- Why: Excellent SRE role match with Kubernetes focus; candidate's 6+ years and CKA certification exceed Engineer II requirements.
+
+### [9/10] Sr. Platform Engineer - Kubernetes (Remote) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5970113176?utm_medium=api&utm_source=632a28fd
+- Why: Perfect alignment with Kubernetes, platform engineering, and cybersecurity focus; remote US role matches all target criteria.
+
+### [9/10] Engineer II - Site Reliability, Kubernetes (Remote, CST) — CrowdStrike
+- Location: Remote (US)
+- URL: https://www.adzuna.com/details/5990961344?utm_medium=api&utm_source=632a28fd
+- Why: Excellent SRE role match with Kubernetes focus; candidate's 6+ years and CKA certification exceed Engineer II requirements.
+
+### [8/10] REMOTE- Kubernetes Platform Engineer - Mid-Level — Insight Global
 - Location: Remote (US)
 - URL: https://www.adzuna.com/details/6008250029?utm_medium=api&utm_source=632a28fd
-- Why: Excellent match for Platform Engineer targeting with Kubernetes/EKS specialization and candidate's CKA certification and extensive container orchestration experience.
+- Why: Direct match for mid-level platform engineer with AWS EKS expertise; candidate exceeds mid-level requirements with 6+ years and multiple certifications.
 
-### [9/10] DevSecOps Engineer — Probal DasGupta
+### [8/10] DevSecOps Eng - AWS, K8 & Cybers (Remote) — Global Enterprise Services
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/6008624347?utm_medium=api&utm_source=632a28fd
-- Why: DevSecOps role on AWS for federal technology modernization is perfect match for candidate's target roles, security background (FedRAMP, Vault), and AWS expertise.
+- URL: https://www.adzuna.com/details/6009337284?utm_medium=api&utm_source=632a28fd
+- Why: Excellent fit for DevSecOps role combining AWS, Kubernetes, and security skills; candidate has FedRAMP, Vault, and security certifications.
 
-### [9/10] Senior DevOps engineer — Ayla Networks
+### [7/10] Technical Analyst - Kubernetes DevOps Engineer — SoftPathTechnologies
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/5880610763?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps Engineer remote role directly matches candidate's target position and 6+ years of DevOps experience at Fortune 100 companies.
+- URL: https://www.adzuna.com/details/6000585371?utm_medium=api&utm_source=632a28fd
+- Why: Strong match for Kubernetes and automation focus; however, requires Secret clearance which may limit candidate pool depending on background eligibility.
 
-### [8/10] Senior AWS DevOps Engineer - Remote / Telecommute — CYNET SYSTEMS
+### [7/10] Kubernetes Engineer — Ascension Federal Services
 - Location: Remote (US)
-- URL: https://www.adzuna.com/details/6010535815?utm_medium=api&utm_source=632a28fd
-- Why: Strong fit for AWS-focused DevOps role managing hybrid cloud infrastructure with heavy CI/CD and automation requirements matching candidate's expertise.
-
-### [8/10] Senior Cloud Infrastructure Engineer (Florida, Remote) — Gresham
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/6006086606?utm_medium=api&utm_source=632a28fd
-- Why: Senior-level Cloud Infrastructure role emphasizing AWS and managed services fits candidate's 6+ years experience and cloud platform expertise.
-
-### [8/10] Senior Cloud Engineer – Ransomware Protection (Azure)—Remote — DELTASOFT SOLUTIONS LLC
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/5968052579?utm_medium=api&utm_source=632a28fd
-- Why: Azure-focused Senior Cloud Engineer role with security emphasis (ransomware protection) aligns with candidate's Azure skills, IAM, and security certifications.
-
-### [8/10] Senior Cloud Infrastructure Engineer - Remote / Telecommute — CYNET SYSTEMS
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/6010535622?utm_medium=api&utm_source=632a28fd
-- Why: Senior-level Infrastructure Engineer focusing on identity and privileged access management (IAM, runners, agents) aligns with candidate's security and automation expertise.
-
-### [8/10] Senior DevOps Engineer — Stellent IT LLC
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/6005775815?utm_medium=api&utm_source=632a28fd
-- Why: Senior DevOps Engineer role with remote-first option and Austin flexibility matches candidate's target seniority level and location preferences.
-
-### [8/10] Senior Cloud Infrastructure Engineer (REMOTE) — Koniag Government Services
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/6005144475?utm_medium=api&utm_source=632a28fd
-- Why: Senior Cloud Infrastructure Engineer for federal modernization programs aligns with candidate's AWS expertise, security clearance eligibility, and Infrastructure Engineer target role.
-
-### [8/10] Site Reliability Engineer 5, Shopping Tech (Remote - Eligible) — Capital One
-- Location: Remote (US)
-- URL: https://www.adzuna.com/details/6001429894?utm_medium=api&utm_source=632a28fd
-- Why: Senior SRE role at Fortune 100 company directly matches candidate's target SRE position and 6+ years of relevant experience.
-
-### [7/10] Cloud Engineer - AWS & Keycloak — Creative G C
-- Location: Remote (Herndon, VA)
-- URL: https://www.adzuna.com/details/6007612229?utm_medium=api&utm_source=632a28fd
-- Why: AWS Cloud Engineer role with security focus (Keycloak/IAM) aligns with candidate's AWS and security expertise, though contract duration and clearance requirements may differ.
+- URL: https://www.adzuna.com/details/5727641551?utm_medium=api&utm_source=632a28fd
+- Why: Good Kubernetes engineering fit; limited detail provided but remote US location and core skill alignment make it viable.
