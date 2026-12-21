@@ -1,6 +1,6 @@
 # New jobs
 
-Generated: 2026-12-20 16:51 UTC
+Generated: 2026-12-21 20:48 UTC
 
 Total new jobs: 96
 
@@ -78,6 +78,10 @@ Total new jobs: 96
   - Company: cloudflare
   - Location: Remote
 
+- [Systems Reliability Engineer (SRE), Edge](https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821)
+  - Company: cloudflare
+  - Location: Remote
+
 - [Systems Reliability Engineer - Core](https://boards.greenhouse.io/cloudflare/jobs/8324908?gh_jid=8324908)
   - Company: cloudflare
   - Location: Remote
@@ -126,6 +130,10 @@ Total new jobs: 96
   - Company: dropbox
   - Location: Remote
 
+- [Senior AI Platform Engineer, RevTech Engineering](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320)
+  - Company: elastic
+  - Location: Remote
+
 - [Senior Platform Engineer - Developer Productivity](https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060)
   - Company: elastic
   - Location: Remote
@@ -134,19 +142,15 @@ Total new jobs: 96
   - Company: elastic
   - Location: Remote
 
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+  - Company: elastic
+  - Location: Remote
+
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
-  - Company: elastic
-  - Location: Remote
-
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -155,6 +159,10 @@ Total new jobs: 96
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
   - Company: elastic
   - Location: Remote
 
@@ -222,15 +230,11 @@ Total new jobs: 96
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
-  - Company: okta
-  - Location: Remote
-
 - [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8260950)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
   - Company: okta
   - Location: Remote
 
@@ -262,20 +266,21 @@ Total new jobs: 96
   - Company: rubrik
   - Location: Remote
 
-- [Senior Software Engineer - Backend & Cloud Infrastructure](https://www.rubrik.com/company/careers/departments/job.8209928?gh_jid=8209928)
-  - Company: rubrik
-  - Location: Remote
-
 - [AI Platform Engineer](https://job-boards.greenhouse.io/starburst/jobs/5416975008)
   - Company: starburst
   - Location: Remote
 
 ## jobicy
 
-- [Platform Engineer - FedD180/FedD181](https://jobicy.com/jobs/162137-platform-engineer-fedd180-fedd181)
-  - Company: Defense Unicorns
+- [Infrastructure Engineer](https://jobicy.com/jobs/153599-infrastructure-engineer-3)
+  - Company: Bayesian Health
   - Location: USA
   - Level/Team: DevOps & Infrastructure
+
+- [QA Automation Engineer, Oracle ERP](https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp)
+  - Company: Discord
+  - Location: USA
+  - Level/Team: QA & Testing
 
 - [Platform Engineer-Kubernetes Operators](https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators)
   - Company: EDB
@@ -302,14 +307,14 @@ Total new jobs: 96
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Field Service Engineer](https://jobicy.com/jobs/170088-field-service-engineer-2)
-  - Company: OpenAI
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Site Reliability Engineer](https://jobicy.com/jobs/169728-site-reliability-engineer-9)
   - Company: Ping Identity
   - Location: UK
+  - Level/Team: DevOps & Infrastructure
+
+- [Site Reliability Engineer, Sr. Site Reliability Engineer](https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer)
+  - Company: Prove
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Atlassian Administrator 1726](https://jobicy.com/jobs/146254-atlassian-administrator-1726)
@@ -317,22 +322,17 @@ Total new jobs: 96
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
+- [Database Administrator](https://jobicy.com/jobs/170217-database-administrator-2)
+  - Company: SteerBridge
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute)
   - Company: Supabase
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
-- [Platform Engineer, Managed Postgres](https://jobicy.com/jobs/155389-platform-engineer-managed-postgres)
-  - Company: Supabase
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
 - [Site Reliability Engineer](https://jobicy.com/jobs/155391-site-reliability-engineer-4)
-  - Company: Supabase
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Software Engineer - AI Tooling Infrastructure](https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure)
   - Company: Supabase
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
@@ -356,10 +356,6 @@ Total new jobs: 96
 
 - [OpenShift Sales Specialist](https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103)
   - Company: Red Hat
-  - Location: US Only
-
-- [HealthShare Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034)
-  - Company: VetsEZ
   - Location: US Only
 
 ## weworkremotely
@@ -390,6 +386,10 @@ Total new jobs: 96
 
 - [Senior DevOps Engineer, EMEA](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea)
   - Company: Keeper Security
+  - Location: Remote
+
+- [Site Reliability Engineer](https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer)
+  - Company: Red Hat
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1)
