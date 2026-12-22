@@ -318,6 +318,21 @@
   {
     "source_type": "remoteok",
     "company": "CrowdStrike",
+    "title": "Cloud Incident Response Sr. Consultant (Remote)",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+    "external_id": "remoteok::1139356",
+    "description_snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
+    "posted_at": "2026-12-21T04:20:08+00:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "CrowdStrike",
     "title": "Software Engineer III - AI SDLC Engineer (Remote)",
     "location": "US Only",
     "team": "",
@@ -584,6 +599,19 @@
   {
     "source_type": "greenhouse",
     "company": "elastic",
+    "title": "Senior Site Reliability Engineer - Platform Infrastructure (Networking)",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096",
+    "external_id": "greenhouse::8412096",
+    "description_snippet": "",
+    "posted_at": "2026-12-22T12:43:31-05:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "elastic",
     "title": "Site Reliability Engineer - Platform Reliability",
     "location": "",
     "team": "",
@@ -725,6 +753,19 @@
     "description_snippet": "",
     "posted_at": "2026-12-18T12:22:10-05:00",
     "collected_at_utc": "2026-12-21 20:48:31"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "gitlab",
+    "title": "Senior Automation Engineer, IT",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
+    "external_id": "greenhouse::8974523002",
+    "description_snippet": "",
+    "posted_at": "2026-12-22T13:13:00-05:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
   },
   {
     "source_type": "greenhouse",
@@ -943,6 +984,36 @@
     "collected_at_utc": "2026-12-21 20:48:31"
   },
   {
+    "source_type": "jobicy",
+    "company": "Monks",
+    "title": "Senior Site Reliability Engineer",
+    "location": "Costa Rica",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12",
+    "external_id": "jobicy::170404",
+    "description_snippet": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. Please protect your pers",
+    "posted_at": "2026-12-22T08:04:38+00:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "NVIDIA",
+    "title": "Senior Cybersecurity Engineer, Incident Commander",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
+    "external_id": "remoteok::1139354",
+    "description_snippet": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense &amp; Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from",
+    "posted_at": "2026-12-21T03:40:09+00:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
+  },
+  {
     "source_type": "greenhouse",
     "company": "okta",
     "title": "Senior Database Reliability Engineer (DBRE)",
@@ -1071,6 +1142,21 @@
     "description_snippet": "",
     "posted_at": "2026-12-15T16:54:58-05:00",
     "collected_at_utc": "2026-12-21 20:48:31"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "PerfectServe",
+    "title": "Senior Platform Engineer - US Remote",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote",
+    "external_id": "jobicy::156231",
+    "description_snippet": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in 2019. PerfectServe n",
+    "posted_at": "2026-12-22T02:37:30+00:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
   },
   {
     "source_type": "jobicy",
@@ -1241,6 +1327,21 @@
     "description_snippet": "About Supabase Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. About the Role Supabase",
     "posted_at": "2026-12-16T02:56:14+00:00",
     "collected_at_utc": "2026-12-21 20:48:31"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Tailscale",
+    "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+    "location": "Canada,  UK,  USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty",
+    "external_id": "jobicy::170426",
+    "description_snippet": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
+    "posted_at": "2026-12-22T08:07:03+00:00",
+    "collected_at_utc": "2026-12-22 18:45:43"
   },
   {
     "source_type": "weworkremotely",

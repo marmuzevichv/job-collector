@@ -574,5 +574,47 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-21 20:48:31"
+  },
+  "remoteok::1139356": {
+    "company": "CrowdStrike",
+    "title": "Cloud Incident Response Sr. Consultant (Remote)",
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+    "first_seen_utc": "2026-12-22 18:45:43"
+  },
+  "remoteok::1139354": {
+    "company": "NVIDIA",
+    "title": "Senior Cybersecurity Engineer, Incident Commander",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
+    "first_seen_utc": "2026-12-22 18:45:43"
+  },
+  "jobicy::170426": {
+    "company": "Tailscale",
+    "title": "Senior Forward-Deployed Engineer, Digital & AI Sovereignty",
+    "url": "https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty",
+    "first_seen_utc": "2026-12-22 18:45:43"
+  },
+  "jobicy::170404": {
+    "company": "Monks",
+    "title": "Senior Site Reliability Engineer",
+    "url": "https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12",
+    "first_seen_utc": "2026-12-22 18:45:43"
+  },
+  "jobicy::156231": {
+    "company": "PerfectServe",
+    "title": "Senior Platform Engineer - US Remote",
+    "url": "https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote",
+    "first_seen_utc": "2026-12-22 18:45:43"
+  },
+  "greenhouse::8412096": {
+    "company": "elastic",
+    "title": "Senior Site Reliability Engineer - Platform Infrastructure (Networking)",
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096",
+    "first_seen_utc": "2026-12-22 18:45:43"
+  },
+  "greenhouse::8974523002": {
+    "company": "gitlab",
+    "title": "Senior Automation Engineer, IT",
+    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
+    "first_seen_utc": "2026-12-22 18:45:43"
   }
 }

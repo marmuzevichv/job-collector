@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-21 20:48 UTC
+Generated: 2026-12-22 18:46 UTC
 
-Total new jobs: 96
+Total new jobs: 103
 
 ## greenhouse
 
@@ -142,6 +142,10 @@ Total new jobs: 96
   - Company: elastic
   - Location: Remote
 
+- [Senior Site Reliability Engineer - Platform Infrastructure (Networking)](https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096)
+  - Company: elastic
+  - Location: Remote
+
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
@@ -180,6 +184,10 @@ Total new jobs: 96
 
 - [Senior Site Reliability Engineer](https://www.fivetran.com/careers/job?gh_jid=8044038003)
   - Company: fivetran
+  - Location: Remote
+
+- [Senior Automation Engineer, IT](https://job-boards.greenhouse.io/gitlab/jobs/8974523002)
+  - Company: gitlab
   - Location: Remote
 
 - [Senior Backend Engineer, Core DevOps](https://job-boards.greenhouse.io/gitlab/jobs/8689243002)
@@ -307,6 +315,16 @@ Total new jobs: 96
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Site Reliability Engineer](https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12)
+  - Company: Monks
+  - Location: Costa Rica
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Platform Engineer - US Remote](https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote)
+  - Company: PerfectServe
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Site Reliability Engineer](https://jobicy.com/jobs/169728-site-reliability-engineer-9)
   - Company: Ping Identity
   - Location: UK
@@ -337,6 +355,11 @@ Total new jobs: 96
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Forward-Deployed Engineer, Digital & AI Sovereignty](https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty)
+  - Company: Tailscale
+  - Location: Canada,  UK,  USA
+  - Level/Team: DevOps & Infrastructure
+
 ## lever
 
 - [Senior SRE/DevOps Engineer](https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee)
@@ -350,8 +373,16 @@ Total new jobs: 96
   - Company: CDW
   - Location: North America
 
+- [Cloud Incident Response Sr. Consultant (Remote)](https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356)
+  - Company: CrowdStrike
+  - Location: US Only
+
 - [Software Engineer III - AI SDLC Engineer (Remote)](https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276)
   - Company: CrowdStrike
+  - Location: US Only
+
+- [Senior Cybersecurity Engineer, Incident Commander](https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354)
+  - Company: NVIDIA
   - Location: US Only
 
 - [OpenShift Sales Specialist](https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103)
