@@ -1,264 +1,337 @@
 # Top DevOps Jobs — Ranked by AI
 
-Generated: 2026-12-23 18:41 UTC
+Generated: 2026-12-23 18:57 UTC
 Total jobs analyzed: 98
 Candidates sent to AI: 79
 
 ---
 
-### [10/10] Senior Site Reliability Engineer - Kubernetes & AWS — Okta
+### [9/10] Senior SRE/DevOps Engineer — Metabase
+- Location: Global Remote
+- URL: https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee
+- Why: Perfect alignment with SRE/DevOps target role, remote US-eligible, and matches core Kubernetes, AWS, and monitoring expertise.
+
+### [9/10] Senior Site Reliability Engineer - Kubernetes & AWS — Okta
 - Location: Remote
 - URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8255907
-- Why: Perfect match—Senior SRE role with explicit Kubernetes & AWS focus directly matching your CKA certification, 6+ years experience, and target SRE role.
+- Why: Exact match for SRE role with explicit Kubernetes and AWS focus; remote, and aligns with candidate's CKA/AWS SAA certifications.
 
-### [10/10] Senior SRE, Managed Gateways — Kong Inc.
+### [9/10] Senior SRE, Managed Gateways — Kong Inc.
 - Location: USA
 - URL: https://jobicy.com/jobs/155629-senior-sre-managed-gateways
-- Why: Perfect SRE role match at US company; managed gateways require the Kubernetes, infrastructure automation, and monitoring expertise you bring from Fortune 100 experience.
+- Why: Perfect SRE target role at USA company, likely requires Kubernetes/cloud expertise for API gateway infrastructure management.
 
-### [10/10] Systems Reliability Engineer (SRE), Edge — Cloudflare
+### [9/10] Systems Reliability Engineer (SRE), Edge — Cloudflare
 - Location: Remote
 - URL: https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821
-- Why: Senior SRE role at major US tech company (remote), edge infrastructure aligns with your AWS, Kubernetes, monitoring stack and target SRE role.
-
-### [10/10] Sr. Site Reliability Engineer, Kubernetes — Okta
-- Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8359941
-- Why: Perfect match—Senior SRE with explicit Kubernetes focus at Okta (remote); your CKA and 6+ years directly address this role.
-
-### [10/10] Senior Site Reliability Engineer, InfraSec — MongoDB
-- Location: Remote
-- URL: https://www.mongodb.com/careers/job/?gh_jid=8278897
-- Why: Perfect match combining infrastructure and security SRE focus; your DevSecOps skills (Vault, IAM, RBAC, Trivy, Checkov) plus six years DevOps at scale directly align.
-
-### [9/10] Senior Platform Engineer - US Remote — PerfectServe
-- Location: USA
-- URL: https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote
-- Why: Perfect alignment with Platform Engineer target role, US remote, and healthcare IT likely requires robust cloud infrastructure matching your AWS/Azure/Kubernetes expertise.
-
-### [9/10] Senior DevOps Engineer - Storage Platforms — Five9
-- Location: USA
-- URL: https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms
-- Why: Directly matches Senior DevOps Engineer role at US-based cloud contact center company; storage platform work aligns with your infrastructure experience.
-
-### [9/10] DevOps Engineer (Remote Opportunity) — Mind Computing
-- Location: US Only
-- URL: https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382
-- Why: Exact role match (DevOps Engineer) for VA project, 100% US remote, requires scalable infrastructure design aligning with your Fort
-
-une 100 DevOps background.
-
-### [9/10] Cloud DevOps Engineer — AppGate Cybersecurity, Inc.
-- Location: Remote
-- URL: https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer
-- Why: Cloud DevOps Engineer role at US company (remote), Zero Trust security focus matches your security expertise (Vault, IAM, RBAC, Trivy, Checkov).
-
-### [9/10] Senior Platform Engineer — Coder Technologies Inc.
-- Location: Remote
-- URL: https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer
-- Why: Senior Platform Engineer at US company building internal infrastructure; Kubernetes/Docker deployment paths match your containerization and GitOps expertise.
+- Why: Excellent SRE match at top-tier US company with edge infrastructure; aligns with Kubernetes, cloud automation, and reliability expertise.
 
 ### [9/10] Senior Platform Engineer, Replicate — Cloudflare
 - Location: Remote
 - URL: https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944
-- Why: Senior Platform Engineer at Cloudflare (remote), infrastructure platform work matches your Terraform, Kubernetes, and AWS expertise perfectly.
+- Why: Strong Platform Engineer fit at Cloudflare (US company); likely requires deep cloud infrastructure, Kubernetes, and platform automation skills.
 
-### [9/10] Senior AI Platform Engineer, RevTech Engineering — Elastic
+### [9/10] Sr. Site Reliability Engineer, Kubernetes — Okta
 - Location: Remote
-- URL: https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320
-- Why: Platform Engineer role at Elastic (US remote); AI platform infrastructure aligns with your cloud, Kubernetes, monitoring (Prometheus/Grafana/ELK) skills.
-
-### [9/10] Senior Platform Engineer - Developer Productivity — Elastic
-- Location: Remote
-- URL: https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060
-- Why: Senior Platform Engineer at Elastic (US remote) for developer infrastructure; CI/CD, automation, and tooling match your Jenkins, GitHub Actions, and IaC expertise.
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8359941
+- Why: Perfect SRE + Kubernetes match, remote US, aligns directly with CKA certification and 6+ years container/cloud expertise.
 
 ### [9/10] Senior Site Reliability Engineer - Public Cloud — Canonical
 - Location: Remote
 - URL: https://job-boards.greenhouse.io/canonical/jobs/8476430
-- Why: Senior SRE role at Canonical (remote) focused on public cloud; Ubuntu/Linux foundation matches your infrastructure automation and cloud skills.
+- Why: Excellent SRE match at Canonical (open-source leader); public cloud infrastructure focus aligns with AWS/Kubernetes expertise.
 
 ### [9/10] Senior Forward Deployed Infrastructure Engineer — Cloudflare
 - Location: Remote
 - URL: https://boards.greenhouse.io/cloudflare/jobs/8256332?gh_jid=8256332
-- Why: Infrastructure Engineer at Cloudflare (remote); forward-deployed customer-facing work aligns with your enterprise DevOps experience and infrastructure expertise.
+- Why: Excellent infrastructure engineering match at top-tier US company; forward-deployed role requires deep cloud, infrastructure, and system design skills.
 
 ### [9/10] Senior Infrastructure Engineer, Storage Platform — Cloudflare
 - Location: Remote
 - URL: https://boards.greenhouse.io/cloudflare/jobs/7629805?gh_jid=7629805
-- Why: Senior Infrastructure Engineer at Cloudflare (remote) on storage platform; Kubernetes/cloud infrastructure specialization matches your core competencies.
+- Why: Perfect Infrastructure Engineer fit at Cloudflare; storage platform expertise requires Kubernetes, cloud architecture, and infrastructure deep knowledge.
+
+### [9/10] Senior Site Reliability Engineer II, Infrastructure (AI Native) — Life360
+- Location: Canada, USA
+- URL: https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native
+- Why: Excellent SRE match with infrastructure focus; US location eligible, aligns with 6+ years DevOps and infrastructure platform expertise.
+
+### [9/10] Senior Platform Engineer — MongoDB
+- Location: Remote
+- URL: https://www.mongodb.com/careers/job/?gh_jid=8071475
+- Why: Outstanding Platform Engineer fit at major tech company; database infrastructure platform requires Kubernetes, cloud systems, and automation mastery.
 
 ### [9/10] Senior Site Reliability Engineer - Platform Infrastructure (Networking) — Elastic
 - Location: Remote
 - URL: https://jobs.elastic.co/jobs?gh_jid=8412096&gh_jid=8412096
-- Why: Senior SRE at Elastic (US remote) for platform infrastructure; networking, Kubernetes, and observability stack match your Prometheus/Grafana/monitoring skills.
+- Why: Perfect SRE match with networking infrastructure specialization; aligns with Kubernetes, AWS, cloud platform, and infrastructure expertise.
 
-### [9/10] Site Reliability Engineer — Red Hat
-- Location: Remote
-- URL: https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer
-- Why: SRE role at Red Hat (US remote) with infrastructure/incident response focus; Kubernetes and automation expertise align with your OpenShift and container platform background.
-
-### [9/10] DevOps / AgentOps Engineer, GTM Systems — Anthropic
-- Location: Remote
-- URL: https://job-boards.greenhouse.io/anthropic/jobs/5392856008
-- Why: DevOps Engineer role at Anthropic (US remote) for GTM systems; CI/CD pipeline and infrastructure automation match your GitHub Actions, Terraform expertise.
+### [9/10] Site Reliability Engineer, Sr. Site Reliability Engineer — Prove
+- Location: USA
+- URL: https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer
+- Why: Strong SRE role at USA company; mobile-first fintech scale requires cloud infrastructure, reliability systems, and DevOps expertise.
 
 ### [9/10] Senior Site Reliability / Gitops Engineer — Canonical
 - Location: Remote
 - URL: https://job-boards.greenhouse.io/canonical/jobs/5517891
-- Why: Senior SRE with explicit GitOps focus at Canonical (remote); Argo CD, Flux, and infrastructure automation are core to your Kubernetes/IaC expertise.
-
-### [9/10] DevSecOps Engineer, Configuration and Release Management SME — VetsEZ
-- Location: Remote
-- URL: https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity
-- Why: DevSecOps Engineer role (US remote, federal healthcare) matches your FedRAMP, Vault, IAM, Trivy, Checkov security expertise and CI/CD pipeline background.
-
-### [9/10] Site Reliability / Gitops Engineer — Canonical
-- Location: Remote
-- URL: https://job-boards.greenhouse.io/canonical/jobs/1747487
-- Why: SRE with GitOps specialization at Canonical (remote); Argo CD, Flux, and Kubernetes infrastructure directly match your core competencies.
-
-### [9/10] Senior Site Reliability Engineer — Canonical
-- Location: Remote
-- URL: https://job-boards.greenhouse.io/canonical/jobs/3029798
-- Why: Senior SRE at Canonical (remote); infrastructure automation and Linux-based systems align with your Terraform, Ansible, Kubernetes expertise.
-
-### [9/10] Senior Customer Reliability Engineer — Cloudflare
-- Location: Remote
-- URL: https://boards.greenhouse.io/cloudflare/jobs/8018536?gh_jid=8018536
-- Why: Perfect alignment with SRE target role at tier-1 infrastructure company; CRE combines reliability engineering with customer-facing infrastructure expertise matching your 6+ years Fortune 100 DevOps background.
+- Why: Excellent SRE + GitOps match; explicit GitOps focus aligns perfectly with Argo CD, Flux, and IaC expertise.
 
 ### [9/10] Senior Site Reliability Engineer, Infrastructure Security — MongoDB
 - Location: Remote
 - URL: https://www.mongodb.com/careers/job/?gh_jid=7668289
-- Why: Excellent match combining your DevSecOps skills (security, IAM, RBAC) with infrastructure reliability at scale; aligns perfectly with your SRE and security-focused interests.
+- Why: Perfect SRE match combining infrastructure + security; aligns with FedRAMP, Vault, IAM, and 6+ years infrastructure reliability expertise.
 
-### [9/10] Systems Reliability Engineer - Core — Cloudflare
+### [9/10] Site Reliability / Gitops Engineer — Canonical
 - Location: Remote
-- URL: https://boards.greenhouse.io/cloudflare/jobs/8324908?gh_jid=8324908
-- Why: Core infrastructure SRE role at Cloudflare perfectly matches your target DevOps/SRE roles; your Kubernetes, cloud, and IaC expertise with 6+ years at scale is ideal fit.
+- URL: https://job-boards.greenhouse.io/canonical/jobs/1747487
+- Why: Perfect alignment with GitOps (Argo CD, Flux) and SRE focus; remote role matches all core DevOps skills.
 
-### [9/10] Senior Site Reliability Engineer — Fastly
+### [8/10] Senior Platform Engineer — Coder Technologies Inc.
 - Location: Remote
-- URL: https://www.fastly.com/about/jobs/apply?gh_jid=8461754
-- Why: Tier-1 infrastructure company SRE role at senior level; your containerization, cloud, and reliability automation skills directly align with edge/CDN infrastructure challenges.
+- URL: https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer
+- Why: Excellent fit for Platform Engineer target role building internal infrastructure; remote US-based, requires Kubernetes and IaC expertise.
 
-### [9/10] Senior Site Reliability Engineer — Fastly
+### [8/10] Cloud DevOps Engineer — AppGate Cybersecurity, Inc.
 - Location: Remote
-- URL: https://www.fastly.com/about/jobs/apply?gh_jid=8471893
-- Why: Another Fastly SRE position offering remote flexibility and high-scale infrastructure reliability work matching your Kubernetes, AWS, and monitoring expertise.
+- URL: https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer
+- Why: Strong match for Cloud DevOps role at US company; aligns with security focus (Zero Trust), Kubernetes, and AWS skills.
 
-### [9/10] Site Reliability Engineer 3 — MongoDB
-- Location: Remote
-- URL: https://www.mongodb.com/careers/job/?gh_jid=7821316
-- Why: Senior-level SRE at MongoDB matches your 6+ years experience; your Kubernetes, cloud (AWS/Azure), monitoring, and infrastructure automation directly applicable at scale.
+### [8/10] Senior Platform Engineer - US Remote — PerfectServe
+- Location: USA
+- URL: https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote
+- Why: Explicit US Remote designation, Platform Engineer role, healthcare tech scale; matches Kubernetes, AWS, and infrastructure automation needs.
 
-### [9/10] Senior Site Reliability Engineer — Okta
-- Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8469232
-- Why: Senior SRE at identity leader; your infrastructure automation, cloud expertise (AWS, Azure), Kubernetes, and DevSecOps background align perfectly with authentication infrastructure challenges.
-
-### [9/10] Senior Site Reliability Engineer - EPG — Okta
-- Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8268917
-- Why: Senior infrastructure SRE role at Okta; your six years of cloud infrastructure (AWS/Azure), Kubernetes, IaC, and automation expertise directly applicable.
-
-### [9/10] Senior Site Reliability Engineer, Agent Engine — MongoDB
-- Location: Remote
-- URL: https://www.mongodb.com/careers/job/?gh_jid=8366599
-- Why: Senior SRE at MongoDB focusing on agent infrastructure; your Kubernetes, containerization (Docker, Helm), monitoring, and DevOps background strongly aligned.
-
-### [9/10] Senior Site Reliability Engineer — Fivetran
-- Location: Remote
-- URL: https://www.fivetran.com/careers/job?gh_jid=8044038003
-- Why: Senior SRE at data infrastructure company; your AWS, Kubernetes, CI/CD (GitHub Actions, Jenkins), and monitoring expertise directly applicable to data pipeline reliability.
-
-### [9/10] Senior Site Reliability Engineer — Okta
-- Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8184826
-- Why: Senior SRE at identity/security leader; your six years Fortune 100 DevOps experience, Kubernetes, AWS/Azure, and DevSecOps expertise ideal for authentication infrastructure.
-
-### [9/10] Sr Site Reliability Engineer — Okta
-- Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8464073
-- Why: Senior infrastructure SRE at Okta; your cloud expertise (AWS/Azure), Kubernetes, IaC (Terraform, Ansible), and monitoring directly applicable to authentication platform scale.
-
-### [9/10] Senior Site Reliability Engineer (Auth0) — Okta
-- Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8486261
-- Why: Auth0/Okta SRE role combining your infrastructure reliability and security expertise; your Kubernetes, cloud platforms, CI/CD, and DevSecOps skills perfectly suited.
+### [8/10] Senior DevOps Engineer - Storage Platforms — Five9
+- Location: USA
+- URL: https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms
+- Why: Strong DevOps match at US company for cloud contact center platform; aligns with AWS, Kubernetes, and infrastructure platform expertise.
 
 ### [8/10] Infrastructure Engineer — Bayesian Health
 - Location: USA
 - URL: https://jobicy.com/jobs/153599-infrastructure-engineer-3
-- Why: Infrastructure Engineer at rapidly growing US healthcare startup; likely cloud-native work matches your AWS/Kubernetes expertise and DevOps background.
+- Why: Solid Infrastructure Engineer fit at US startup; requires AWS/cloud expertise and matches DevOps/infrastructure target roles.
+
+### [8/10] Senior Platform Engineer - Developer Productivity — Elastic
+- Location: Remote
+- URL: https://jobs.elastic.co/jobs?gh_jid=8412060&gh_jid=8412060
+- Why: Strong Platform Engineer match at US company (Elastic); developer productivity infrastructure likely requires CI/CD, Kubernetes, and automation expertise.
+
+### [8/10] Site Reliability Engineer — Red Hat
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer
+- Why: Strong SRE fit at Red Hat (US company); incident response and infrastructure design align with 6+ years DevOps expertise.
+
+### [8/10] DevOps / AgentOps Engineer, GTM Systems — Anthropic
+- Location: Remote
+- URL: https://job-boards.greenhouse.io/anthropic/jobs/5392856008
+- Why: Good DevOps match at Anthropic (US company); GTM systems infrastructure requires CI/CD, automation, and cloud operations expertise.
+
+### [8/10] DevSecOps Engineer, Configuration and Release Management SME — VetsEZ
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity
+- Why: Excellent DevSecOps fit with federal healthcare focus; aligns with FedRAMP experience, security (Vault, IAM), and configuration management expertise.
 
 ### [8/10] Site Reliability Engineer — Canonical
 - Location: Remote
 - URL: https://job-boards.greenhouse.io/canonical/jobs/4468036
-- Why: SRE role at Canonical (remote) with infrastructure focus; Kubernetes and cloud infrastructure work match your skill set, though mid-level positioning.
+- Why: Strong SRE fit with remote flexibility; aligns with target role and 6+ years experience level.
 
-### [8/10] Senior Database Reliability Engineer — Cloudflare
+### [8/10] Systems Reliability Engineer - Core — Cloudflare
 - Location: Remote
-- URL: https://boards.greenhouse.io/cloudflare/jobs/8158016?gh_jid=8158016
-- Why: Strong fit for specialized reliability role at infrastructure leader; your AWS RDS, monitoring (Prometheus, Datadog), and infrastructure automation experience directly applicable.
+- URL: https://boards.greenhouse.io/cloudflare/jobs/8324908?gh_jid=8324908
+- Why: Core infrastructure role at Cloudflare matches DevOps/SRE target; remote and excellent technical fit with candidate's background.
 
-### [8/10] Customer Reliability Engineer — Cloudflare
+### [8/10] Senior Site Reliability Engineer — Fastly
 - Location: Remote
-- URL: https://boards.greenhouse.io/cloudflare/jobs/8317751?gh_jid=8317751
-- Why: CRE role leverages your deep infrastructure expertise (AWS, Kubernetes, monitoring) with customer-facing reliability focus; matches SRE career trajectory.
+- URL: https://www.fastly.com/about/jobs/apply?gh_jid=8461754
+- Why: Senior SRE at infrastructure company aligns perfectly with experience level and remote requirement.
+
+### [8/10] Senior Site Reliability Engineer — Fastly
+- Location: Remote
+- URL: https://www.fastly.com/about/jobs/apply?gh_jid=8471893
+- Why: Senior SRE role at Fastly matches target role, seniority, and remote preference; infrastructure expertise directly applicable.
 
 ### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
 - Location: Remote
 - URL: https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131
-- Why: Platform reliability role at observability leader; your Kubernetes, monitoring (Prometheus, Grafana, ELK), and infrastructure automation experience highly relevant.
+- Why: Platform reliability at Elastic leverages Kubernetes, monitoring (Elastic stack), and infrastructure skills; remote and strong match.
 
 ### [8/10] Senior Site Reliability Engineer (Hosted Infra) — Elastic
 - Location: Remote
 - URL: https://jobs.elastic.co/jobs?gh_jid=8166580&gh_jid=8166580
-- Why: Hosted infrastructure SRE at observability scale; your containerization, cloud deployment (EKS, AKS), monitoring, and IaC skills directly applicable.
+- Why: Hosted infrastructure focus directly matches Kubernetes, cloud, and IaC expertise; senior level and remote.
 
-### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
+### [8/10] Senior Site Reliability Engineer — Fivetran
 - Location: Remote
-- URL: https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033
-- Why: Platform reliability focus at Elastic matches your Kubernetes, CI/CD, and infrastructure automation strengths; observability domain leverages your monitoring expertise.
+- URL: https://www.fivetran.com/careers/job?gh_jid=8044038003
+- Why: Senior SRE at data infrastructure company; remote, matches seniority, and leverages cloud/Kubernetes/monitoring skills.
 
-### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
+### [8/10] Senior Site Reliability Engineer — Okta
 - Location: Remote
-- URL: https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037
-- Why: Platform reliability SRE role at Elastic; your six years of containerization, cloud infrastructure (AWS/Azure), and GitOps experience directly relevant.
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8469232
+- Why: Senior SRE at Fortune 500 identity/security company; remote and strong fit with AWS/Azure/security expertise.
 
-### [8/10] Senior Database Reliability Engineer (DBRE) — Okta
+### [8/10] Senior Site Reliability Engineer — Okta
 - Location: Remote
-- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=7617976
-- Why: Specialized database reliability role at identity/security-focused company; your AWS RDS, monitoring, and DevSecOps skills align well with infrastructure scale.
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8184826
+- Why: Senior SRE at Okta; remote and aligns with target role, seniority, and cloud/infrastructure expertise.
+
+### [8/10] Senior Site Reliability Engineer - EPG — Okta
+- Location: Remote
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8268917
+- Why: Senior SRE role with remote; Okta's platform engineering aligns with Kubernetes and infrastructure specialization.
+
+### [8/10] Senior Site Reliability Engineer (Auth0) — Okta
+- Location: Remote
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8486261
+- Why: Senior SRE at Auth0 (Okta); remote, identity platform expertise, strong match with cloud and monitoring skills.
+
+### [8/10] Sr Site Reliability Engineer — Okta
+- Location: Remote
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=8464073
+- Why: Senior SRE at Okta; remote opportunity with Fortune 500 scale and cloud/infrastructure focus.
+
+### [8/10] Senior Site Reliability Engineer, Agent Engine — MongoDB
+- Location: Remote
+- URL: https://www.mongodb.com/careers/job/?gh_jid=8366599
+- Why: Senior SRE at MongoDB; remote, database infrastructure focus matches Kubernetes and cloud expertise.
+
+### [8/10] Senior Site Reliability Engineer, InfraSec — MongoDB
+- Location: Remote
+- URL: https://www.mongodb.com/careers/job/?gh_jid=8278897
+- Why: Infrastructure security SRE role at MongoDB; remote and directly aligns with security expertise (Vault, IAM, Checkov).
 
 ### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
 - Location: Remote
 - URL: https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039
-- Why: Platform reliability at observability scale using your Kubernetes, AWS, CI/CD, and monitoring expertise; matches SRE specialization targets.
+- Why: Platform reliability at Elastic; remote, leverages Kubernetes and monitoring stack expertise directly.
 
 ### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
 - Location: Remote
 - URL: https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967
-- Why: Platform reliability role at Elastic leveraging your Kubernetes, cloud infrastructure, CI/CD, and observability (ELK, Prometheus, Grafana) skills.
+- Why: Platform SRE role at Elastic; remote and strong match for infrastructure/Kubernetes skill set.
+
+### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
+- Location: Remote
+- URL: https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033
+- Why: Platform reliability SRE; remote opportunity at Elastic with direct application of DevOps and infrastructure expertise.
 
 ### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
 - Location: Remote
 - URL: https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032
-- Why: Another Elastic platform reliability SRE position matching your containerization, cloud, CI/CD pipelines, and infrastructure monitoring background.
+- Why: Platform SRE at Elastic; remote and aligns with Kubernetes, monitoring, and cloud infrastructure skills.
 
-### [7/10] Senior SRE/DevOps Engineer — Metabase
-- Location: Global Remote
-- URL: https://jobs.lever.co/metabase/1b702919-4d0b-4085-baec-8947f9b7e4ee
-- Why: Combined SRE/DevOps role with global remote flexibility; smaller company scale than Fortune 100 background but solid match for your core infrastructure skillset.
-
-### [6/10] Senior Atlassian Cloud Engineer, Jira Service Management — Dropbox
+### [8/10] Site Reliability Engineer - Platform Reliability — Elastic
 - Location: Remote
-- URL: https://jobs.dropbox.com/listing/8328529?gh_jid=8328529
-- Why: Remote and cloud-focused, but Jira Service Management specialization is narrower than your platform engineering interests and may require deep Atlassian ecosystem knowledge outside your core strengths.
+- URL: https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037
+- Why: Platform reliability SRE at Elastic; remote and excellent fit for Kubernetes, cloud, and infrastructure expertise.
 
-### [5/10] Site Reliability Engineer (DevOps) — Jibble Group
+### [8/10] Site Reliability Engineer 3 — MongoDB
+- Location: Remote
+- URL: https://www.mongodb.com/careers/job/?gh_jid=7821316
+- Why: Mid-to-senior SRE at MongoDB; remote, strong infrastructure/Kubernetes focus matching core DevOps skills.
+
+### [7/10] DevOps Engineer (Remote Opportunity) — Mind Computing
+- Location: US Only
+- URL: https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382
+- Why: Direct DevOps role for VA project, US-only remote, matches core infrastructure and automation skills; FedRAMP experience is valuable.
+
+### [7/10] Customer Reliability Engineer — Cloudflare
+- Location: Remote
+- URL: https://boards.greenhouse.io/cloudflare/jobs/8317751?gh_jid=8317751
+- Why: SRE-adjacent role at top-tier infrastructure company; customer-facing may be less hands-on but still strong technical fit.
+
+### [7/10] Site Reliability Engineer (DevOps) — Jibble Group
 - Location: Remote
 - URL: https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops
-- Why: Remote DevOps/SRE role but company scale and lack of detail suggest smaller organization; less strategic infrastructure complexity than your Fortune 100 background targets.
+- Why: DevOps/SRE hybrid role with remote flexibility; smaller company but clear technical fit with target role.
+
+### [7/10] Senior Database Reliability Engineer (DBRE) — Okta
+- Location: Remote
+- URL: https://www.okta.com/company/careers/job-listing/?gh_jid=7617976
+- Why: Database-focused SRE with remote; matches infrastructure background though more specialized than typical DevOps role.
+
+### [6/10] Senior Site Reliability Engineer — Sezzle
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1
+- Why: Remote SRE role matches technical skills; smaller fintech company but salary range ($5-9.5K/mo) significantly below market for US-based senior role.
+
+### [6/10] Senior Site Reliability Engineer — Sezzle
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer
+- Why: Remote SRE role matches technical qualifications; however, salary range ($7-12K/mo) is below market for US-based senior DevOps engineer.
+
+### [3/10] Senior DevOps Engineer, EMEA — Keeper Security
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea
+- Why: SKIP — EMEA (Europe, Middle East, Africa) region requirement disqualifies this; candidate seeks US remote only.
+
+### [3/10] Senior Data Platform Engineer — Later
+- Location: Canada, USA
+- URL: https://jobicy.com/jobs/170790-senior-data-platform-engineer-3
+- Why: SKIP — Data platform engineering is outside target domain; Canada listing conflicts with US-only preference.
+
+### [3/10] Senior Client Platform Engineer, Endpoint Platform & Automation — Dropbox
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation
+- Why: SKIP — Endpoint/client platform role (FleetDM migration) outside core infrastructure/cloud engineering focus.
+
+### [3/10] Senior Corporate Enterprise Platform Engineer, Windows — Dropbox
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows
+- Why: SKIP — Windows endpoint platform role outside core DevOps/cloud/infrastructure engineering; corporate client platform focus.
+
+### [3/10] Senior AI Platform Engineer, RevTech Engineering — Elastic
+- Location: Remote
+- URL: https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320
+- Why: SKIP — AI platform engineering focus outside core DevOps/SRE/infrastructure domain; different specialization.
+
+### [3/10] Atlassian Administrator 1726 — Softgic
+- Location: Anywhere
+- URL: https://jobicy.com/jobs/146254-atlassian-administrator-1726
+- Why: SKIP — Atlassian administration outside DevOps/SRE/Cloud engineering; tool administration vs. infrastructure focus.
+
+### [3/10] MAAS Data Center Infrastructure Engineer (Toronto area) — Canonical
+- Location: Remote
+- URL: https://job-boards.greenhouse.io/canonical/jobs/6177790
+- Why: SKIP — Toronto area location suggests Canada-based; candidate requires US remote only.
+
+### [3/10] Senior Atlassian Cloud Engineer, Confluence & AI Enablement — Dropbox
+- Location: Remote
+- URL: https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement
+- Why: SKIP — Atlassian Cloud administration outside core DevOps/SRE/infrastructure engineering domain.
+
+### [3/10] Senior Atlassian Cloud Engineer, Jira Service Management — Dropbox
+- Location: Remote
+- URL: https://jobs.dropbox.com/listing/8328530?gh_jid=8328530
+- Why: SKIP — Atlassian administration outside core DevOps/SRE/infrastructure; tool-focused vs. infrastructure platform role.
+
+### [3/10] Senior Atlassian Cloud Engineer, Confluence & AI Enablement — Dropbox
+- Location: Remote
+- URL: https://jobs.dropbox.com/listing/8301489?gh_jid=8301489
+- Why: SKIP — Atlassian Cloud administration role outside core DevOps/SRE/infrastructure engineering domain.
+
+### [3/10] Senior Forward-Deployed Engineer, Digital & AI Sovereignty — Tailscale
+- Location: Canada, UK, USA
+- URL: https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty
+- Why: SKIP — Canada/UK locations listed; candidate requires US remote only despite USA being listed.
+
+### [2/10] IT Systems Engineer, Client Platform Engineer, ChromeOS — Anthropic
+- Location: Remote
+- URL: https://job-boards.greenhouse.io/anthropic/jobs/5456018008
+- Why: SKIP — Endpoint/client platform engineering outside core DevOps/SRE/Cloud domain; not infrastructure-focused.
+
+### [2/10] IT Systems Engineer, Client Platform Engineer, macOS — Anthropic
+- Location: Remote
+- URL: https://job-boards.greenhouse.io/anthropic/jobs/5445625008
+- Why: SKIP — Endpoint/client platform engineering outside core DevOps/SRE/Cloud domain; not infrastructure-focused.
+
+### [2/10] IT Systems Engineer, Mobile Client Platform Engineer — Anthropic
+- Location: Remote
+- URL: https://job-boards.greenhouse.io/anthropic/jobs/5396384008
+- Why: SKIP — Mobile client platform engineering outside core DevOps/SRE/Cloud domain; not infrastructure-focused.
+
+### [2/10] Senior Site Reliability Engineer — Monks
+- Location: Costa Rica
+- URL: https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12
+- Why: SKIP — Costa Rica location outside US requirement; candidate seeks US remote only.
