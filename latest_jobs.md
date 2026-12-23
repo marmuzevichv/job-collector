@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-22 18:46 UTC
+Generated: 2026-12-23 18:40 UTC
 
-Total new jobs: 103
+Total new jobs: 98
 
 ## greenhouse
 
@@ -19,10 +19,6 @@ Total new jobs: 103
   - Location: Remote
 
 - [IT Systems Engineer, Mobile Client Platform Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5396384008)
-  - Company: anthropic
-  - Location: Remote
-
-- [Machine Learning Infrastructure Engineer, Safeguards Research](https://job-boards.greenhouse.io/anthropic/jobs/5364804008)
   - Company: anthropic
   - Location: Remote
 
@@ -94,6 +90,14 @@ Total new jobs: 103
   - Company: dropbox
   - Location: Remote
 
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
+  - Company: dropbox
+  - Location: Remote
+
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
+  - Company: dropbox
+  - Location: Remote
+
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328519?gh_jid=8328519)
   - Company: dropbox
   - Location: Remote
@@ -102,11 +106,7 @@ Total new jobs: 103
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
-  - Company: dropbox
-  - Location: Remote
-
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328520?gh_jid=8328520)
+- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
   - Company: dropbox
   - Location: Remote
 
@@ -114,19 +114,15 @@ Total new jobs: 103
   - Company: dropbox
   - Location: Remote
 
-- [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356939?gh_jid=8356939)
-  - Company: dropbox
-  - Location: Remote
-
 - [Senior Client Platform Engineer, Endpoint Platform & Automation](https://jobs.dropbox.com/listing/8356942?gh_jid=8356942)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093)
+- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280094?gh_jid=8280094)
+- [Senior Corporate Enterprise Platform Engineer, Windows](https://jobs.dropbox.com/listing/8280093?gh_jid=8280093)
   - Company: dropbox
   - Location: Remote
 
@@ -146,11 +142,11 @@ Total new jobs: 103
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -158,15 +154,15 @@ Total new jobs: 103
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
   - Company: elastic
   - Location: Remote
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
   - Company: elastic
   - Location: Remote
 
@@ -198,10 +194,6 @@ Total new jobs: 103
   - Company: gitlab
   - Location: Remote
 
-- [Cloud Operations Engineer](https://www.mongodb.com/careers/job/?gh_jid=8184637)
-  - Company: mongodb
-  - Location: Remote
-
 - [Senior Platform Engineer](https://www.mongodb.com/careers/job/?gh_jid=8071475)
   - Company: mongodb
   - Location: Remote
@@ -231,10 +223,6 @@ Total new jobs: 103
   - Location: Remote
 
 - [Senior Database Reliability Engineer (DBRE)](https://www.okta.com/company/careers/job-listing/?gh_jid=7617976)
-  - Company: okta
-  - Location: Remote
-
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8242984)
   - Company: okta
   - Location: Remote
 
@@ -274,10 +262,6 @@ Total new jobs: 103
   - Company: rubrik
   - Location: Remote
 
-- [AI Platform Engineer](https://job-boards.greenhouse.io/starburst/jobs/5416975008)
-  - Company: starburst
-  - Location: Remote
-
 ## jobicy
 
 - [Infrastructure Engineer](https://jobicy.com/jobs/153599-infrastructure-engineer-3)
@@ -285,34 +269,34 @@ Total new jobs: 103
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Software Engineer, Developer Platform](https://jobicy.com/jobs/170813-senior-software-engineer-developer-platform)
+  - Company: Chainguard
+  - Location: Canada,  USA
+  - Level/Team: DevOps & Infrastructure
+
 - [QA Automation Engineer, Oracle ERP](https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp)
   - Company: Discord
   - Location: USA
   - Level/Team: QA & Testing
-
-- [Platform Engineer-Kubernetes Operators](https://jobicy.com/jobs/163175-platform-engineer-kubernetes-operators)
-  - Company: EDB
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
 
 - [Senior DevOps Engineer - Storage Platforms](https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms)
   - Company: Five9
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Software Engineer - Infrastructure](https://jobicy.com/jobs/169431-senior-software-engineer-infrastructure)
-  - Company: Headway.co
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Site Reliability Engineer (Remote)(Located in the United Kingdom)](https://jobicy.com/jobs/162686-site-reliability-engineer-remotelocated-in-the-united-kingdom)
-  - Company: KnowBe4, Inc.
-  - Location: UK
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior SRE, Managed Gateways](https://jobicy.com/jobs/155629-senior-sre-managed-gateways)
   - Company: Kong Inc.
   - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Data Platform Engineer](https://jobicy.com/jobs/170790-senior-data-platform-engineer-3)
+  - Company: Later
+  - Location: Canada,  USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Site Reliability Engineer II, Infrastructure (AI Native)](https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native)
+  - Company: Life360
+  - Location: Canada,  USA
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Site Reliability Engineer](https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12)
@@ -325,33 +309,18 @@ Total new jobs: 103
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Site Reliability Engineer](https://jobicy.com/jobs/169728-site-reliability-engineer-9)
-  - Company: Ping Identity
-  - Location: UK
-  - Level/Team: DevOps & Infrastructure
-
 - [Site Reliability Engineer, Sr. Site Reliability Engineer](https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer)
   - Company: Prove
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Data Platform Enablement Lead](https://jobicy.com/jobs/170867-data-platform-enablement-lead)
+  - Company: Rush Street Interactive
+  - Location: Canada
+  - Level/Team: DevOps & Infrastructure
+
 - [Atlassian Administrator 1726](https://jobicy.com/jobs/146254-atlassian-administrator-1726)
   - Company: Softgic
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Database Administrator](https://jobicy.com/jobs/170217-database-administrator-2)
-  - Company: SteerBridge
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Platform Engineer - Compute](https://jobicy.com/jobs/162979-platform-engineer-compute)
-  - Company: Supabase
-  - Location: Anywhere
-  - Level/Team: DevOps & Infrastructure
-
-- [Site Reliability Engineer](https://jobicy.com/jobs/155391-site-reliability-engineer-4)
-  - Company: Supabase
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
@@ -381,12 +350,24 @@ Total new jobs: 103
   - Company: CrowdStrike
   - Location: US Only
 
-- [Senior Cybersecurity Engineer, Incident Commander](https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354)
-  - Company: NVIDIA
+- [Sr. Data Scientist II, Applied AI/ML (Remote)](https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400)
+  - Company: CrowdStrike
   - Location: US Only
 
-- [OpenShift Sales Specialist](https://remoteOK.com/remote-jobs/remote-openshift-sales-specialist-red-hat-1139103)
-  - Company: Red Hat
+- [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381)
+  - Company: Mind Computing
+  - Location: US Only
+
+- [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382)
+  - Company: Mind Computing
+  - Location: US Only
+
+- [Pega Developer  (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380)
+  - Company: Mind Computing
+  - Location: US Only
+
+- [Senior Cybersecurity Engineer, Incident Commander](https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354)
+  - Company: NVIDIA
   - Location: US Only
 
 ## weworkremotely
@@ -429,10 +410,6 @@ Total new jobs: 103
 
 - [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer)
   - Company: Sezzle
-  - Location: Remote
-
-- [Senior QA Automation Engineer (Platform)](https://weworkremotely.com/remote-jobs/upgrade-senior-qa-automation-engineer-platform)
-  - Company: Upgrade
   - Location: Remote
 
 - [Senior Data Platform Engineer](https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer)
