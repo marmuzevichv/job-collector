@@ -1,123 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-23 18:50 UTC
-Total jobs (24h window): 510
-
-- [Technical Analyst - Kubernetes DevOps Engineer](https://www.adzuna.com/land/ad/6017378323?se=_uFefDn-8RGwR-gctU1baw&utm_medium=api&utm_source=632a28fd&v=C0CDC3B99EA512783408FB6F63D0E81F84BD6B1C)
-  - Company: SoftPath Technologies LLC | US
-  - Technical Analyst - Kubernetes DevOps Engineer Location-Remote Secret Clearance W2 Candidates Only Position details Kube...
-
-- [Site Reliability Engineer](https://www.adzuna.com/land/ad/6016470783?se=_uFefDn-8RGwR-gctU1baw&utm_medium=api&utm_source=632a28fd&v=2C010DC56DF252791DBFB7D28C15C816E85EA660)
-  - Company: Apolis | Fort Belvoir, Fairfax County
-  - Position: Site Reliability Engineer / DevOps /Platform engineer Location: Remote (within driving distance of Fort Belvoi...
-
-- [DevOps Engineer](https://www.adzuna.com/details/5981202411?utm_medium=api&utm_source=632a28fd)
-  - Company: Knowledge Management, Inc. | Woodbridge, Prince William County
-  - Knowledge Management, Inc. (KMI) has the leadership and experience to deliver innovative technology, logistics and manag...
-
-- [DevOps Engineer, Infrastructure - Remote](https://www.adzuna.com/land/ad/5863092790?se=gLpEfTn-8RGnXsKDd3zf8A&utm_medium=api&utm_source=632a28fd&v=26D1CB6E8F9B25A59C400B362B4C3DE048ABEF8B)
-  - Company: Origami Risk | Hayes Valley, San Francisco
-  - As a DevOps Engineer, Infrastructure you will be responsible for deploying product updates, identifying production issue...
-
-- [Site Reliability Engineer I](https://www.adzuna.com/details/6016540779?utm_medium=api&utm_source=632a28fd)
-  - Company: estaffing Inc | Alaska, US
-  - Job Title: Site Reliability Engineer I Job Type: Contract Location: Remote Job Duration: 1 Year Job Description: Client ...
-
-- [Senior Site Reliability Engineer (AWS GovCloud / Army cARMY)](https://www.adzuna.com/land/ad/6016375139?se=AB8tfjn-8RGnXsKDd3zf8A&utm_medium=api&utm_source=632a28fd&v=D7B63C1A9C6CF9B7C62FA0D838A76432836F1229)
-  - Company: System One | US
-  - Senior Site Reliability Engineer (AWS GovCloud / Army cARMY) Location: Remote, with preference for candidates near Fort ...
-
-- [Cloud Engineer - Facets platform](https://www.adzuna.com/land/ad/6017381039?se=TIH_fzn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=4F6E9491006C59F7D43A938D56A75621EABE08CB)
-  - Company: Javen Technologies, Inc | US
-  - Job Title: Cloud Engineer - Facets platform Location: 100% Remote Duration: 1-year, contract-to-hire Job Description: We...
-
-- [Platform Operations Engineer - Remote US](https://www.adzuna.com/land/ad/6017143490?se=TIH_fzn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=4BA02E07DE89B110EEEB2814D82A25357E8347F9)
-  - Company: Akamai Technologies, Inc. | Sacramento, Sacramento County
-  - Do you relish the prospect of working with the most cutting-edge technology? Would supporting the biggest global network...
-
-- [Kubernetes Platform Admin/Engineer](https://www.adzuna.com/land/ad/6016842897?se=TIH_fzn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=5AC867995ADEF571EB5D0B01D062BE1500619B5C)
-  - Company: M9 Solutions | US
-  - M9 Solutions is dedicated to providing IT services and solutions to the Federal Government by mobilizing the right peopl...
-
-- [Data Platform Operations Engineer](https://www.adzuna.com/details/6016540796?utm_medium=api&utm_source=632a28fd)
-  - Company: E-Solutions INC | US
-  - Data Platform Operations Engineer Remote - USA/CANADA Role Overview We are looking for a Data Platform Operations Engine...
-
-- [Senior Kubernetes Platforms System Engineer (Remote Eligible)](https://www.adzuna.com/details/6016535598?utm_medium=api&utm_source=632a28fd)
-  - Company: Oak Ridge National Laboratory | Oak Ridge, Anderson County
-  - Requisition Id 17120 Annual Salary Range:$$160,000.00 -$$175,000.00 Work-Site Type: Remote ORNL offers a flexible work e...
-
-- [Google Cloud Platform Data Engineer](https://www.adzuna.com/land/ad/6016469847?se=TIH_fzn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=A28303FD69BAAD097F7DE3A90DA131CD95ABC9CB)
-  - Company: ITBMS Inc. | US
-  - Job Title: Google Cloud Platform(GCP) Data Engineer Location: Remote Duration: Full-time Job Responsibilities Design, de...
-
-- [Senior/Lead Software Engineer AI Platform Engineering](https://www.adzuna.com/land/ad/6016376143?se=TIH_fzn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=5B6F8A6279FEE632C5FDB00D1EB1895AC43AF92D)
-  - Company: Vinsari LLC | US
-  - Hi, Hope you are doing well! We have multiple AI Platform Engineering opportunities, with our client. Please review the ...
-
-- [Cloud Infrastructure Security Engineer (Remote)](https://www.adzuna.com/land/ad/6017381085?se=XCMjgjn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=D6239D3E50C6F443770A40889F7B0176EA4B53C2)
-  - Company: Prohires | US
-  - Cloud Infrastructure Specialist, Incident Response (Containment and Validation) Location: Remote A Cloud Infrastructure ...
-
-- [Sr Software Eng - Conversational AI & Google Cloud](https://www.adzuna.com/details/6017196435?utm_medium=api&utm_source=632a28fd)
-  - Company: Sigma Systems, Inc. | Pittsburgh, Allegheny County
-  - Senior Software Engineer – Conversational AI & Google Cloud (Remote) Location: 100% Remote – United States Employment Ty...
-
-- [Cloud Security Engineer, Talent Network (Remote, US Central Time)](https://www.adzuna.com/details/6017114333?utm_medium=api&utm_source=632a28fd)
-  - Company: Near Shore Cyber | Dallas, Texas
-  - About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We place security specialists with ...
-
-- [Cloud Security Engineer, Talent Network (Remote, US Mountain Time)](https://www.adzuna.com/details/6017095073?utm_medium=api&utm_source=632a28fd)
-  - Company: Near Shore Cyber | Denver, Colorado
-  - About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We place security specialists with ...
-
-- [Cloud Security Engineer, Talent Network (Remote, US Eastern Time)](https://www.adzuna.com/details/6016755615?utm_medium=api&utm_source=632a28fd)
-  - Company: Near Shore Cyber | New York City, New York
-  - About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We place security specialists with ...
-
-- [Senior AWS Cloud Engineer - Remote / Telecommute](https://www.adzuna.com/details/6016542571?utm_medium=api&utm_source=632a28fd)
-  - Company: CYNET SYSTEMS | Reston, Fairfax County
-  - Pay Range: $70.75hr - $75.75hr Job Overview: Performs complex analysis, design, development, testing, and debugging of s...
-
-- [Senior AWS Cloud Engineer](https://www.adzuna.com/land/ad/6016474255?se=XCMjgjn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=A46EB5DB1B7FA1E6C94643EE30BA26B548EB3259)
-  - Company: Apex Systems | Blue Hills, Hartford County
-  - Job: 3062959 Job Description: Senior AWS Cloud Engineer Location: Remote Role Overview We are seeking a Senior AWS Cloud...
-
-- [Senior Cloud Engineer - AWS](https://www.adzuna.com/land/ad/6016374225?se=XCMjgjn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=438B054363234285718663620F370708102146E2)
-  - Company: Tharu Technologies | Northlake, DeKalb County
-  - Senior Cloud Engineer - AWS 12 Months Contract Remote Tax Term: W2 Job Description: In this role, you will take ownershi...
-
-- [Senior Cloud & Infrastructure Security Engineer](https://www.adzuna.com/details/6011277651?utm_medium=api&utm_source=632a28fd)
-  - Company: First Due | US
-  - About First Due First Due’s mission is to prevent first responder injury or death by providing fire and EMS agencies wit...
-
-- [Field Claims Investigator](https://www.adzuna.com/land/ad/6017294175?se=4BBVhDn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=FBAD30FC93B659F375EAA513B2090A545239F51A)
-  - Company: Phoenix Loss Control | Niceville, Okaloosa County
-  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $22/...
-
-- [Field Claims Investigator](https://www.adzuna.com/land/ad/6016593681?se=4BBVhDn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=CB87E172CA97AB7AA0B10D31BFD21FD0B779C76A)
-  - Company: Phoenix Loss Control | Brookland, Craighead County
-  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
-
-- [Windows Systems & Infrastructure Engineer](https://www.adzuna.com/details/6016542417?utm_medium=api&utm_source=632a28fd)
-  - Company: Interon IT Solutions | Chantilly, Fairfax County
-  - Hiring: Windows Systems & Infrastructure Engineer Location: Remote United States W2 position,No C2C Job Overview We are ...
-
-- [Field Claims Investigator](https://www.adzuna.com/land/ad/6012496050?se=4BBVhDn-8RGyMagwGNGV9w&utm_medium=api&utm_source=632a28fd&v=835D5EA5460E63AC957F31B5949D7160C753AC5F)
-  - Company: Phoenix Loss Control | Council Bluffs, Pottawattamie County
-  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
-
-- [Devsecops Engineer](https://www.adzuna.com/land/ad/6017381285?se=BDNJhjn-8RGwR-gctU1baw&utm_medium=api&utm_source=632a28fd&v=13BBF60E2E6BBAFE092F3FD711E042FF8E97726E)
-  - Company: Sensiple Inc. | US
-  - DevSecOps Developer REMOTE Summary This role will be supporting an agentic platform on AWS that finds and fixes vulnerab...
-
-- [AI-SRE Operations Engineer](https://www.adzuna.com/details/6016540092?utm_medium=api&utm_source=632a28fd)
-  - Company: VDart Inc | US
-  - AI-SRE Operations Engineer Role type: FTE Location: Remote - USA About the role We are introducing AI agents as an initi...
-
-- [Platform Engineer](https://www.adzuna.com/land/ad/6016474242?se=fGc2iDn-8RGwR-gctU1baw&utm_medium=api&utm_source=632a28fd&v=47DADCD9F81A87F29CCAF6C6BCAF3C746756FFEC)
-  - Company: Charter Global, Inc. | US
-  - Job Title: Platform Software Engineer (Go/Python, AWS & Kubernetes) Location: Remote/WFH Duration: 10 months contract Nu...
+Generated: 2026-12-24 18:29 UTC
+Total jobs (24h window): 538
 
 - [DevOps Engineer - REMOTE - W2 - Must be LOCAL/Relocate to WI](https://www.adzuna.com/land/ad/6018678019?se=wsaanAH_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=D0D286A9AD6AEA01509523416489703155F5C1F3)
   - Company: CCS IT | US
@@ -2042,3 +1926,231 @@ Total jobs (24h window): 510
 - [Kubernetes Engineer](https://www.adzuna.com/details/5727641551?utm_medium=api&utm_source=632a28fd)
   - Company: Ascension Federal Services | Orlando, Orange County
   - Kubernetes Engineer (Remote) Location: Orlando, FL, 32801 Job Description: We are seeking a highly skilled Kubernetes En...
+
+- [DevOps Engineer](https://www.adzuna.com/land/ad/6019927510?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=48E71D26C00FB907BE122DAE2F26584A83656458)
+  - Company: ManpowerGroup | Madison, Dane County
+  - Our client is seeking a DevOps Engineer to join their team. As a DevOps Engineer, you will be part of the Application Se...
+
+- [Devops Engineer](https://www.adzuna.com/land/ad/6019845488?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=667D7CEB6C510D9AB522D74E2C557C5778F6FD74)
+  - Company: Apex Systems | Orlando, Orange County
+  - Job: 3063450 Job Description: DevOps Engineer Location: Orlando, FL (Primarily Remote, Onsite as Needed) Employment Type...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6019742020?utm_medium=api&utm_source=632a28fd)
+  - Company: Respira | US
+  - DevOps Engineer Location: Remote, Latin America Type: Contract to perm The Work Our client has moved to Kubernetes, Terr...
+
+- [DevOps Engineer](https://www.adzuna.com/land/ad/6019603770?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=70F96FC1C1AEFCEF687AA8D254CD46914B86D0B7)
+  - Company: Jobot | Avondale, Hamilton County
+  - Our client is looking to hire a senior level AWS DevOps Engineer! 100% remote This Jobot Job is hosted by: Andrew Nguyen...
+
+- [DevOps Engineer - Contract, Remote](https://www.adzuna.com/details/6019522082?utm_medium=api&utm_source=632a28fd)
+  - Company: Wambi | US
+  - The DevOps Engineer at Wambi will build, automate, and maintain the infrastructure that keeps our web and mobile applica...
+
+- [Senior DevOps Automation Engineer Azure- Remote](https://www.adzuna.com/land/ad/6019273760?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=7E011F4104E66F6EB02BD4CD26FB0FDBFFF7D6C1)
+  - Company: Calance | US
+  - Senior DevOps Automation Engineer Proficiency in Infrastructure-as-Code (IaC) using Terraform and Ansible to deploy clou...
+
+- [W2 Role || Senior DevOps Engineer (Application Security) || Must be a current WI resident](https://www.adzuna.com/land/ad/6018744567?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=0AC3973F47EFF132A8D3970E8A1D43A38F516F2B)
+  - Company: V.L.S. Systems, Inc | US
+  - Position: Senior DevOps Engineer Location: 100% REMOTE – all work must be done within the State of Wisconsin (Must be a ...
+
+- [DevOps Engineer – Azure](https://www.adzuna.com/land/ad/6018677277?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=56B916EB86725B6FE4A5A1CC6D95524F28B5535B)
+  - Company: Purplejack Technologies LLC | US
+  - Job Title: Senior Azure DevOps Engineer Location: Remote (New Haven, CT) Experience: 10 Years Type: C2H Required Skills:...
+
+- [Technical Analyst - Kubernetes DevOps Engineer](https://www.adzuna.com/land/ad/6017378323?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=C0CDC3B99EA512783408FB6F63D0E81F84BD6B1C)
+  - Company: SoftPath Technologies LLC | US
+  - Technical Analyst - Kubernetes DevOps Engineer Location-Remote Secret Clearance W2 Candidates Only Position details Kube...
+
+- [Site Reliability Engineer](https://www.adzuna.com/land/ad/6016470783?se=ePTv3cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=2C010DC56DF252791DBFB7D28C15C816E85EA660)
+  - Company: Apolis | Fort Belvoir, Fairfax County
+  - Position: Site Reliability Engineer / DevOps /Platform engineer Location: Remote (within driving distance of Fort Belvoi...
+
+- [DevOps Engineer (Remote)](https://www.adzuna.com/details/6009425594?utm_medium=api&utm_source=632a28fd)
+  - Company: Smartsuite | Overland Park, Johnson County
+  - About The Role You'll own the reliability, security and scalability of SmartSuite's cloud infrastructure. This is a hand...
+
+- [Site Reliability Engineer I (GovCloud)](https://www.adzuna.com/details/6019717370?utm_medium=api&utm_source=632a28fd)
+  - Company: Roninfotech Services | US
+  - Site Reliability Engineer I (GovCloud) Work arrangement: 100% remote; U.S.-based Employment type: 12-month contract, 40 ...
+
+- [Senior Site Reliability Engineer (AWS GovCloud / Army cARMY)](https://www.adzuna.com/details/6019535614?utm_medium=api&utm_source=632a28fd)
+  - Company: System One | Fort Belvoir, Fairfax County
+  - Senior Site Reliability Engineer (AWS GovCloud / Army cARMY) Location: Remote, with preference for candidates near Fort ...
+
+- [Senior Site Reliability Engineer (AWS GovCloud / Army cARMY)](https://www.adzuna.com/land/ad/6016375139?se=7HB738f_8RGVte3SUtlshw&utm_medium=api&utm_source=632a28fd&v=D7B63C1A9C6CF9B7C62FA0D838A76432836F1229)
+  - Company: System One | US
+  - Senior Site Reliability Engineer (AWS GovCloud / Army cARMY) Location: Remote, with preference for candidates near Fort ...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020014392?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Tarrytown, Travis County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/land/ad/6020011866?se=Blpi4cf_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=48AB7692D31DA4BB79C80E690420DDAAB8B7603D)
+  - Company: Cognizant | Concord, Merrimack County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Senior AWS HPC Platform Support Engineer](https://www.adzuna.com/land/ad/6019544874?se=Blpi4cf_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=121BCABB898B4C5DCF3D0FF2837084E7F9930757)
+  - Company: Stefanini Group | Financial District, San Francisco
+  - Details: Stefanini Group is hiring! Stefanini is looking for Senior AWS HPC Platform Support Engineer -Remote For quick ...
+
+- [Azure Data Platforms Engineer](https://www.adzuna.com/details/6019316497?utm_medium=api&utm_source=632a28fd)
+  - Company: Apptad Inc | US
+  - Title :Azure Data Platforms Engineer Location :US (Remote) Required technical and professional expertise Exposure to Azu...
+
+- [Lead Engineer Industrial IoT & Edge Platform (L3 Support  Engineering)](https://www.adzuna.com/land/ad/6018671781?se=Blpi4cf_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=389497CABB3D556DAC3BDBAB76BAA837EB0051BC)
+  - Company: Reveille Technologies | US
+  - Lead Engineer – Industrial IoT & Edge Platform (L3 Support  Engineering) Position - - Remote ( Canada / Plano , TX , Nor...
+
+- [Platform Engineer (DevOps / CI/CD / Automation / Observability) (SS27)](https://www.adzuna.com/details/6018463932?utm_medium=api&utm_source=632a28fd)
+  - Company: Vaco LLC | Addison, Dallas
+  - Platform Engineer (DevOps / CI/CD / Automation / Observability) DETAILS Location: Remote Position Type: 16M Contract Hou...
+
+- [Kubernetes Platform Admin/Engineer](https://www.adzuna.com/land/ad/6016842897?se=Blpi4cf_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=5AC867995ADEF571EB5D0B01D062BE1500619B5C)
+  - Company: M9 Solutions | US
+  - M9 Solutions is dedicated to providing IT services and solutions to the Federal Government by mobilizing the right peopl...
+
+- [Data Platform Operations Engineer](https://www.adzuna.com/details/6016540796?utm_medium=api&utm_source=632a28fd)
+  - Company: E-Solutions INC | US
+  - Data Platform Operations Engineer Remote - USA/CANADA Role Overview We are looking for a Data Platform Operations Engine...
+
+- [Senior Kubernetes Platforms System Engineer (Remote Eligible)](https://www.adzuna.com/details/6016535598?utm_medium=api&utm_source=632a28fd)
+  - Company: Oak Ridge National Laboratory | Oak Ridge, Anderson County
+  - Requisition Id 17120 Annual Salary Range:$$160,000.00 -$$175,000.00 Work-Site Type: Remote ORNL offers a flexible work e...
+
+- [Google Cloud Platform Data Engineer](https://www.adzuna.com/land/ad/6016469847?se=Blpi4cf_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=A28303FD69BAAD097F7DE3A90DA131CD95ABC9CB)
+  - Company: ITBMS Inc. | US
+  - Job Title: Google Cloud Platform(GCP) Data Engineer Location: Remote Duration: Full-time Job Responsibilities Design, de...
+
+- [Senior/Lead Software Engineer AI Platform Engineering](https://www.adzuna.com/land/ad/6016376143?se=Blpi4cf_8RG2b-p5ZLn6Ew&utm_medium=api&utm_source=632a28fd&v=5B6F8A6279FEE632C5FDB00D1EB1895AC43AF92D)
+  - Company: Vinsari LLC | US
+  - Hi, Hope you are doing well! We have multiple AI Platform Engineering opportunities, with our client. Please review the ...
+
+- [Cloud Security Engineer (Remote, US Central Time)](https://www.adzuna.com/land/ad/6020062467?se=0Mk648f_8RGVte3SUtlshw&utm_medium=api&utm_source=632a28fd&v=A09EB256D20D1DB86A3158E5EBCCCAE6E7B031BB)
+  - Company: Near Shore Cyber | Dallas, Texas
+  - Job Description Job Description About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We ...
+
+- [Cloud Engineer](https://www.adzuna.com/details/6019921923?utm_medium=api&utm_source=632a28fd)
+  - Company: Abidi Solutions | Alexandria, Alexandria City
+  - This is a remote position. Title: Cloud Engineer Location: 100% Remote – EST Hours Required Duration: 7 Months Job Descr...
+
+- [Cloud Engineer](https://www.adzuna.com/details/6019864669?utm_medium=api&utm_source=632a28fd)
+  - Company: Certilytics | US
+  - Cloud Engineer This is a fully remote, full-time position. Candidates must be based in the continental United States. Ce...
+
+- [Cloud-Native Test Automation Engineer](https://www.adzuna.com/details/6019523439?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Caldwell, Canyon County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Cloud Engineer](https://www.adzuna.com/details/6019329465?utm_medium=api&utm_source=632a28fd)
+  - Company: Bering Straits Native Corporation | Anchorage, Alaska
+  - About this position Cloud Engineer , Remote, Arcticom, LLC The Essential Duties and Responsibilities are intended to pre...
+
+- [Pega QA Automation Engineer – AI](https://www.adzuna.com/details/6019318589?utm_medium=api&utm_source=632a28fd)
+  - Company: Gandiva Insights | Menlo Park, Middlesex County
+  - Hiring: Pega QA Automation Engineer AI | Pega Cloud | Migration Remote We are looking for an experienced Pega QA Automat...
+
+- [Cloud Engineer](https://www.adzuna.com/details/6018953288?utm_medium=api&utm_source=632a28fd)
+  - Company: Abidi Solutions | US
+  - This is a remote position. Title: Cloud Engineer Location: 100% Remote – EST Hours Required Duration: 7 Months Job Descr...
+
+- [Splunk Cloud Administrator](https://www.adzuna.com/land/ad/6018772219?se=0Mk648f_8RGVte3SUtlshw&utm_medium=api&utm_source=632a28fd&v=58EBD8706231722FEBA00FB0935BAAA20F139F66)
+  - Company: DCM Infotech Limited | US
+  - Job Title: Splunk Cloud Administrator / Engineer Location: Remote Duration:12 Months Contract Job Description: We are se...
+
+- [Senior Cloud Security Engineer (Wiz)](https://www.adzuna.com/details/6018735553?utm_medium=api&utm_source=632a28fd)
+  - Company: SERVISS LLC | Arlington, Arlington County
+  - Senior Cloud Security Engineer (Wiz) Location: Remote / Hybrid Employment Type: Full-Time Hiring Status: Contingent upon...
+
+- [Cloud Infrastructure Security Engineer (Remote)](https://www.adzuna.com/land/ad/6017381085?se=0Mk648f_8RGVte3SUtlshw&utm_medium=api&utm_source=632a28fd&v=D6239D3E50C6F443770A40889F7B0176EA4B53C2)
+  - Company: Prohires | US
+  - Cloud Infrastructure Specialist, Incident Response (Containment and Validation) Location: Remote A Cloud Infrastructure ...
+
+- [Sr Software Eng - Conversational AI & Google Cloud](https://www.adzuna.com/details/6017196435?utm_medium=api&utm_source=632a28fd)
+  - Company: Sigma Systems, Inc. | Pittsburgh, Allegheny County
+  - Senior Software Engineer – Conversational AI & Google Cloud (Remote) Location: 100% Remote – United States Employment Ty...
+
+- [Cloud Security Engineer (Remote, US Central Time)](https://www.adzuna.com/details/6017114333?utm_medium=api&utm_source=632a28fd)
+  - Company: Near Shore Cyber | Dallas, Texas
+  - About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We place security specialists with ...
+
+- [Cloud Security Engineer (Remote, US Mountain Time)](https://www.adzuna.com/details/6017095073?utm_medium=api&utm_source=632a28fd)
+  - Company: Near Shore Cyber | Denver, Colorado
+  - About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We place security specialists with ...
+
+- [Cloud Security Engineer, Talent Network (Remote, US Eastern Time)](https://www.adzuna.com/details/6016755615?utm_medium=api&utm_source=632a28fd)
+  - Company: Near Shore Cyber | New York City, New York
+  - About Nearshore Cyber Nearshore Cyber is a cybersecurity staffing and services firm. We place security specialists with ...
+
+- [Senior AWS Cloud Engineer - Remote / Telecommute](https://www.adzuna.com/details/6016542571?utm_medium=api&utm_source=632a28fd)
+  - Company: CYNET SYSTEMS | Reston, Fairfax County
+  - Pay Range: $70.75hr - $75.75hr Job Overview: Performs complex analysis, design, development, testing, and debugging of s...
+
+- [Senior AWS Cloud Engineer](https://www.adzuna.com/land/ad/6016474255?se=0Mk648f_8RGVte3SUtlshw&utm_medium=api&utm_source=632a28fd&v=A46EB5DB1B7FA1E6C94643EE30BA26B548EB3259)
+  - Company: Apex Systems | Blue Hills, Hartford County
+  - Job: 3062959 Job Description: Senior AWS Cloud Engineer Location: Remote Role Overview We are seeking a Senior AWS Cloud...
+
+- [Senior Cloud Engineer - AWS](https://www.adzuna.com/land/ad/6016374225?se=0Mk648f_8RGVte3SUtlshw&utm_medium=api&utm_source=632a28fd&v=438B054363234285718663620F370708102146E2)
+  - Company: Tharu Technologies | Northlake, DeKalb County
+  - Senior Cloud Engineer - AWS 12 Months Contract Remote Tax Term: W2 Job Description: In this role, you will take ownershi...
+
+- [Senior Cloud & Infrastructure Security Engineer](https://www.adzuna.com/details/6011277651?utm_medium=api&utm_source=632a28fd)
+  - Company: First Due | US
+  - About First Due First Due’s mission is to prevent first responder injury or death by providing fire and EMS agencies wit...
+
+- [Cloud Support Engineer (USA - Remote)](https://www.adzuna.com/details/5971756711?utm_medium=api&utm_source=632a28fd)
+  - Company: Gurobi Optimization | US
+  - At Gurobi Optimization, we're on a mission! A mission that focuses on mathematical optimization. We empower our customer...
+
+- [Sr Linux Systems Administrator / Infrastructure Engineer](https://www.adzuna.com/land/ad/6020139565?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=0DE62766434F6CECA386291086E708C97CC369C8)
+  - Company: I-Link Solutions | US
+  - Sr Linux Systems Administrator / Infrastructure Engineer Location: Remote Work hours: PST time This is a 6-month full-ti...
+
+- [Senior Infrastructure Automation Engineer](https://www.adzuna.com/land/ad/6020064534?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=EBF24CFD1D247FE9AA5F5E4117DC332943C75D38)
+  - Company: System One | Washington, Washington, D.C.
+  - Job Description Job Description Senior Infrastructure Automation Engineer Remote 12 month contract Federal End Customer ...
+
+- [Senior Software Engineer, Infrastructure - Remote - US](https://www.adzuna.com/details/6019953869?utm_medium=api&utm_source=632a28fd)
+  - Company: Venturatalents | San Francisco, California
+  - About the Role: Hiring a Senior Software Engineer, Infrastructure for a fast-growing US AI-powered analytics platform. T...
+
+- [Permanent Role :: Senior Infrastructure Engineer :: Remote](https://www.adzuna.com/details/6019316648?utm_medium=api&utm_source=632a28fd)
+  - Company: Stellent IT LLC | US
+  - Job title: Senior Infrastructure Engineer Location: Remote - Based in the United States Contract: Permanent Responsibili...
+
+- [Network & Infrastructure Lead (Travel Required) Only W2](https://www.adzuna.com/land/ad/6018779677?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=9E04CD339D6448C8327C9A6AC8685E85C53C23A7)
+  - Company: Nasscomm, Inc. | US
+  - Role: Network & Infrastructure Engineering Lead Location: Remote  Travel per client needs with T&E paid. Duration: 15 Mo...
+
+- [Permanent Role :: Senior Infrastructure Engineer :: Remote](https://www.adzuna.com/land/ad/6018772203?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=78A6DAEA6B4AD49AED4C630A248DE29EC07DF801)
+  - Company: Stellent IT LLC | US
+  - Job title: Senior Infrastructure Engineer Location: Remote - Based in the United States Contract: Permanent Responsibili...
+
+- [Senior IBM Mainframe Hardware & Infrastructure Engineer (z16/z17)](https://www.adzuna.com/land/ad/6018671358?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=41273C0046EDC73CC2BE5097B2B08ECC520B5AE4)
+  - Company: Maintec Technologies Inc | US
+  - Senior IBM Mainframe Hardware & Infrastructure Engineer (z16/z17) Remote Long Term Specifically, this is Mainframe Engin...
+
+- [Windows Systems & Infrastructure Engineer](https://www.adzuna.com/details/6016542417?utm_medium=api&utm_source=632a28fd)
+  - Company: Interon IT Solutions | Chantilly, Fairfax County
+  - Hiring: Windows Systems & Infrastructure Engineer Location: Remote United States W2 position,No C2C Job Overview We are ...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6014865524?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=78A3CFA9D7EF4CCAE3C94CAF35BC7BC5E7333809)
+  - Company: Phoenix Loss Control | Elkhorn, Douglas County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6011808125?se=fgwq5cf_8RGPf9nAr6_ACw&utm_medium=api&utm_source=632a28fd&v=273398338C16A972742C83DCB6A9DB81BB4AC388)
+  - Company: Phoenix Loss Control | Flat Rock, Wayne County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Devsecops Engineer](https://www.adzuna.com/land/ad/6017381285?se=5JfN5sf_8RG9T98GgRMdPQ&utm_medium=api&utm_source=632a28fd&v=13BBF60E2E6BBAFE092F3FD711E042FF8E97726E)
+  - Company: Sensiple Inc. | US
+  - DevSecOps Developer REMOTE Summary This role will be supporting an agentic platform on AWS that finds and fixes vulnerab...
+
+- [AI-SRE Operations Engineer](https://www.adzuna.com/details/6016540092?utm_medium=api&utm_source=632a28fd)
+  - Company: VDart Inc | US
+  - AI-SRE Operations Engineer Role type: FTE Location: Remote - USA About the role We are introducing AI agents as an initi...
+
+- [Platform Engineer](https://www.adzuna.com/land/ad/6016474242?se=6Bqa6Mf_8RGCC-sM9ZKe7w&utm_medium=api&utm_source=632a28fd&v=47DADCD9F81A87F29CCAF6C6BCAF3C746756FFEC)
+  - Company: Charter Global, Inc. | US
+  - Job Title: Platform Software Engineer (Go/Python, AWS & Kubernetes) Location: Remote/WFH Duration: 10 months contract Nu...
