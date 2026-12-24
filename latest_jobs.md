@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-23 18:40 UTC
+Generated: 2026-12-24 18:19 UTC
 
-Total new jobs: 98
+Total new jobs: 104
 
 ## greenhouse
 
@@ -264,10 +264,25 @@ Total new jobs: 98
 
 ## jobicy
 
+- [Sr. Lead of Platform Engineering – Data Intelligence Platform](https://jobicy.com/jobs/171003-sr-lead-of-platform-engineering-data-intelligence-platform)
+  - Company: Actian
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Data Center Commissioning Engineer](https://jobicy.com/jobs/171127-senior-data-center-commissioning-engineer)
+  - Company: Armada
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Infrastructure Engineer](https://jobicy.com/jobs/153599-infrastructure-engineer-3)
   - Company: Bayesian Health
   - Location: USA
   - Level/Team: DevOps & Infrastructure
+
+- [Data Platform Engineer, Digital Operations](https://jobicy.com/jobs/170991-data-platform-engineer-digital-operations)
+  - Company: BETA Technologies
+  - Location: USA
+  - Level/Team: Software Engineering
 
 - [Senior Software Engineer, Developer Platform](https://jobicy.com/jobs/170813-senior-software-engineer-developer-platform)
   - Company: Chainguard
@@ -342,10 +357,6 @@ Total new jobs: 98
   - Company: CDW
   - Location: North America
 
-- [Cloud Incident Response Sr. Consultant (Remote)](https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356)
-  - Company: CrowdStrike
-  - Location: US Only
-
 - [Software Engineer III - AI SDLC Engineer (Remote)](https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276)
   - Company: CrowdStrike
   - Location: US Only
@@ -366,8 +377,20 @@ Total new jobs: 98
   - Company: Mind Computing
   - Location: US Only
 
+- [Senior Contract Lifecycle Management Administrator](https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455)
+  - Company: NVIDIA
+  - Location: US Only
+
 - [Senior Cybersecurity Engineer, Incident Commander](https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354)
   - Company: NVIDIA
+  - Location: US Only
+
+- [System Software Integration and CI Engineer](https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457)
+  - Company: NVIDIA
+  - Location: US Only
+
+- [Monitoring Engineer](https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430)
+  - Company: Unisys
   - Location: US Only
 
 ## weworkremotely
@@ -398,6 +421,10 @@ Total new jobs: 98
 
 - [Senior DevOps Engineer, EMEA](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea)
   - Company: Keeper Security
+  - Location: Remote
+
+- [Senior Production Engineer, Object Store - DGX Cloud](https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud)
+  - Company: NVIDIA
   - Location: Remote
 
 - [Site Reliability Engineer](https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer)

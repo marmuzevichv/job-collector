@@ -1,5 +1,20 @@
 [
   {
+    "source_type": "jobicy",
+    "company": "Actian",
+    "title": "Sr. Lead of Platform Engineering – Data Intelligence Platform",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/171003-sr-lead-of-platform-engineering-data-intelligence-platform",
+    "external_id": "jobicy::171003",
+    "description_snippet": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterpr",
+    "posted_at": "2026-12-24T01:56:56+00:00",
+    "collected_at_utc": "2026-12-24 18:18:37"
+  },
+  {
     "source_type": "greenhouse",
     "company": "anthropic",
     "title": "DevOps / AgentOps Engineer, GTM Systems",
@@ -66,6 +81,21 @@
   },
   {
     "source_type": "jobicy",
+    "company": "Armada",
+    "title": "Senior Data Center Commissioning Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/171127-senior-data-center-commissioning-engineer",
+    "external_id": "jobicy::171127",
+    "description_snippet": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
+    "posted_at": "2026-12-24T10:10:43+00:00",
+    "collected_at_utc": "2026-12-24 18:18:37"
+  },
+  {
+    "source_type": "jobicy",
     "company": "Bayesian Health",
     "title": "Infrastructure Engineer",
     "location": "USA",
@@ -78,6 +108,21 @@
     "description_snippet": "In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. You will build and maintain the infrastructure for the Bayesian platform and develop CI/CD to enable other team members such a",
     "posted_at": "2026-12-21T01:07:13+00:00",
     "collected_at_utc": "2026-12-23 18:39:54"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "BETA Technologies",
+    "title": "Data Platform Engineer, Digital Operations",
+    "location": "USA",
+    "team": "Software Engineering",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/170991-data-platform-engineer-digital-operations",
+    "external_id": "jobicy::170991",
+    "description_snippet": "At BETA Technologies, we apply our intellectual curiosity, passion for aviation, and commitment to sustainability toward a shared mission of revolutionizing electric aviation. Regardless of the position one holds, each team member brings their talent and desire to positively impact the environment a",
+    "posted_at": "2026-12-24T00:51:03+00:00",
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "greenhouse",
@@ -316,21 +361,6 @@
     "description_snippet": "Headquarters: United States As a Senior Platform Engineer at Coder, you will own the infrastructure Coder's own engineers build on every day. Our internal environments run the same deployment path we publish for customers, so when something does not hold up at our scale, we find it before a customer",
     "posted_at": "Fri, 27 Nov 2026 18:40:41 +0000",
     "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "remoteok",
-    "company": "CrowdStrike",
-    "title": "Cloud Incident Response Sr. Consultant (Remote)",
-    "location": "US Only",
-    "team": "",
-    "categories": [
-      "devops"
-    ],
-    "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
-    "external_id": "remoteok::1139356",
-    "description_snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
-    "posted_at": "2026-12-21T04:20:08+00:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
   },
   {
     "source_type": "remoteok",
@@ -609,7 +639,7 @@
     "external_id": "greenhouse::8412096",
     "description_snippet": "",
     "posted_at": "2026-12-22T12:43:31-05:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "greenhouse",
@@ -767,7 +797,7 @@
     "external_id": "greenhouse::8974523002",
     "description_snippet": "",
     "posted_at": "2026-12-22T13:13:00-05:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "greenhouse",
@@ -1030,7 +1060,22 @@
     "external_id": "jobicy::170404",
     "description_snippet": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. Please protect your pers",
     "posted_at": "2026-12-22T08:04:38+00:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
+    "collected_at_utc": "2026-12-24 18:18:37"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "NVIDIA",
+    "title": "Senior Contract Lifecycle Management Administrator",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+    "external_id": "remoteok::1139455",
+    "description_snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. A",
+    "posted_at": "2026-12-23T05:20:22+00:00",
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "remoteok",
@@ -1045,7 +1090,35 @@
     "external_id": "remoteok::1139354",
     "description_snippet": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense &amp; Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from",
     "posted_at": "2026-12-21T03:40:09+00:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
+    "collected_at_utc": "2026-12-24 18:18:37"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "NVIDIA",
+    "title": "Senior Production Engineer, Object Store - DGX Cloud",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud",
+    "description_snippet": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define th",
+    "posted_at": "Thu, 24 Dec 2026 17:20:21 +0000",
+    "collected_at_utc": "2026-12-24 18:18:37"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "NVIDIA",
+    "title": "System Software Integration and CI Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+    "external_id": "remoteok::1139457",
+    "description_snippet": "NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great technologyâand remarkable people. Currently, weâre harnessing the boundless possibilities ",
+    "posted_at": "2026-12-23T06:00:22+00:00",
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "greenhouse",
@@ -1177,7 +1250,7 @@
     "external_id": "jobicy::156231",
     "description_snippet": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in 2019. PerfectServe n",
     "posted_at": "2026-12-22T02:37:30+00:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "jobicy",
@@ -1289,7 +1362,22 @@
     "external_id": "jobicy::170426",
     "description_snippet": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
     "posted_at": "2026-12-22T08:07:03+00:00",
-    "collected_at_utc": "2026-12-22 18:45:43"
+    "collected_at_utc": "2026-12-24 18:18:37"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Unisys",
+    "title": "Monitoring Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430",
+    "external_id": "remoteok::1139430",
+    "description_snippet": "What success looks like in this role: Job Summary: We are seeking a motivated Monitoring Engineer with 3 years plus of experience, including 2 years plus administering Nagios XI, to join our team. The ideal candidate works independently with minimal guidance, takes initiative to expand and improve m",
+    "posted_at": "2026-12-22T21:00:21+00:00",
+    "collected_at_utc": "2026-12-24 18:18:37"
   },
   {
     "source_type": "weworkremotely",
