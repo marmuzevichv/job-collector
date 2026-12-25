@@ -12,7 +12,7 @@
     "external_id": "jobicy::171003",
     "description_snippet": "About Actian Actian is the company behind the Data Intelligence Platform — an enterprise solution that helps organisations discover, govern, and trust their data at scale. Our platform connects metadata, data lineage, data quality, and business context into a single knowledge graph, enabling enterpr",
     "posted_at": "2026-12-24T01:56:56+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -24,8 +24,8 @@
     "url": "https://job-boards.greenhouse.io/anthropic/jobs/5392856008",
     "external_id": "greenhouse::5392856008",
     "description_snippet": "",
-    "posted_at": "2026-12-10T15:06:58-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "posted_at": "2026-12-23T18:20:40-05:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -38,7 +38,7 @@
     "external_id": "greenhouse::5456018008",
     "description_snippet": "",
     "posted_at": "2026-12-10T15:06:58-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -51,7 +51,7 @@
     "external_id": "greenhouse::5445625008",
     "description_snippet": "",
     "posted_at": "2026-12-10T15:06:58-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -64,7 +64,7 @@
     "external_id": "greenhouse::5396384008",
     "description_snippet": "",
     "posted_at": "2026-12-10T15:06:58-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -77,37 +77,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/appgate-cybersecurity-inc-cloud-devops-engineer",
     "description_snippet": "Headquarters: United States About AppGate AppGate secures and protects an organization's most valuable assets with its high performance Zero Trust Network Access (ZTNA) solution. AppGate is the only direct-routed ZTNA solution built for peak performance, superior protection and seamless interoperabi",
     "posted_at": "Tue, 08 Dec 2026 23:00:22 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "Armada",
-    "title": "Senior Data Center Commissioning Engineer",
-    "location": "USA",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/171127-senior-data-center-commissioning-engineer",
-    "external_id": "jobicy::171127",
-    "description_snippet": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdi",
-    "posted_at": "2026-12-24T10:10:43+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "Bayesian Health",
-    "title": "Infrastructure Engineer",
-    "location": "USA",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/153599-infrastructure-engineer-3",
-    "external_id": "jobicy::153599",
-    "description_snippet": "In Brief We’re a rapidly growing startup on a mission to make healthcare proactive by empowering physicians, nurses, and care team members with real-time data to save lives. You will build and maintain the infrastructure for the Bayesian platform and develop CI/CD to enable other team members such a",
-    "posted_at": "2026-12-21T01:07:13+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -122,7 +92,7 @@
     "external_id": "jobicy::170991",
     "description_snippet": "At BETA Technologies, we apply our intellectual curiosity, passion for aviation, and commitment to sustainability toward a shared mission of revolutionizing electric aviation. Regardless of the position one holds, each team member brings their talent and desire to positively impact the environment a",
     "posted_at": "2026-12-24T00:51:03+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -135,7 +105,7 @@
     "external_id": "greenhouse::7334725",
     "description_snippet": "",
     "posted_at": "2026-08-05T18:23:33-04:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -148,7 +118,7 @@
     "external_id": "greenhouse::6177790",
     "description_snippet": "",
     "posted_at": "2026-08-05T18:23:33-04:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -161,7 +131,7 @@
     "external_id": "greenhouse::5517891",
     "description_snippet": "",
     "posted_at": "2026-11-26T10:33:57-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -174,7 +144,7 @@
     "external_id": "greenhouse::3029798",
     "description_snippet": "",
     "posted_at": "2026-08-05T18:23:33-04:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -187,7 +157,7 @@
     "external_id": "greenhouse::8476430",
     "description_snippet": "",
     "posted_at": "2026-12-11T09:39:36-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -200,7 +170,7 @@
     "external_id": "greenhouse::1747487",
     "description_snippet": "",
     "posted_at": "2026-11-26T15:49:11-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -213,22 +183,7 @@
     "external_id": "greenhouse::4468036",
     "description_snippet": "",
     "posted_at": "2026-08-05T18:23:33-04:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "remoteok",
-    "company": "CDW",
-    "title": "Onboarding Engineer - MEXICO",
-    "location": "North America",
-    "team": "",
-    "categories": [
-      "devops"
-    ],
-    "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-    "external_id": "remoteok::1139277",
-    "description_snippet": "At CDW, we make it happen, together. Trust, connection, and commitment are at the heart of how we work together to deliver for our customers. Itâs why weâre coworkers, not just employees. Coworkers who genuinely believe in supporting our customers and one another. We collectively forge our path ",
-    "posted_at": "2026-12-19T10:20:08+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -243,7 +198,7 @@
     "external_id": "jobicy::170813",
     "description_snippet": "Chainguard is the trusted source for open source. By delivering hardened, secure, and production-ready builds of all the open source software engineers and AI agents rely on, Chainguard helps organizations build faster, stay compliant, and eliminate risk. Our customers include Fortune 500 enterprise",
     "posted_at": "2026-12-23T09:22:54+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -256,7 +211,7 @@
     "external_id": "greenhouse::8317751",
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -269,7 +224,7 @@
     "external_id": "greenhouse::8018536",
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -282,7 +237,7 @@
     "external_id": "greenhouse::8158016",
     "description_snippet": "",
     "posted_at": "2026-12-08T17:13:43-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -295,7 +250,7 @@
     "external_id": "greenhouse::8256332",
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -308,7 +263,7 @@
     "external_id": "greenhouse::7629805",
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -321,7 +276,7 @@
     "external_id": "greenhouse::8406944",
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -334,7 +289,7 @@
     "external_id": "greenhouse::8494821",
     "description_snippet": "",
     "posted_at": "2026-12-21T13:27:11-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -347,7 +302,7 @@
     "external_id": "greenhouse::8324908",
     "description_snippet": "",
     "posted_at": "2026-12-04T14:24:15-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -360,22 +315,22 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/coder-technologies-inc-senior-platform-engineer",
     "description_snippet": "Headquarters: United States As a Senior Platform Engineer at Coder, you will own the infrastructure Coder's own engineers build on every day. Our internal environments run the same deployment path we publish for customers, so when something does not hold up at our scale, we find it before a customer",
     "posted_at": "Fri, 27 Nov 2026 18:40:41 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
     "company": "CrowdStrike",
-    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "title": "Security Advisor II, Falcon Complete (Remote)",
     "location": "US Only",
     "team": "",
     "categories": [
       "devops"
     ],
-    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-    "external_id": "remoteok::1139276",
+    "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
+    "external_id": "remoteok::1139504",
     "description_snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
-    "posted_at": "2026-12-19T10:00:07+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "posted_at": "2026-12-24T05:20:21+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -390,7 +345,22 @@
     "external_id": "remoteok::1139400",
     "description_snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
     "posted_at": "2026-12-22T04:00:09+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "CrowdStrike",
+    "title": "Sr. Intel Public Relations Specialist (Remote)",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502",
+    "external_id": "remoteok::1139502",
+    "description_snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
+    "posted_at": "2026-12-24T04:40:22+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -405,7 +375,7 @@
     "external_id": "jobicy::170297",
     "description_snippet": "Discord has a highly engaged community of millions of daily active users who use the platform for many different reasons, but there’s one thing that nearly everyone does: play video games. Discord plays a uniquely important role in the future of gaming, and we are focused on making it easier and mor",
     "posted_at": "2026-12-21T10:49:47+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -418,7 +388,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-atlassian-cloud-engineer-confluence-ai-enablement",
     "description_snippet": "Headquarters: Remote - US: Select locations Role Description Dropbox is looking for a Senior Atlassian Cloud Engineer to help shape the future of enterprise knowledge and collaboration. As part of our Corporate IT Productivity &amp; Collaboration organization, you'll take a leading role in evolving ",
     "posted_at": "Sun, 13 Dec 2026 18:31:50 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -431,7 +401,7 @@
     "external_id": "greenhouse::8301490",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -444,7 +414,7 @@
     "external_id": "greenhouse::8301489",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -457,7 +427,7 @@
     "external_id": "greenhouse::8328520",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -470,7 +440,7 @@
     "external_id": "greenhouse::8328530",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -483,7 +453,7 @@
     "external_id": "greenhouse::8328519",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -496,7 +466,7 @@
     "external_id": "greenhouse::8328529",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -509,7 +479,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-client-platform-engineer-endpoint-platform-automation",
     "description_snippet": "Headquarters: Remote - Canada: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will lead the migration to FleetDM and build the shared platform capabilities that support dependable endpoint operations. You will combine hands-on engineering with te",
     "posted_at": "Mon, 07 Dec 2026 06:02:53 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -522,7 +492,7 @@
     "external_id": "greenhouse::8356939",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -535,7 +505,7 @@
     "external_id": "greenhouse::8356941",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -548,7 +518,7 @@
     "external_id": "greenhouse::8356942",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -561,7 +531,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/dropbox-senior-corporate-enterprise-platform-engineer-windows",
     "description_snippet": "Headquarters: Remote - US: Select locations Role Description As a Senior Client Platform Engineer on CorpFleet Engineering, you will own and improve Dropbox’s Windows endpoint platform. You will bring deep Windows and Intune expertise, make patching and application delivery more reliable, and build ",
     "posted_at": "Mon, 07 Dec 2026 18:34:21 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -574,7 +544,7 @@
     "external_id": "greenhouse::8280094",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -587,7 +557,22 @@
     "external_id": "greenhouse::8280093",
     "description_snippet": "",
     "posted_at": "2026-12-18T10:24:06-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "eBay",
+    "title": "Senior Linux Security Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484",
+    "external_id": "remoteok::1139484",
+    "description_snippet": "At eBay, we're more than a global ecommerce leader â weâre changing the way the world shops and sells. Our platform empowers millions of buyers and sellers in more than 190 markets around the world. Weâre committed to pushing boundaries and leaving our mark as we reinvent the future of ecommer",
+    "posted_at": "2026-12-23T21:20:21+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -600,7 +585,7 @@
     "external_id": "greenhouse::8486320",
     "description_snippet": "",
     "posted_at": "2026-12-21T15:16:29-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -613,7 +598,7 @@
     "external_id": "greenhouse::8412060",
     "description_snippet": "",
     "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -626,7 +611,7 @@
     "external_id": "greenhouse::8166580",
     "description_snippet": "",
     "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -639,46 +624,7 @@
     "external_id": "greenhouse::8412096",
     "description_snippet": "",
     "posted_at": "2026-12-22T12:43:31-05:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "location": "",
-    "team": "",
-    "categories": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131",
-    "external_id": "greenhouse::8232131",
-    "description_snippet": "",
-    "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "location": "",
-    "team": "",
-    "categories": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
-    "external_id": "greenhouse::8232033",
-    "description_snippet": "",
-    "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "elastic",
-    "title": "Site Reliability Engineer - Platform Reliability",
-    "location": "",
-    "team": "",
-    "categories": [],
-    "url": "https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032",
-    "external_id": "greenhouse::8232032",
-    "description_snippet": "",
-    "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -691,7 +637,46 @@
     "external_id": "greenhouse::8176967",
     "description_snippet": "",
     "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032",
+    "external_id": "greenhouse::8232032",
+    "description_snippet": "",
+    "posted_at": "2026-12-08T14:44:03-05:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131",
+    "external_id": "greenhouse::8232131",
+    "description_snippet": "",
+    "posted_at": "2026-12-08T14:44:03-05:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "greenhouse",
+    "company": "elastic",
+    "title": "Site Reliability Engineer - Platform Reliability",
+    "location": "",
+    "team": "",
+    "categories": [],
+    "url": "https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033",
+    "external_id": "greenhouse::8232033",
+    "description_snippet": "",
+    "posted_at": "2026-12-08T14:44:03-05:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -704,7 +689,7 @@
     "external_id": "greenhouse::8232037",
     "description_snippet": "",
     "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -717,20 +702,7 @@
     "external_id": "greenhouse::8232039",
     "description_snippet": "",
     "posted_at": "2026-12-08T14:44:03-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "greenhouse",
-    "company": "fastly",
-    "title": "Global AV Events and Production Engineer",
-    "location": "",
-    "team": "",
-    "categories": [],
-    "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8301586",
-    "external_id": "greenhouse::8301586",
-    "description_snippet": "",
-    "posted_at": "2026-12-22T19:36:27-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -743,7 +715,7 @@
     "external_id": "greenhouse::8471893",
     "description_snippet": "",
     "posted_at": "2026-12-22T21:39:23-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -756,7 +728,7 @@
     "external_id": "greenhouse::8461754",
     "description_snippet": "",
     "posted_at": "2026-12-22T21:39:10-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -771,7 +743,7 @@
     "external_id": "jobicy::153466",
     "description_snippet": "Join us in bringing joy to customer experience. Five9 is a leading provider of cloud contact center software, bringing the power of cloud innovation to customers worldwide. Living our values everyday results in our team-first culture and enables us to innovate, grow, and thrive while enjoying the jo",
     "posted_at": "2026-12-19T02:46:58+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -783,8 +755,8 @@
     "url": "https://www.fivetran.com/careers/job?gh_jid=8044038003",
     "external_id": "greenhouse::8044038003",
     "description_snippet": "",
-    "posted_at": "2026-12-22T04:28:54-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "posted_at": "2026-12-23T17:54:05-05:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -797,7 +769,7 @@
     "external_id": "greenhouse::8974523002",
     "description_snippet": "",
     "posted_at": "2026-12-22T13:13:00-05:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -810,7 +782,7 @@
     "external_id": "greenhouse::8689243002",
     "description_snippet": "",
     "posted_at": "2026-12-22T11:46:29-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -823,7 +795,7 @@
     "external_id": "greenhouse::8687958002",
     "description_snippet": "",
     "posted_at": "2026-12-22T11:46:29-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -836,7 +808,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/jibble-group-site-reliability-engineer-devops",
     "description_snippet": "Headquarters: Worldwide Our Mission To help businesses save time and money, and unleash their human potential. Our vision is to power and empower millions of businesses with our software. About Jibble Group We’re a scale-up in the Workforce Management space that has fully embraced remote work since ",
     "posted_at": "Sat, 05 Dec 2026 15:20:04 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -849,7 +821,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea",
     "description_snippet": "Headquarters: County Cork, Ireland; Remote, Ireland Description Keeper Security is hiring an experienced Senior DevOps Engineer to join our Engineering team and help build, automate and operate the cloud infrastructure that supports Keeper’s global cybersecurity platform. Qualified candidates must p",
     "posted_at": "Sun, 06 Dec 2026 06:04:53 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -864,22 +836,7 @@
     "external_id": "jobicy::155629",
     "description_snippet": "Are you ready to unlock intelligence? If you don’t think you meet all of the criteria below but are still interested in the job, please apply. Nobody checks every box - we’re looking for candidates that are particularly strong in a few areas, and have some interest and capabilities in others. Senior",
     "posted_at": "2026-12-19T02:47:25+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "Later",
-    "title": "Senior Data Platform Engineer",
-    "location": "Canada,  USA",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/170790-senior-data-platform-engineer-3",
-    "external_id": "jobicy::170790",
-    "description_snippet": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible investm",
-    "posted_at": "2026-12-23T09:20:49+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -894,7 +851,7 @@
     "external_id": "jobicy::170723",
     "description_snippet": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver re",
     "posted_at": "2026-12-23T03:04:55+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "lever",
@@ -909,7 +866,7 @@
     "external_id": "lever::1b702919-4d0b-4085-baec-8947f9b7e4ee",
     "description_snippet": "Metabase is the easiest way for people to get insights from their data, from tiny startups who get up and running quickly to major corporations with tens of thousands of users. That's why people love us. We bring data tools with the elegance and simplicity of consumer products to the crufty world of",
     "posted_at": "1589224005614",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -924,7 +881,7 @@
     "external_id": "remoteok::1139381",
     "description_snippet": "Mind Computing is seeking a fulltime, 100% remote AWS Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have hands on experience designing, developing, and implementing scalable, secure, and high-performance cloud-based applications using Amazon We",
     "posted_at": "2026-12-21T22:20:07+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -939,7 +896,7 @@
     "external_id": "remoteok::1139382",
     "description_snippet": "Mind Computing is seeking a fulltime, 100% remote DevOps Engineer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will design, implement, and manage scalable, secure, and reliable cloud infrastructure within Amazon Web Services (AWS). This role will focus on in",
     "posted_at": "2026-12-21T22:40:07+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -954,7 +911,22 @@
     "external_id": "remoteok::1139380",
     "description_snippet": "Mind Computing is seeking a fulltime, 100% remote Pega Developer to support a project with the Department of Veterans Affairs (VA). The ideal candidate will have extensive experience with Pega PRPC, Java development, business process management, and enterprise application integrations. The Pega Deve",
     "posted_at": "2026-12-21T22:00:07+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "MKS2 Technologies",
+    "title": "AI Ops Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Contract']"
+    ],
+    "url": "https://jobicy.com/jobs/171387-ai-ops-engineer",
+    "external_id": "jobicy::171387",
+    "description_snippet": "MKS2 Technologies, LLC, an award-winning high growth small business, creates innovative and customer-centric technology solutions in the areas of Cyber Security, Instructional Design and Training, Software Engineering and IT Support Services to improve the security and well-being of our clients. Our",
+    "posted_at": "2026-12-25T04:13:13+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -967,7 +939,7 @@
     "external_id": "greenhouse::8071475",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -980,7 +952,7 @@
     "external_id": "greenhouse::8366599",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -993,7 +965,7 @@
     "external_id": "greenhouse::8278897",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1006,7 +978,7 @@
     "external_id": "greenhouse::7668289",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1019,7 +991,7 @@
     "external_id": "greenhouse::8274765",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1032,7 +1004,7 @@
     "external_id": "greenhouse::7727964",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1045,7 +1017,7 @@
     "external_id": "greenhouse::7821316",
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -1060,7 +1032,7 @@
     "external_id": "jobicy::170404",
     "description_snippet": "Please note that we will never request payment or bank account information at any stage of the recruitment process. As we continue to grow our teams, we urge you to be cautious of fraudulent job postings or recruitment activities that misuse our company name and information. Please protect your pers",
     "posted_at": "2026-12-22T08:04:38+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -1075,22 +1047,7 @@
     "external_id": "remoteok::1139455",
     "description_snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. A",
     "posted_at": "2026-12-23T05:20:22+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
-  },
-  {
-    "source_type": "remoteok",
-    "company": "NVIDIA",
-    "title": "Senior Cybersecurity Engineer, Incident Commander",
-    "location": "US Only",
-    "team": "",
-    "categories": [
-      "devops"
-    ],
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354",
-    "external_id": "remoteok::1139354",
-    "description_snippet": "NVIDIA is seeking a senior technical leader to command complex, high-impact security incidents across corporate, cloud, product, and AI environments. As part of the Cyber Defense &amp; Response team, you will align responders and partner teams, guide evidence-based decisions, and drive response from",
-    "posted_at": "2026-12-21T03:40:09+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -1103,7 +1060,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud",
     "description_snippet": "Headquarters: US, CA, Santa Clara NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define th",
     "posted_at": "Thu, 24 Dec 2026 17:20:21 +0000",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -1118,7 +1075,7 @@
     "external_id": "remoteok::1139457",
     "description_snippet": "NVIDIAâs impact on computer graphics, personal computer gaming, and high-performance computing has been evolving for over 25 years. Itâs a distinctive heritage of innovation thatâs motivated by great technologyâand remarkable people. Currently, weâre harnessing the boundless possibilities ",
     "posted_at": "2026-12-23T06:00:22+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1131,7 +1088,7 @@
     "external_id": "greenhouse::7617976",
     "description_snippet": "",
     "posted_at": "2026-12-17T15:19:51-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1144,7 +1101,7 @@
     "external_id": "greenhouse::8469232",
     "description_snippet": "",
     "posted_at": "2026-12-15T15:51:56-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1157,7 +1114,7 @@
     "external_id": "greenhouse::8184826",
     "description_snippet": "",
     "posted_at": "2026-12-15T15:53:32-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1170,7 +1127,7 @@
     "external_id": "greenhouse::8486261",
     "description_snippet": "",
     "posted_at": "2026-12-19T04:01:44-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1183,7 +1140,7 @@
     "external_id": "greenhouse::8268917",
     "description_snippet": "",
     "posted_at": "2026-12-11T12:37:26-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1196,7 +1153,7 @@
     "external_id": "greenhouse::8255907",
     "description_snippet": "",
     "posted_at": "2026-12-15T15:53:49-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1209,7 +1166,7 @@
     "external_id": "greenhouse::8237695",
     "description_snippet": "",
     "posted_at": "2026-12-11T12:37:26-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1222,7 +1179,7 @@
     "external_id": "greenhouse::8464073",
     "description_snippet": "",
     "posted_at": "2026-12-11T12:37:26-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1235,7 +1192,7 @@
     "external_id": "greenhouse::8359941",
     "description_snippet": "",
     "posted_at": "2026-12-15T16:54:58-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -1250,22 +1207,7 @@
     "external_id": "jobicy::156231",
     "description_snippet": "What is PerfectServe? PerfectServe is a leading provider of clinical communication and physician scheduling solutions in the health IT space. The company was founded in 1997 and has grown steadily since then, with a notable jump after several major acquisitions were announced in 2019. PerfectServe n",
     "posted_at": "2026-12-22T02:37:30+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "Prove",
-    "title": "Site Reliability Engineer, Sr. Site Reliability Engineer",
-    "location": "USA",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer",
-    "external_id": "jobicy::170222",
-    "description_snippet": "About Prove As the world moves to a mobile-first economy, businesses need to modernize how they acquire, engage with and enable consumers. Prove’s phone-centric identity tokenization and passive cryptographic authentication solutions reduce friction, enhance security and privacy across all digital c",
-    "posted_at": "2026-12-21T10:33:08+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -1278,7 +1220,33 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer",
     "description_snippet": "Headquarters: Raleigh *Telecommuting role to be performed anywhere in the U.S. Be part of a team rotation that responds to network incidents and alerts. Help design new software features and solutions with peers. What You Will Do: Assist with the upgrading of infrastructure software and the deployme",
     "posted_at": "Mon, 21 Dec 2026 12:07:41 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "Reddit",
+    "title": "Machine Learning Platform Engineer",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer",
+    "description_snippet": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+",
+    "posted_at": "Fri, 25 Dec 2026 10:40:21 +0000",
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "Reddit",
+    "title": "Senior Machine Learning Platform Engineer",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer",
+    "description_snippet": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+",
+    "posted_at": "Fri, 25 Dec 2026 10:20:21 +0000",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "greenhouse",
@@ -1291,22 +1259,7 @@
     "external_id": "greenhouse::8161018",
     "description_snippet": "",
     "posted_at": "2026-12-14T11:24:39-05:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "Rush Street Interactive",
-    "title": "Data Platform Enablement Lead",
-    "location": "Canada",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/170867-data-platform-enablement-lead",
-    "external_id": "jobicy::170867",
-    "description_snippet": "At Rush Street Interactive (NYSE: RSI), we’re reimagining play, together. Through BetRivers.com, PlaySugarHouse.com and RushBet.co, we create digital entertainment experiences that are rewarding, responsible and built with players in mind. While fun and games are our product, you’ll join a group of ",
-    "posted_at": "2026-12-23T13:06:59+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -1319,7 +1272,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1",
     "description_snippet": "Headquarters: Türkiye, Remote The salary range for this role is $5,000 - $9,500 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with seamless, interes",
     "posted_at": "Mon, 07 Dec 2026 06:04:13 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -1332,22 +1285,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer",
     "description_snippet": "Headquarters: Argentina, Remote The salary range for this role is negotiable, the range being $7000 - $12000 per month (Gross in USD)&nbsp; About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edg",
     "posted_at": "Mon, 07 Dec 2026 06:03:55 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
-  },
-  {
-    "source_type": "jobicy",
-    "company": "Softgic",
-    "title": "Atlassian Administrator 1726",
-    "location": "Anywhere",
-    "team": "DevOps & Infrastructure",
-    "categories": [
-      "['Full-Time']"
-    ],
-    "url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
-    "external_id": "jobicy::146254",
-    "description_snippet": "This is a remote position. We are seeking an experienced Atlassian Administrator to manage, optimize, and continuously improve our Atlassian Cloud ecosystem. This role will be responsible for the administration, configuration, customization, and support of Jira Software, Confluence, and Jira Service",
-    "posted_at": "2026-12-20T02:46:03+00:00",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "jobicy",
@@ -1362,7 +1300,52 @@
     "external_id": "jobicy::170426",
     "description_snippet": "Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break t",
     "posted_at": "2026-12-22T08:07:03+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Think Ahead",
+    "title": "Senior Security Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489",
+    "external_id": "remoteok::1139489",
+    "description_snippet": "AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transformation. Â AtÂ AHEAD, we prioritize creating a culture of belonging,Â where all perspective",
+    "posted_at": "2026-12-24T00:20:20+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Unisys",
+    "title": "Associate Systems Admin",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+    "external_id": "remoteok::1139481",
+    "description_snippet": "What success looks like in this role: Systems Administration Familiarity : Gain familiarity with systems administration concepts, practices, and methodologies. Standard Duties : Perform standard systems administration duties with guidance, including: Performing daily administrative tasks such as dev",
+    "posted_at": "2026-12-23T20:20:21+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Unisys",
+    "title": "IBM z/OS Systems Administrator",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
+    "external_id": "remoteok::1139482",
+    "description_snippet": "What success looks like in this role: Position Overview We are seeking an experienced Associate Principal Engineer, Systems Administration to provide senior-level technical leadership and hands-on support for enterprise IBM z/OS mainframe environments. This role is responsible for the administration",
+    "posted_at": "2026-12-23T20:40:21+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "remoteok",
@@ -1377,7 +1360,7 @@
     "external_id": "remoteok::1139430",
     "description_snippet": "What success looks like in this role: Job Summary: We are seeking a motivated Monitoring Engineer with 3 years plus of experience, including 2 years plus administering Nagios XI, to join our team. The ideal candidate works independently with minimal guidance, takes initiative to expand and improve m",
     "posted_at": "2026-12-22T21:00:21+00:00",
-    "collected_at_utc": "2026-12-24 18:18:37"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -1390,7 +1373,7 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/upstart-senior-data-platform-engineer",
     "description_snippet": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forwa",
     "posted_at": "Tue, 01 Dec 2026 06:01:51 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
     "source_type": "weworkremotely",
@@ -1403,6 +1386,36 @@
     "external_id": "wwr::https://weworkremotely.com/remote-jobs/vetsez-devsecops-engineer-configuration-and-release-management-sme-remote-opportunity",
     "description_snippet": "Headquarters: Atlanta, GA We are currently looking for a DevSecOps Engineer, Configuration and Release Management SME for a 100% remote position supporting a large federal government healthcare modernization project. This role will support the Department of Veterans Affairs (VA) Health Data Manageme",
     "posted_at": "Tue, 15 Dec 2026 20:40:07 +0000",
-    "collected_at_utc": "2026-12-23 18:39:54"
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Vultr",
+    "title": "Customer Reliability Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "programming"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500",
+    "external_id": "remoteok::1139500",
+    "description_snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 coun",
+    "posted_at": "2026-12-24T04:00:21+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "Vultr",
+    "title": "Senior Customer Reliability Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "programming"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498",
+    "external_id": "remoteok::1139498",
+    "description_snippet": "Who We Are Vultr is on a mission to make high-performance cloud infrastructure easy to use, affordable, and locally accessible for enterprises and AI innovators around the world. With 33 global cloud data center locations, Vultr is trusted by hundreds of thousands of active customers across 185 coun",
+    "posted_at": "2026-12-24T03:20:21+00:00",
+    "collected_at_utc": "2026-12-25 18:20:03"
   }
 ]

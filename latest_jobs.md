@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-24 18:19 UTC
+Generated: 2026-12-25 18:21 UTC
 
-Total new jobs: 104
+Total new jobs: 105
 
 ## greenhouse
 
@@ -142,11 +142,7 @@ Total new jobs: 104
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
   - Company: elastic
   - Location: Remote
 
@@ -154,7 +150,11 @@ Total new jobs: 104
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8176967&gh_jid=8176967)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
   - Company: elastic
   - Location: Remote
 
@@ -164,10 +164,6 @@ Total new jobs: 104
 
 - [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232039&gh_jid=8232039)
   - Company: elastic
-  - Location: Remote
-
-- [Global AV Events and Production Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8301586)
-  - Company: fastly
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://www.fastly.com/about/jobs/apply?gh_jid=8471893)
@@ -269,16 +265,6 @@ Total new jobs: 104
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Data Center Commissioning Engineer](https://jobicy.com/jobs/171127-senior-data-center-commissioning-engineer)
-  - Company: Armada
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Infrastructure Engineer](https://jobicy.com/jobs/153599-infrastructure-engineer-3)
-  - Company: Bayesian Health
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Data Platform Engineer, Digital Operations](https://jobicy.com/jobs/170991-data-platform-engineer-digital-operations)
   - Company: BETA Technologies
   - Location: USA
@@ -304,14 +290,14 @@ Total new jobs: 104
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Data Platform Engineer](https://jobicy.com/jobs/170790-senior-data-platform-engineer-3)
-  - Company: Later
-  - Location: Canada,  USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior Site Reliability Engineer II, Infrastructure (AI Native)](https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native)
   - Company: Life360
   - Location: Canada,  USA
+  - Level/Team: DevOps & Infrastructure
+
+- [AI Ops Engineer](https://jobicy.com/jobs/171387-ai-ops-engineer)
+  - Company: MKS2 Technologies
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Site Reliability Engineer](https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12)
@@ -322,21 +308,6 @@ Total new jobs: 104
 - [Senior Platform Engineer - US Remote](https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote)
   - Company: PerfectServe
   - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Site Reliability Engineer, Sr. Site Reliability Engineer](https://jobicy.com/jobs/170222-site-reliability-engineer-sr-site-reliability-engineer)
-  - Company: Prove
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Data Platform Enablement Lead](https://jobicy.com/jobs/170867-data-platform-enablement-lead)
-  - Company: Rush Street Interactive
-  - Location: Canada
-  - Level/Team: DevOps & Infrastructure
-
-- [Atlassian Administrator 1726](https://jobicy.com/jobs/146254-atlassian-administrator-1726)
-  - Company: Softgic
-  - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Forward-Deployed Engineer, Digital & AI Sovereignty](https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty)
@@ -353,16 +324,20 @@ Total new jobs: 104
 
 ## remoteok
 
-- [Onboarding Engineer - MEXICO](https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277)
-  - Company: CDW
-  - Location: North America
-
-- [Software Engineer III - AI SDLC Engineer (Remote)](https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276)
+- [Security Advisor II, Falcon Complete (Remote)](https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504)
   - Company: CrowdStrike
   - Location: US Only
 
 - [Sr. Data Scientist II, Applied AI/ML (Remote)](https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400)
   - Company: CrowdStrike
+  - Location: US Only
+
+- [Sr. Intel Public Relations Specialist (Remote)](https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502)
+  - Company: CrowdStrike
+  - Location: US Only
+
+- [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484)
+  - Company: eBay
   - Location: US Only
 
 - [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381)
@@ -381,16 +356,32 @@ Total new jobs: 104
   - Company: NVIDIA
   - Location: US Only
 
-- [Senior Cybersecurity Engineer, Incident Commander](https://remoteOK.com/remote-jobs/remote-senior-cybersecurity-engineer-incident-commander-nvidia-1139354)
-  - Company: NVIDIA
-  - Location: US Only
-
 - [System Software Integration and CI Engineer](https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457)
   - Company: NVIDIA
   - Location: US Only
 
+- [Senior Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-security-engineer-think-ahead-1139489)
+  - Company: Think Ahead
+  - Location: US Only
+
+- [Associate Systems Admin](https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481)
+  - Company: Unisys
+  - Location: US Only
+
+- [IBM z/OS Systems Administrator](https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482)
+  - Company: Unisys
+  - Location: US Only
+
 - [Monitoring Engineer](https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430)
   - Company: Unisys
+  - Location: US Only
+
+- [Customer Reliability Engineer](https://remoteOK.com/remote-jobs/remote-customer-reliability-engineer-vultr-1139500)
+  - Company: Vultr
+  - Location: US Only
+
+- [Senior Customer Reliability Engineer](https://remoteOK.com/remote-jobs/remote-senior-customer-reliability-engineer-vultr-1139498)
+  - Company: Vultr
   - Location: US Only
 
 ## weworkremotely
@@ -429,6 +420,14 @@ Total new jobs: 104
 
 - [Site Reliability Engineer](https://weworkremotely.com/remote-jobs/red-hat-site-reliability-engineer)
   - Company: Red Hat
+  - Location: Remote
+
+- [Machine Learning Platform Engineer](https://weworkremotely.com/remote-jobs/reddit-machine-learning-platform-engineer)
+  - Company: Reddit
+  - Location: Remote
+
+- [Senior Machine Learning Platform Engineer](https://weworkremotely.com/remote-jobs/reddit-senior-machine-learning-platform-engineer)
+  - Company: Reddit
   - Location: Remote
 
 - [Senior Site Reliability Engineer](https://weworkremotely.com/remote-jobs/sezzle-senior-site-reliability-engineer-1)
