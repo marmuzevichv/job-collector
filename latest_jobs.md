@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-25 18:21 UTC
+Generated: 2026-12-26 17:19 UTC
 
-Total new jobs: 105
+Total new jobs: 107
 
 ## greenhouse
 
@@ -270,6 +270,11 @@ Total new jobs: 105
   - Location: USA
   - Level/Team: Software Engineering
 
+- [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2)
+  - Company: Canonical
+  - Location: Anywhere
+  - Level/Team: DevOps & Infrastructure
+
 - [Senior Software Engineer, Developer Platform](https://jobicy.com/jobs/170813-senior-software-engineer-developer-platform)
   - Company: Chainguard
   - Location: Canada,  USA
@@ -307,6 +312,11 @@ Total new jobs: 105
 
 - [Senior Platform Engineer - US Remote](https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote)
   - Company: PerfectServe
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Machine Learning Platform Engineer](https://jobicy.com/jobs/171846-machine-learning-platform-engineer)
+  - Company: Reddit
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 

@@ -95,6 +95,21 @@
     "collected_at_utc": "2026-12-25 18:20:03"
   },
   {
+    "source_type": "jobicy",
+    "company": "Canonical",
+    "title": "Alliances Field Engineer",
+    "location": "Anywhere",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
+    "external_id": "jobicy::171838",
+    "description_snippet": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation and IoT. Our customers includ",
+    "posted_at": "2026-12-26T13:30:34+00:00",
+    "collected_at_utc": "2026-12-26 17:19:30"
+  },
+  {
     "source_type": "greenhouse",
     "company": "canonical",
     "title": "Kernel Build Automation Engineer - Ubuntu Linux",
@@ -1234,6 +1249,21 @@
     "description_snippet": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+",
     "posted_at": "Fri, 25 Dec 2026 10:40:21 +0000",
     "collected_at_utc": "2026-12-25 18:20:03"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Reddit",
+    "title": "Machine Learning Platform Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Contract']"
+    ],
+    "url": "https://jobicy.com/jobs/171846-machine-learning-platform-engineer",
+    "external_id": "jobicy::171846",
+    "description_snippet": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately",
+    "posted_at": "2026-12-26T13:31:01+00:00",
+    "collected_at_utc": "2026-12-26 17:19:30"
   },
   {
     "source_type": "weworkremotely",
