@@ -1,7 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-25 18:31 UTC
-Total jobs (24h window): 486
+Generated: 2026-12-26 17:30 UTC
+Total jobs (24h window): 520
 
 - [DevOps Engineer](https://www.adzuna.com/land/ad/6020593960?se=8uz4TJEA8hGGNMknCKZ1hw&utm_medium=api&utm_source=632a28fd&v=49B0B55A6F17D7D4DFA91C33E82F1DBF97280739)
   - Company: Jobot | Avondale, Hamilton County
@@ -1946,3 +1946,139 @@ Total jobs (24h window): 486
 - [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/land/ad/5952332006?se=tD52V5EA8hGDL8Ctc00kXQ&utm_medium=api&utm_source=632a28fd&v=5B504BF9D4BE3A6B9D962FB91652658A349F7919)
   - Company: CrowdStrike | Wake Island, Honolulu
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+
+- [DevOps Engineer, Infrastructure - Remote](https://www.adzuna.com/land/ad/5863092878?se=Ig4y91EB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=632a28fd&v=4525C91AEC78FA6D9625CA7197F88D7B84D5DFF4)
+  - Company: Origami Risk | Campbell, Santa Clara County
+  - As a DevOps Engineer, Infrastructure you will be responsible for deploying product updates, identifying production issue...
+
+- [Senior/Lead DevOps Engineer (On-Prem Infrastructure) - Remote](https://www.adzuna.com/land/ad/5863092869?se=Ig4y91EB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=632a28fd&v=ED4F56ED8AC3B873F3884F9A6CC6A9268E0D8135)
+  - Company: SoftServe | Washington, Washington, D.C.
+  - Our client builds and operates hybrid infrastructure, spanning on-premises GPU clusters and multi-cloud environments, fo...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996058107?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Frankfort, Franklin County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996054526?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Salem, Marion County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996048535?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Jackson, Hinds County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996048343?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Topeka, Shawnee County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996047238?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Des Moines, Polk County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996045375?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Cammack Village, Pulaski County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6021966049?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | Tarrytown, Travis County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Senior Control-M Platform & Scheduling Engineer](https://www.adzuna.com/land/ad/6021795456?se=fDzF-VEB8hG9T98GgRMdPQ&utm_medium=api&utm_source=632a28fd&v=C4D03C8E11CAC708CFFCA79B19F3A9F81FF3693E)
+  - Company: Stefanini Group | Capitol, Richmond
+  - Job Description Stefanini Group is hiring! Stefanini is looking for a Senior Control-M Platform & Scheduling Engineer fo...
+
+- [Global Leader, Cloud & Platform Engineering](https://www.adzuna.com/details/6021688292?utm_medium=api&utm_source=632a28fd)
+  - Company: Genpact | US
+  - Global Leader, Cloud & Platform Engineering Ready to turn bold ideas into real-world impact? At Genpact, we don’t just a...
+
+- [Senior Control-M Platform & Scheduling Engineer](https://www.adzuna.com/land/ad/6021608799?se=fDzF-VEB8hG9T98GgRMdPQ&utm_medium=api&utm_source=632a28fd&v=B108129DED6069A5452FA7D0CFCE784162548DE0)
+  - Company: Stefanini Group | Capitol, Richmond
+  - Details: Stefanini Group is hiring! Stefanini is looking for a Senior Control-M Platform & Scheduling Engineer for Remot...
+
+- [ML Platform Engineer](https://www.adzuna.com/details/6021570997?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Monroe, Middlesex County
+  - ML Platform Engineer - Remote Bright Vision Technologies is a technology consulting and software development company del...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6020835172?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | Phoenix, Maricopa County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6020835011?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | Uptown, Marion County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020830728?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Tumwater, Thurston County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6020821747?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | State House, Lancaster County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020808231?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Lansing, Ingham County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020795526?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Penbrook, Dauphin County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Senior Infrastructure Platform Engineer (Remote)](https://www.adzuna.com/land/ad/6020409438?se=cnvk-lEB8hGZYdK6z4Ms1g&utm_medium=api&utm_source=632a28fd&v=C59F1D446256B3D05C0559AED673C39F49FF456F)
+  - Company: Teaching Strategies, LLC | Denton, Denton County
+  - Job Description Job Description Description Be a Part of our Team! Join a working team that is dedicated to the mission ...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6020404129?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | Archer, Laramie County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6020404116?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | Bismarck, Burleigh County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Sr. Cloud Platform Engineer GCP - Remote](https://www.adzuna.com/details/6020404088?utm_medium=api&utm_source=632a28fd)
+  - Company: Prime Therapeutics | Providence, Providence County
+  - Home Full time R-17699 At Prime Therapeutics (Prime), we are a different kind of PBM, with a purpose beyond profits and ...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020403935?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Pierre, Hughes County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020402939?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Providence, Providence County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Remote Software Engineer – Chat Platform](https://www.adzuna.com/details/6020849771?utm_medium=api&utm_source=632a28fd)
+  - Company: Sigma Systems, Inc. | Pittsburgh, Allegheny County
+  - Senior Software Engineer – Conversational AI & Google Cloud (Remote) Location: 100% Remote – United States Employment Ty...
+
+- [Senior Cloud & Infrastructure Security Engineer](https://www.adzuna.com/details/6011277651?utm_medium=api&utm_source=632a28fd)
+  - Company: First Due | US
+  - About First Due First Due’s mission is to prevent first responder injury or death by providing fire and EMS agencies wit...
+
+- [Network Engineer](https://www.adzuna.com/details/6001168447?utm_medium=api&utm_source=632a28fd)
+  - Company: 5C Data Centers USA | US
+  - 5C DATA CENTERS Join the Future of Digital Infrastructure Are you a passionate Network Engineer looking to make a meanin...
+
+- [Senior HPC Lustre Parallel File System & Network Infrastructure Engineer - Remote - AS03](https://www.adzuna.com/land/ad/6021998646?se=8KQ3BVIB8hGHI91A7Qtd0g&utm_medium=api&utm_source=632a28fd&v=B7BD2F3FB7F650669B9FB685762BAFB1BF6155F2)
+  - Company: Compu-Vision - South | Houston, Harris County
+  - Job Description Job Description Job Title: Senior HPC Lustre Parallel File System & Network Infrastructure Engineer Loca...
+
+- [Senior Azure Stack Hub Infrastructure Engineer - Remote - GS02](https://www.adzuna.com/land/ad/6021996417?se=8KQ3BVIB8hGHI91A7Qtd0g&utm_medium=api&utm_source=632a28fd&v=DB5A0DD34DBE6A566BD7AC9D862204C8DFF2AF12)
+  - Company: Compu-Vision - Northeast | New York City, New York
+  - Job Description Job Description Job Title: Senior Azure Stack Hub Infrastructure Engineer Location: Remote – Across USA ...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6015031234?se=8KQ3BVIB8hGHI91A7Qtd0g&utm_medium=api&utm_source=632a28fd&v=C2CAC47CEC3F839FFBCEFE78BCA1669327778059)
+  - Company: Phoenix Loss control | Sedona, Yavapai County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Infrastructure Engineer](https://www.adzuna.com/details/6011304666?utm_medium=api&utm_source=632a28fd)
+  - Company: Koniag Cyber Solutions | US
+  - Infrastructure Engineer Full-Time | Remote As an Infrastructure Engineer you act on the environment. You carry out conta...
+
+- [Technical Writer](https://www.adzuna.com/details/5999727320?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | La Cienga, Santa Fe County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999727235?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Carson Mall, Carson City
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
