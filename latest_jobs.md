@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-26 17:19 UTC
+Generated: 2026-12-27 17:48 UTC
 
-Total new jobs: 107
+Total new jobs: 101
 
 ## greenhouse
 
@@ -222,11 +222,11 @@ Total new jobs: 107
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
   - Company: okta
   - Location: Remote
 
-- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8184826)
+- [Senior Site Reliability Engineer](https://www.okta.com/company/careers/job-listing/?gh_jid=8469232)
   - Company: okta
   - Location: Remote
 
@@ -275,29 +275,14 @@ Total new jobs: 107
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Software Engineer, Developer Platform](https://jobicy.com/jobs/170813-senior-software-engineer-developer-platform)
-  - Company: Chainguard
-  - Location: Canada,  USA
-  - Level/Team: DevOps & Infrastructure
-
-- [QA Automation Engineer, Oracle ERP](https://jobicy.com/jobs/170297-qa-automation-engineer-oracle-erp)
-  - Company: Discord
-  - Location: USA
-  - Level/Team: QA & Testing
-
-- [Senior DevOps Engineer - Storage Platforms](https://jobicy.com/jobs/153466-senior-devops-engineer-storage-platforms)
-  - Company: Five9
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Senior SRE, Managed Gateways](https://jobicy.com/jobs/155629-senior-sre-managed-gateways)
-  - Company: Kong Inc.
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior Site Reliability Engineer II, Infrastructure (AI Native)](https://jobicy.com/jobs/170723-senior-site-reliability-engineer-ii-infrastructure-ai-native)
   - Company: Life360
   - Location: Canada,  USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Azure Platform / DevOps Engineer](https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2)
+  - Company: Makai Labs
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [AI Ops Engineer](https://jobicy.com/jobs/171387-ai-ops-engineer)
@@ -305,13 +290,8 @@ Total new jobs: 107
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Site Reliability Engineer](https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12)
-  - Company: Monks
-  - Location: Costa Rica
-  - Level/Team: DevOps & Infrastructure
-
-- [Senior Platform Engineer - US Remote](https://jobicy.com/jobs/156231-senior-platform-engineer-us-remote)
-  - Company: PerfectServe
+- [Mechanical Design Engineer](https://jobicy.com/jobs/172083-mechanical-design-engineer)
+  - Company: Nebius
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -320,9 +300,9 @@ Total new jobs: 107
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Senior Forward-Deployed Engineer, Digital & AI Sovereignty](https://jobicy.com/jobs/170426-senior-forward-deployed-engineer-digital-ai-sovereignty)
-  - Company: Tailscale
-  - Location: Canada,  UK,  USA
+- [Sr. Site Reliability Engineer](https://jobicy.com/jobs/172131-sr-site-reliability-engineer-2)
+  - Company: Serve Robotics
+  - Location: Canada,  USA
   - Level/Team: DevOps & Infrastructure
 
 ## lever
@@ -333,6 +313,10 @@ Total new jobs: 107
   - Level/Team: Engineering
 
 ## remoteok
+
+- [Professional Services Technical Operations Engineer- Agentic AI (Remote)](https://remoteOK.com/remote-jobs/remote-professional-services-technical-operations-engineer-agentic-ai-remote-crowdstrike-1139534)
+  - Company: CrowdStrike
+  - Location: US Only
 
 - [Security Advisor II, Falcon Complete (Remote)](https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504)
   - Company: CrowdStrike
@@ -348,18 +332,6 @@ Total new jobs: 107
 
 - [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484)
   - Company: eBay
-  - Location: US Only
-
-- [AWS Developer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381)
-  - Company: Mind Computing
-  - Location: US Only
-
-- [DevOps Engineer (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382)
-  - Company: Mind Computing
-  - Location: US Only
-
-- [Pega Developer  (Remote Opportunity)](https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380)
-  - Company: Mind Computing
   - Location: US Only
 
 - [Senior Contract Lifecycle Management Administrator](https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455)
