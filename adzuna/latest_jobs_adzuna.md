@@ -1,7 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-28 22:09 UTC
-Total jobs (24h window): 468
+Generated: 2026-12-29 19:45 UTC
+Total jobs (24h window): 487
 
 - [Senior DevOps/OpenShift Engineer– Remote position for a U.S Citizen with Public Trust](https://www.adzuna.com/details/6022739025?utm_medium=api&utm_source=632a28fd)
   - Company: Calnet | US
@@ -1874,3 +1874,79 @@ Total jobs (24h window): 468
 - [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/details/5952332006?utm_medium=api&utm_source=632a28fd)
   - Company: CrowdStrike | Wake Island, Honolulu
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+
+- [DevOps Engineer, Frontend (Fully Remote)](https://www.adzuna.com/details/6024582092?utm_medium=api&utm_source=632a28fd)
+  - Company: Binance | US
+  - Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume an...
+
+- [DevOps Engineer](https://www.adzuna.com/details/6024451415?utm_medium=api&utm_source=632a28fd)
+  - Company: Apex Systems | Sacramento, Sacramento County
+  - DevOps Engineer Job: 3060862 Job Description: DevOps Engineer Location: Sacramento, California (Partial Remote) Role Ove...
+
+- [Senior DevOps / SRE Engineer](https://www.adzuna.com/details/6000600889?utm_medium=api&utm_source=632a28fd)
+  - Company: 7Th Sky technologies llc | US
+  - Senior DevOps / SRE Engineer Location: Remote (Preference for candidates near San Jose, CA) Experience: 10–15 Years Empl...
+
+- [Devops SRE Engineer](https://www.adzuna.com/details/5998963775?utm_medium=api&utm_source=632a28fd)
+  - Company: 7Th Sky technologies llc | US
+  - Senior DevOps / SRE Engineer Location: Remote (Preference for candidates near San Jose, CA) Experience: 10–15 Years Empl...
+
+- [Senior Infrastructure Platform Engineer (Remote)](https://www.adzuna.com/land/ad/6024629466?se=XrfQUsAD8hGOpeqPN_hSyg&utm_medium=api&utm_source=632a28fd&v=5F7A3F93890BF9DACC38033C49724D39BE577DE2)
+  - Company: Teaching Strategies, LLC | Denton, Denton County
+  - Job Description Job Description Description Be a Part of our Team! Join a working team that is dedicated to the mission ...
+
+- [Platform Engineer (CI/CD & Developer Productivity) - Fully Remote](https://www.adzuna.com/details/6024582117?utm_medium=api&utm_source=632a28fd)
+  - Company: Binance | US
+  - Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume an...
+
+- [Software Engineer, Platform Engineering](https://www.adzuna.com/details/6024448009?utm_medium=api&utm_source=632a28fd)
+  - Company: Prointegrate | US
+  - Job Title: Software Engineer, Platform Engineering Job Type: Full-time Location : Remote The Role You'll work across our...
+
+- [Google Gemini Enterprise & Google Cloud Platform Engineer](https://www.adzuna.com/land/ad/6024090159?se=XrfQUsAD8hGOpeqPN_hSyg&utm_medium=api&utm_source=632a28fd&v=9EB43E15F75A0FA4B87CCB005DECD5E966DC3102)
+  - Company: Chabez Tech LLC | US
+  - Role: Google Gemini Enterprise & Google Cloud Platform Engineer Location: Remote Open Positions: 2 We are looking for a ...
+
+- [Senior Google Cloud Platform Cloud Engineer](https://www.adzuna.com/land/ad/6023820978?se=XrfQUsAD8hGOpeqPN_hSyg&utm_medium=api&utm_source=632a28fd&v=B685F6F862D5A2D9F19CA95B773CAA2A7790E594)
+  - Company: York Solutions, LLC | US
+  - Senior Google Cloud Platform Cloud Engineer – Application Modernization Location: 100% Remote (US-based, CST work hours)...
+
+- [OneAutomation Platform & Migration Engineer](https://www.adzuna.com/land/ad/6023684824?se=XrfQUsAD8hGOpeqPN_hSyg&utm_medium=api&utm_source=632a28fd&v=704B5E9F7973CFFB20C8F848509C1DD6F7F4B43B)
+  - Company: Aivanta Tech Inc | US
+  - Role: One Automation Platform & Migration Engineer Position: REMOTE Responsibilities: The One Automation Platform & Migr...
+
+- [Software Automation & Platform Engineer - Remote](https://www.adzuna.com/details/6023649716?utm_medium=api&utm_source=632a28fd)
+  - Company: Maania Consultancy Services | US
+  - Job Role: Software Automation & Platform Engineer Location: Remote, Citizen Active Clearance Requirements: - Professiona...
+
+- [Google Gemini Enterprise & Google Cloud Platform Engineer](https://www.adzuna.com/land/ad/6005503391?se=IvycVcAD8hGOpeqPN_hSyg&utm_medium=api&utm_source=632a28fd&v=B9D66D71ECE66D700D9F90291A9CBD4D03948766)
+  - Company: Avinya Technologies LLC | US
+  - Hiring: Google Gemini Enterprise & Google Cloud Platform Engineer Location: Remote, USA Job Type: Contract / Long-Term O...
+
+- [Senior Azure Stack Hub Infrastructure Engineer - Remote - PJ02](https://www.adzuna.com/land/ad/6024635550?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=51DDEE7FD1B43D602FAF841603D72DBAD2ED1370)
+  - Company: Compu-Vision - Northeast | Baltimore, Baltimore County
+  - Job Description Job Description Job Title: Senior Azure Stack Hub Infrastructure Engineer Location: Remote – Across USA ...
+
+- [Senior HPC Lustre Parallel File System & Network Infrastructure Engineer - Remote - NM03](https://www.adzuna.com/land/ad/6024632703?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=17E6564BEB4826029631EB9AD1996692802B64C5)
+  - Company: Compu-Vision - South | Oklahoma City, Oklahoma County
+  - Job Description Job Description Job Title: Senior HPC Lustre Parallel File System & Network Infrastructure Engineer Loca...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6021481143?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=0D3F659AF3C0A07D832C1B3DF28467369315FD6C)
+  - Company: Phoenix Loss control | Camp Verde, Yavapai County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6021001815?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=60809933D16CEA2BDFBA5985F1F1F70AAC40E8E9)
+  - Company: Phoenix Loss control | Flagstaff, Coconino County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6017270325?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=C82D0D3F2B9A3128CF816B592E6B531EBFE11CC7)
+  - Company: Phoenix Loss Control | Weston, Saunders County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6012496050?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=835D5EA5460E63AC957F31B5949D7160C753AC5F)
+  - Company: Phoenix Loss Control | Council Bluffs, Pottawattamie County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
+
+- [Field Claims Investigator](https://www.adzuna.com/land/ad/6011808149?se=vquBV8AD8hGtC6UNAWAzHA&utm_medium=api&utm_source=632a28fd&v=A70DA2BC62A5B0370442CE41B797EA0BA35E8C18)
+  - Company: Phoenix Loss Control | Omaha, Douglas County
+  - Job Description Job Description Job Type: Contract Workplace Type: Hybrid (50% remote, 50% fieldwork) Compensation: $25/...
