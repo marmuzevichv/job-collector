@@ -66,6 +66,21 @@
   },
   {
     "source_type": "jobicy",
+    "company": "BAMKO",
+    "title": "DevOps Lead, Cloud Infrastructure",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/173079-devops-lead-cloud-infrastructure",
+    "external_id": "jobicy::173079",
+    "description_snippet": "Who is BAMKO? BAMKO is one of the top 10 largest companies in the branded merchandise space and the fastest growing of any of the top 50 companies in the $25 billion dollar industry. Over the last 5 years, BAMKO has won countless awards, including Best Places to Work &amp; Best Client Promotions. Wi",
+    "posted_at": "2026-12-29T10:27:32+00:00",
+    "collected_at_utc": "2026-12-29 19:37:45"
+  },
+  {
+    "source_type": "jobicy",
     "company": "Canonical",
     "title": "Alliances Field Engineer",
     "location": "Anywhere",
@@ -333,6 +348,21 @@
     "description_snippet": "As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasnât changed â weâre here to stop breaches, and weâve redefined modern security with the worldâs most advanced AI-native platform. We ",
     "posted_at": "2026-12-24T04:40:22+00:00",
     "collected_at_utc": "2026-12-28 21:58:48"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "Docplanner",
+    "title": "Senior Platform Engineer (100% Remote within Türkiye)",
+    "location": "Türkiye",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/169234-senior-platform-engineer-100-remote-within-turkiye",
+    "external_id": "jobicy::169234",
+    "description_snippet": "Welcome to the good side of tech You might have heard about us, but with a different name: DoktorTakvimi. It all started 12 years ago when we asked ourselves: is anyone in healthcare thinking about patients? We jumped in and we empowered patients by giving them access to leave and read reviews about",
+    "posted_at": "2026-12-29T05:40:15+00:00",
+    "collected_at_utc": "2026-12-29 19:37:45"
   },
   {
     "source_type": "weworkremotely",
@@ -915,6 +945,21 @@
     "description_snippet": "",
     "posted_at": "2026-12-22T09:28:14-05:00",
     "collected_at_utc": "2026-12-28 21:58:48"
+  },
+  {
+    "source_type": "remoteok",
+    "company": "NVIDIA",
+    "title": "Cloud Services Software Engineer",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558",
+    "external_id": "remoteok::1139558",
+    "description_snippet": "Joining NVIDIA's DGX Cloud Team means contributing to the infrastructure that powers our innovative AI research. This team focuses on optimizing efficiency and resiliency of ML workloads, as well as developing scalable AI infrastructure tools and services. Our objective is to deliver a stable, scala",
+    "posted_at": "2026-12-28T19:00:18+00:00",
+    "collected_at_utc": "2026-12-29 19:37:45"
   },
   {
     "source_type": "remoteok",

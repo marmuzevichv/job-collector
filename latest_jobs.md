@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-28 21:59 UTC
+Generated: 2026-12-29 19:38 UTC
 
-Total new jobs: 102
+Total new jobs: 105
 
 ## greenhouse
 
@@ -260,9 +260,19 @@ Total new jobs: 102
 
 ## jobicy
 
+- [DevOps Lead, Cloud Infrastructure](https://jobicy.com/jobs/173079-devops-lead-cloud-infrastructure)
+  - Company: BAMKO
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2)
   - Company: Canonical
   - Location: Anywhere
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Platform Engineer (100% Remote within Türkiye)](https://jobicy.com/jobs/169234-senior-platform-engineer-100-remote-within-turkiye)
+  - Company: Docplanner
+  - Location: Türkiye
   - Level/Team: DevOps & Infrastructure
 
 - [Telecom Engineer](https://jobicy.com/jobs/172409-telecom-engineer-3)
@@ -342,6 +352,10 @@ Total new jobs: 102
 
 - [Senior Linux Security Engineer](https://remoteOK.com/remote-jobs/remote-senior-linux-security-engineer-ebay-1139484)
   - Company: eBay
+  - Location: US Only
+
+- [Cloud Services Software Engineer](https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558)
+  - Company: NVIDIA
   - Location: US Only
 
 - [Senior Contract Lifecycle Management Administrator](https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455)
