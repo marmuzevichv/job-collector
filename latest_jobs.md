@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-29 19:38 UTC
+Generated: 2026-12-30 23:24 UTC
 
-Total new jobs: 105
+Total new jobs: 106
 
 ## greenhouse
 
@@ -82,11 +82,15 @@ Total new jobs: 105
   - Company: cloudflare
   - Location: Remote
 
+- [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://jobs.dropbox.com/listing/8301489?gh_jid=8301489)
+  - Company: dropbox
+  - Location: Remote
+
 - [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://jobs.dropbox.com/listing/8301490?gh_jid=8301490)
   - Company: dropbox
   - Location: Remote
 
-- [Senior Atlassian Cloud Engineer, Confluence & AI Enablement](https://jobs.dropbox.com/listing/8301489?gh_jid=8301489)
+- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
   - Company: dropbox
   - Location: Remote
 
@@ -99,10 +103,6 @@ Total new jobs: 105
   - Location: Remote
 
 - [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529)
-  - Company: dropbox
-  - Location: Remote
-
-- [Senior Atlassian Cloud Engineer, Jira Service Management](https://jobs.dropbox.com/listing/8328530?gh_jid=8328530)
   - Company: dropbox
   - Location: Remote
 
@@ -142,11 +142,7 @@ Total new jobs: 105
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
-  - Company: elastic
-  - Location: Remote
-
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
   - Company: elastic
   - Location: Remote
 
@@ -158,11 +154,15 @@ Total new jobs: 105
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232032&gh_jid=8232032)
   - Company: elastic
   - Location: Remote
 
-- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232037&gh_jid=8232037)
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232033&gh_jid=8232033)
+  - Company: elastic
+  - Location: Remote
+
+- [Site Reliability Engineer - Platform Reliability](https://jobs.elastic.co/jobs?gh_jid=8232131&gh_jid=8232131)
   - Company: elastic
   - Location: Remote
 
@@ -258,6 +258,10 @@ Total new jobs: 105
   - Company: rubrik
   - Location: Remote
 
+- [Anti-Abuse Automation Engineer, Trust & Safety](https://job-boards.greenhouse.io/vercel/jobs/6308512004)
+  - Company: vercel
+  - Location: Remote
+
 ## jobicy
 
 - [DevOps Lead, Cloud Infrastructure](https://jobicy.com/jobs/173079-devops-lead-cloud-infrastructure)
@@ -265,7 +269,7 @@ Total new jobs: 105
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [Alliances Field Engineer](https://jobicy.com/jobs/171838-alliances-field-engineer-2)
+- [Cloud Field Engineer](https://jobicy.com/jobs/173561-cloud-field-engineer-2)
   - Company: Canonical
   - Location: Anywhere
   - Level/Team: DevOps & Infrastructure
@@ -275,9 +279,9 @@ Total new jobs: 105
   - Location: Türkiye
   - Level/Team: DevOps & Infrastructure
 
-- [Telecom Engineer](https://jobicy.com/jobs/172409-telecom-engineer-3)
-  - Company: Five9
-  - Location: UK
+- [Senior Platform Engineer (Rails & Database)](https://jobicy.com/jobs/173241-senior-platform-engineer-rails-database)
+  - Company: Fleetio
+  - Location: USA
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Azure Platform / DevOps Engineer](https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2)
@@ -285,18 +289,8 @@ Total new jobs: 105
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
-- [AI Ops Engineer](https://jobicy.com/jobs/171387-ai-ops-engineer)
-  - Company: MKS2 Technologies
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
 - [Senior Software Engineer, Cloud Infrastructure / SRE](https://jobicy.com/jobs/172228-senior-software-engineer-cloud-infrastructure-sre)
   - Company: Oscar
-  - Location: USA
-  - Level/Team: DevOps & Infrastructure
-
-- [Machine Learning Platform Engineer](https://jobicy.com/jobs/171846-machine-learning-platform-engineer)
-  - Company: Reddit
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -306,6 +300,11 @@ Total new jobs: 105
   - Level/Team: DevOps & Infrastructure
 
 - [Senior Platform Engineer (GCP)](https://jobicy.com/jobs/172465-senior-platform-engineer-gcp)
+  - Company: Rise8
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Site Reliability Engineer](https://jobicy.com/jobs/173514-senior-site-reliability-engineer)
   - Company: Rise8
   - Location: USA
   - Level/Team: DevOps & Infrastructure
@@ -322,6 +321,11 @@ Total new jobs: 105
 
 - [Mission Integration Engineer, Platform](https://jobicy.com/jobs/172477-mission-integration-engineer-platform)
   - Company: webAI
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
+- [Senior Platform Engineer](https://jobicy.com/jobs/173273-senior-platform-engineer)
+  - Company: Wurl
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
@@ -342,10 +346,6 @@ Total new jobs: 105
   - Company: CrowdStrike
   - Location: US Only
 
-- [Sr. Data Scientist II, Applied AI/ML (Remote)](https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400)
-  - Company: CrowdStrike
-  - Location: US Only
-
 - [Sr. Intel Public Relations Specialist (Remote)](https://remoteOK.com/remote-jobs/remote-sr-intel-public-relations-specialist-remote-crowdstrike-1139502)
   - Company: CrowdStrike
   - Location: US Only
@@ -359,6 +359,10 @@ Total new jobs: 105
   - Location: US Only
 
 - [Senior Contract Lifecycle Management Administrator](https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455)
+  - Company: NVIDIA
+  - Location: US Only
+
+- [Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576)
   - Company: NVIDIA
   - Location: US Only
 
