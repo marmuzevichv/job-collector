@@ -1,8 +1,8 @@
 # New jobs
 
-Generated: 2026-12-30 23:24 UTC
+Generated: 2026-12-31 19:31 UTC
 
-Total new jobs: 106
+Total new jobs: 111
 
 ## greenhouse
 
@@ -284,6 +284,16 @@ Total new jobs: 106
   - Location: USA
   - Level/Team: DevOps & Infrastructure
 
+- [Senior Backend Engineer, Core DevOps](https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2)
+  - Company: GitLab
+  - Location: UK
+  - Level/Team: Software Engineering
+
+- [Snr. Site Reliability Engineer](https://jobicy.com/jobs/173682-snr-site-reliability-engineer)
+  - Company: KnowBe4, Inc.
+  - Location: USA
+  - Level/Team: DevOps & Infrastructure
+
 - [Senior Azure Platform / DevOps Engineer](https://jobicy.com/jobs/172195-senior-azure-platform-devops-engineer-2)
   - Company: Makai Labs
   - Location: USA
@@ -354,6 +364,10 @@ Total new jobs: 106
   - Company: eBay
   - Location: US Only
 
+- [DevOps Engineer (US Remote)](https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601)
+  - Company: Motorola Solutions
+  - Location: US Only
+
 - [Cloud Services Software Engineer](https://remoteOK.com/remote-jobs/remote-cloud-services-software-engineer-nvidia-1139558)
   - Company: NVIDIA
   - Location: US Only
@@ -418,6 +432,14 @@ Total new jobs: 106
 
 - [Senior DevOps Engineer, EMEA](https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea)
   - Company: Keeper Security
+  - Location: Remote
+
+- [Senior DevOps Engineer - Robotics Simulation](https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation)
+  - Company: NVIDIA
+  - Location: Remote
+
+- [Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda)
+  - Company: NVIDIA
   - Location: Remote
 
 - [Senior Production Engineer, Object Store - DGX Cloud](https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud)

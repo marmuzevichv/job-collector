@@ -757,6 +757,21 @@
     "collected_at_utc": "2026-12-30 23:24:16"
   },
   {
+    "source_type": "jobicy",
+    "company": "GitLab",
+    "title": "Senior Backend Engineer, Core DevOps",
+    "location": "UK",
+    "team": "Software Engineering",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2",
+    "external_id": "jobicy::173660",
+    "description_snippet": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the ",
+    "posted_at": "2026-12-31T00:55:40+00:00",
+    "collected_at_utc": "2026-12-31 19:30:47"
+  },
+  {
     "source_type": "greenhouse",
     "company": "gitlab",
     "title": "Senior Backend Engineer, Core DevOps: Artifact Central",
@@ -794,6 +809,21 @@
     "description_snippet": "Headquarters: County Cork, Ireland; Remote, Ireland Description Keeper Security is hiring an experienced Senior DevOps Engineer to join our Engineering team and help build, automate and operate the cloud infrastructure that supports Keeper’s global cybersecurity platform. Qualified candidates must p",
     "posted_at": "Sun, 06 Dec 2026 06:04:53 +0000",
     "collected_at_utc": "2026-12-30 23:24:16"
+  },
+  {
+    "source_type": "jobicy",
+    "company": "KnowBe4, Inc.",
+    "title": "Snr. Site Reliability Engineer",
+    "location": "USA",
+    "team": "DevOps & Infrastructure",
+    "categories": [
+      "['Full-Time']"
+    ],
+    "url": "https://jobicy.com/jobs/173682-snr-site-reliability-engineer",
+    "external_id": "jobicy::173682",
+    "description_snippet": "KnowBe4 empowers the modern workforce to make smarter security decisions every day. Trusted by more than 70,000 organizations worldwide, KnowBe4 is the pioneer of digital workforce security, securing both AI agents and humans. The KnowBe4 Platform provides attack simulation and training, collaborati",
+    "posted_at": "2026-12-31T01:52:23+00:00",
+    "collected_at_utc": "2026-12-31 19:30:47"
   },
   {
     "source_type": "jobicy",
@@ -918,6 +948,21 @@
   },
   {
     "source_type": "remoteok",
+    "company": "Motorola Solutions",
+    "title": "DevOps Engineer (US Remote)",
+    "location": "US Only",
+    "team": "",
+    "categories": [
+      "devops"
+    ],
+    "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+    "external_id": "remoteok::1139601",
+    "description_snippet": "Company Overview At Motorola Solutions, we believe that everything starts with our people. Weâre a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster",
+    "posted_at": "2026-12-30T17:00:04+00:00",
+    "collected_at_utc": "2026-12-31 19:30:47"
+  },
+  {
+    "source_type": "remoteok",
     "company": "NVIDIA",
     "title": "Cloud Services Software Engineer",
     "location": "US Only",
@@ -945,6 +990,32 @@
     "description_snippet": "NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. Itâs a unique legacy of innovation thatâs fueled by great technologyâand amazing people. Today, weâre tapping into the unlimited potential of AI to define the next era of computing. A",
     "posted_at": "2026-12-23T05:20:22+00:00",
     "collected_at_utc": "2026-12-30 23:24:16"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "NVIDIA",
+    "title": "Senior DevOps Engineer - Robotics Simulation",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+    "description_snippet": "Headquarters: Canada, Toronto We are looking for a Senior DevOps Engineer to build and scale the continuous integration, testing, and release infrastructure for NVIDIA Isaac Sim! NVIDIA Isaac Sim is a cutting-edge robotics simulation platform that empowers researchers and engineers to accelerate the",
+    "posted_at": "Thu, 31 Dec 2026 15:15:03 +0000",
+    "collected_at_utc": "2026-12-31 19:30:47"
+  },
+  {
+    "source_type": "weworkremotely",
+    "company": "NVIDIA",
+    "title": "Senior Infrastructure Engineer, Kubernetes Platform – EDA",
+    "location": "Remote",
+    "team": "",
+    "categories": [],
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda",
+    "external_id": "wwr::https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda",
+    "description_snippet": "Headquarters: US, CA, Remote NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It's a unique legacy of innovation fueled by great technology—and outstanding people. The GPU, our invention, serves as the visual cortex of modern computers and ",
+    "posted_at": "Thu, 31 Dec 2026 15:00:04 +0000",
+    "collected_at_utc": "2026-12-31 19:30:47"
   },
   {
     "source_type": "weworkremotely",

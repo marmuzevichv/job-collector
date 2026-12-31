@@ -634,5 +634,35 @@
     "title": "Site Reliability / Gitops Engineer",
     "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
     "first_seen_utc": "2026-12-30 23:24:16"
+  },
+  "remoteok::1139601": {
+    "company": "Motorola Solutions",
+    "title": "DevOps Engineer (US Remote)",
+    "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-us-remote-motorola-solutions-1139601",
+    "first_seen_utc": "2026-12-31 19:30:47"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation": {
+    "company": "NVIDIA",
+    "title": "Senior DevOps Engineer - Robotics Simulation",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation",
+    "first_seen_utc": "2026-12-31 19:30:47"
+  },
+  "wwr::https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda": {
+    "company": "NVIDIA",
+    "title": "Senior Infrastructure Engineer, Kubernetes Platform – EDA",
+    "url": "https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda",
+    "first_seen_utc": "2026-12-31 19:30:47"
+  },
+  "jobicy::173660": {
+    "company": "GitLab",
+    "title": "Senior Backend Engineer, Core DevOps",
+    "url": "https://jobicy.com/jobs/173660-senior-backend-engineer-core-devops-2",
+    "first_seen_utc": "2026-12-31 19:30:47"
+  },
+  "jobicy::173682": {
+    "company": "KnowBe4, Inc.",
+    "title": "Snr. Site Reliability Engineer",
+    "url": "https://jobicy.com/jobs/173682-snr-site-reliability-engineer",
+    "first_seen_utc": "2026-12-31 19:30:47"
   }
 }
