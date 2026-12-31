@@ -1,7 +1,7 @@
 # Jobs via Adzuna API
 
-Generated: 2026-12-30 23:24 UTC
-Total jobs (24h window): 467
+Generated: 2026-12-31 19:39 UTC
+Total jobs (24h window): 532
 
 - [Senior DevOps Platform Engineer](https://www.adzuna.com/land/ad/6025779162?se=CCgSIqgE8hGxC-n2hocXaQ&utm_medium=api&utm_source=632a28fd&v=5B5CB5502E7D3A3FAF3751E929D9A3C8C1D1A432)
   - Company: GLOBAL IT CON LLC | US
@@ -1870,3 +1870,263 @@ Total jobs (24h window): 467
 - [Sr. Platform Engineer - Kubernetes (Remote)](https://www.adzuna.com/details/5952332006?utm_medium=api&utm_source=632a28fd)
   - Company: CrowdStrike | Wake Island, Honolulu
   - USA - Remote Full time R29970 As a global leader in cybersecurity, CrowdStrike protects the people, processes and techno...
+
+- [DevOps Engineer (US Remote)](https://www.adzuna.com/details/6026573536?utm_medium=api&utm_source=632a28fd)
+  - Company: Motorola Solutions | US
+  - Company Overview At Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit com...
+
+- [Senior DevOps Engineer (Remote)](https://www.adzuna.com/details/6025629854?utm_medium=api&utm_source=632a28fd)
+  - Company: Koniag Government Services | Chantilly, Fairfax County
+  - Applications for this position will be accepted through January 29, 2027 Koniag IT Solutions, a Koniag Government Servic...
+
+- [Kubernetes Engineer](https://www.adzuna.com/details/5782612352?utm_medium=api&utm_source=632a28fd)
+  - Company: SOS International LLC | Pico Heights, Los Angeles County
+  - Remote, Remote, USA Full-time Clearance Requirement: None Compensation: USD 79451 - USD 165013 - yearly Company Descript...
+
+- [Kubernetes Engineer](https://www.adzuna.com/details/5782612221?utm_medium=api&utm_source=632a28fd)
+  - Company: SOS International LLC | Village of Los Ranchos, Bernalillo County
+  - Remote, Remote, USA Full-time Clearance Requirement: None Compensation: USD 79451 - USD 165013 - yearly Company Descript...
+
+- [Linu DevOps Engineer - REMOTE](https://www.adzuna.com/details/5781055163?utm_medium=api&utm_source=632a28fd)
+  - Company: Dunhill Professional Search of Wilmington, Inc. | Franconia, Fairfax County
+  -  Must have an ACTIVE SECRET Clearance The DevOps Engineer / Linux Administrator supports and enhances enterprise Linux e...
+
+- [Senior DevOps Engineer, Windows-On Prem - Remote](https://www.adzuna.com/details/5746230443?utm_medium=api&utm_source=632a28fd)
+  - Company: UnitedHealth Group | La Crosse, La Crosse County
+  - Requisition number: 2367188 Job category: Technology Opportunities with Logistics Health Incorporated (LHI), part of the...
+
+- [Dev ops engineer](https://www.adzuna.com/details/5731238821?utm_medium=api&utm_source=632a28fd)
+  - Company: Rulai | Campbell, Santa Clara County
+  - Devops Engineer at Rul.ai (Remote OK) Campbell, Silicon Valley, San Francisco Bay Area · Full Time Named by Bloomberg as...
+
+- [Senior DevOps Engineer (REMOTE)](https://www.adzuna.com/details/5727946836?utm_medium=api&utm_source=632a28fd)
+  - Company: Ascension Federal Services | Springfield, Fairfax County
+  - Senior DevOps Engineer (Remote) Location: Springfield, VA, 20598 Clearance: Top Secret Job Description The Senior DevOps...
+
+- [Senior DevOps Engineer (Remote)](https://www.adzuna.com/details/5727755748?utm_medium=api&utm_source=632a28fd)
+  - Company: NTENT | US
+  - THIS IS A 100% REMOTE ROLE WITHIN THE UNITED STATES. AT THIS TIME WE ARE NOT SPONSORING H1B CANDIDATES. We are looking f...
+
+- [DevOps Engineer- Contour Cloud](https://www.adzuna.com/details/5719682635?utm_medium=api&utm_source=632a28fd)
+  - Company: Contour Data Solutions | Magna, Salt Lake County
+  - Company: Contour Data Solutions, LLC Role: DevOps Engineer – Contour Cloud Location: Remote / Hybrid (US‑based preferred...
+
+- [Big Data Systems Engineer - Cloud (DevOps)](https://www.adzuna.com/details/5330717253?utm_medium=api&utm_source=632a28fd)
+  - Company: Hired Recruiters | San Francisco, California
+  - JOB DESCRIPTION We’re looking for a Big Data Systems Engineer - Cloud (DevOps). We offer: remote work with a globally di...
+
+- [Lead DevOps Engineer (Remote)](https://www.adzuna.com/details/4805404553?utm_medium=api&utm_source=632a28fd)
+  - Company: Prominent Edge | US
+  - Job Description We are looking for a Lead DevOps engineer to join our team at Prominent Edge. We are a small, stable, gr...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996058107?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Frankfort, Franklin County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996054526?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Salem, Marion County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996048535?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Jackson, Hinds County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996048343?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Topeka, Shawnee County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996047238?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Des Moines, Polk County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996045375?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Cammack Village, Pulaski County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996040908?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Charleston, Kanawha County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996039929?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Carson Mall, Carson City
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996035393?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | Bonnie, Utah County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996028873?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | State House, Lancaster County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [Lead Site Reliability Engineer - Gen AI Team - Remote](https://www.adzuna.com/details/5996028569?utm_medium=api&utm_source=632a28fd)
+  - Company: SitusAMC | La Cienga, Santa Fe County
+  - Remote Remote Full time JR03283 SitusAMC is where the best and most passionate people come to transform our client's bus...
+
+- [AI Platform Engineer](https://www.adzuna.com/details/6026287254?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Nampa, Canyon County
+  - AI Platform Engineer Bright Vision Technologies is a technology consulting and software development company delivering t...
+
+- [Databricks Platform Engineer](https://www.adzuna.com/details/6020735992?utm_medium=api&utm_source=632a28fd)
+  - Company: Archarithms | Huntsville, Madison County
+  - WE ARE ARCARITHM , and we are changing the world! If you are ready to grow your career and change the world with us, the...
+
+- [Data Platform & Integration Engineer (Contract)](https://www.adzuna.com/details/6020646153?utm_medium=api&utm_source=632a28fd)
+  - Company: Impiricus | US
+  - Job Title: Data Platform & Integration Engineer (Contract) Location: Remote, USA Emplo Status: temporary, contract NOTIC...
+
+- [Senior Software Engineer - Content Platform - REMOTE](https://www.adzuna.com/details/6020530730?utm_medium=api&utm_source=632a28fd)
+  - Company: Cognizant | Montpelier, Washington County
+  - Senior Software Engineer - Content Platform GraphQL | Java/Spring Boot | TypeScript/Node.js | AI-Assisted Development Ab...
+
+- [Backend Software Engineer - Python, JavaScript & DynamoDB](https://www.adzuna.com/details/6005809731?utm_medium=api&utm_source=632a28fd)
+  - Company: Signature Consultants | US
+  - Python / Node.js Developer - AWS & DynamoDB // Backend Software Engineer - Python, JavaScript & DynamoDB // Software Eng...
+
+- [Google Cloud Platform Engineer](https://www.adzuna.com/details/5997224806?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Highland Park, Dallas
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Cloud Landing Zone Engineer](https://www.adzuna.com/details/5997014053?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Omaha, Douglas County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Google Cloud Platform Engineer](https://www.adzuna.com/details/5994903831?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | San Antonio, Bexar County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Cloud Landing Zone Engineer](https://www.adzuna.com/details/5994903817?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Omaha, Douglas County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Cloud Data Engineer](https://www.adzuna.com/land/ad/5992168155?se=GMRH61EF8hGRdehcR2n-aA&utm_medium=api&utm_source=632a28fd&v=128F3DAD14F5B6EFC109A74178DF999176445A43)
+  - Company: Stefanini Group | Capitol, Richmond
+  - Details: Stefanini Group is hiring! Stefanini is looking for a Cloud Data Engineer for Remote. For quick Apply, please r...
+
+- [Cloud Test Engineer (Remote East Coast)](https://www.adzuna.com/details/5991126704?utm_medium=api&utm_source=632a28fd)
+  - Company: Avive | US
+  - About Avive: Avive Solutions, Inc. ( https://avive.life ) is a growth stage Automated External Defibrillator (AED) compa...
+
+- [Infrastructure Cloud Engineer (Local Remote) - NJ or CT](https://www.adzuna.com/details/5990973217?utm_medium=api&utm_source=632a28fd)
+  - Company: Arch Capital Group | Farmington, Hartford County
+  - With a company culture rooted in collaboration, expertise and innovation, we aim to promote progress and inspire our cli...
+
+- [Computer System Security Analyst (remote) (Computer Sys Security Anlyst 3) 31098](https://www.adzuna.com/details/5989541616?utm_medium=api&utm_source=632a28fd)
+  - Company: Huntington Ingalls Industries | Fairfax, Fairfax County
+  - Requisition Number: 31098 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: ...
+
+- [Cloud Engineer](https://www.adzuna.com/details/5989019100?utm_medium=api&utm_source=632a28fd)
+  - Company: Oliver James Associates | Washington, D.C., US
+  - Cloud Engineer - (Remote Working, C2C or W2) Overview: Join one of the leading Health Insurance organizations in the US,...
+
+- [Cloud Engineer (Remote) (Cloud Engineer 2) 31303](https://www.adzuna.com/details/5987810473?utm_medium=api&utm_source=632a28fd)
+  - Company: Huntington Ingalls Industries | Fairfax, Fairfax County
+  - Requisition Number: 31303 Required Travel: 0 - 10% Employment Type: Full Time/Salaried/Exempt Anticipated Salary Range: ...
+
+- [SAP UI5/CAP Developer — EU Remote](https://www.adzuna.com/details/5987603280?utm_medium=api&utm_source=632a28fd)
+  - Company: IRIUM Portugal | US
+  - At IRIUM, we want you to always chase your dreams! Here, prepare yourself to conquer your goals while enjoying the journ...
+
+- [Network Security Engineer](https://www.adzuna.com/details/5985842479?utm_medium=api&utm_source=632a28fd)
+  - Company: EXOS | Highland Park, Dallas
+  - Job Description Position Overview : Our Client is seeking a Senior Network Security Engineer to design, implement, and o...
+
+- [Global Leader, Cloud & Platform Engineering](https://www.adzuna.com/details/5985801696?utm_medium=api&utm_source=632a28fd)
+  - Company: Genpact | US
+  - Global Leader, Cloud & Platform Engineering Ready to turn bold ideas into real-world impact? At Genpact, we don’t just a...
+
+- [VMware Cloud Engineer](https://www.adzuna.com/details/5985790200?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Bratenahl, Cuyahoga County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Cloud Database Administrator (DBA)/ETL Engineer](https://www.adzuna.com/details/5985077380?utm_medium=api&utm_source=632a28fd)
+  - Company: CLOUDSCOUTS SOFTWARE SOLUTIONS LLC | Frisco, Collin County
+  - Cloud Data Engineer 100% Remote Contract: Goes until 6/30 anticipated to renew each fiscal year Hours : 37.5hrs a week (...
+
+- [VMware Cloud Engineer](https://www.adzuna.com/details/5983532776?utm_medium=api&utm_source=632a28fd)
+  - Company: Bright Vision Technologies | Cleveland, Cuyahoga County
+  - About Bright Vision Technologies Bright Vision Technologies is a technology consulting and software development company ...
+
+- [Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/details/5981703546?utm_medium=api&utm_source=632a28fd)
+  - Company: CrowdStrike | US
+  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
+
+- [Lead Network Engineer, Cloud](https://www.adzuna.com/details/5981042528?utm_medium=api&utm_source=632a28fd)
+  - Company: Genworth Financial | Richmond, Richmond County
+  - At Genworth, we empower families to navigate the aging journey with confidence. We are compassionate, experienced allies...
+
+- [Network Development Engineer, IT Cloud & Infrastructure (Remote)](https://www.adzuna.com/details/5980343349?utm_medium=api&utm_source=632a28fd)
+  - Company: CrowdStrike | US
+  - As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organ...
+
+- [Senior Cloud Security Engineer (Remote US)](https://www.adzuna.com/details/5978091992?utm_medium=api&utm_source=632a28fd)
+  - Company: Smile Digital Health | US
+  - Working for a company like Smile Digital Health means supporting our mandate for BetterGlobalHealth . We strive towards ...
+
+- [Senior Cloud Engineer](https://www.adzuna.com/details/5978018383?utm_medium=api&utm_source=632a28fd)
+  - Company: C&F | Loveland, Larimer County
+  - C&F is a technology services company providing innovative solutions in Data Management, Big Data, Advanced Analytics and...
+
+- [GRC Cloud Engineer (Remote)](https://www.adzuna.com/details/5977316473?utm_medium=api&utm_source=632a28fd)
+  - Company: A.C. Coy | Dallas, Texas
+  - PLEASE NOTE: No corp-to-corp candidates will be accepted. Tier One Technologies is looking for a GRC Cloud Engineer for ...
+
+- [Data Center Engineer](https://www.adzuna.com/details/6026564348?utm_medium=api&utm_source=632a28fd)
+  - Company: TEKsystems | Itasca, DuPage County
+  - Job Description We are seeking an experienced, hands-on Data Center Lead / Engineer to support ongoing infrastructure bu...
+
+- [Senior Systems & Infrastructure Engineer](https://www.adzuna.com/details/6026555873?utm_medium=api&utm_source=632a28fd)
+  - Company: ManpowerGroup | Nashville, Davidson County
+  - Our client is seeking a Senior Systems & Infrastructure Engineer to join their team. As a Senior Systems & Infrastructur...
+
+- [SCADA Engineer II - Critical Infrastructure](https://www.adzuna.com/details/6026094169?utm_medium=api&utm_source=632a28fd)
+  - Company: SmartTech Contracting LLC | Atlanta, Fulton County
+  - Smart Tech Contracting delivers turnkey BAS & EPMS solutions for mission-critical colocation and hyperscale data centers...
+
+- [SCADA Engineer III - Critical Infrastructure](https://www.adzuna.com/details/6026094054?utm_medium=api&utm_source=632a28fd)
+  - Company: SmartTech Contracting LLC | Highland Park, Dallas
+  - Smart Tech Contracting delivers turnkey BAS & EPMS solutions for mission-critical colocation and hyperscale data centers...
+
+- [SCADA Engineer III - Critical Infrastructure](https://www.adzuna.com/details/6026094104?utm_medium=api&utm_source=632a28fd)
+  - Company: SmartTech Contracting LLC | Atlanta, Fulton County
+  - Smart Tech Contracting delivers turnkey BAS & EPMS solutions for mission-critical colocation and hyperscale data centers...
+
+- [SCADA Engineer II - Critical Infrastructure](https://www.adzuna.com/details/6026094064?utm_medium=api&utm_source=632a28fd)
+  - Company: SmartTech Contracting LLC | Highland Park, Dallas
+  - Smart Tech Contracting delivers turnkey BAS & EPMS solutions for mission-critical colocation and hyperscale data centers...
+
+- [Senior Data Center Technician](https://www.adzuna.com/details/6024596399?utm_medium=api&utm_source=632a28fd)
+  - Company: Robert Half | Tarrytown, Travis County
+  - Description Senior Data Center Technician Austin, TX | Fully Onsite | Contract-to-Hire We are seeking an experienced Sen...
+
+- [Senior Critical Infrastructure Engineer](https://www.adzuna.com/details/6020355889?utm_medium=api&utm_source=632a28fd)
+  - Company: AIT Global inc. | US
+  - Job Title: Senior Critical Infrastructure Engineer Location: Remote Key Responsibilities: Active Directory: Lead enginee...
+
+- [Senior IBM Mainframe Hardware & Infrastructure Engineer (z16/z17)](https://www.adzuna.com/details/6019316860?utm_medium=api&utm_source=632a28fd)
+  - Company: Maintec Technologies | US
+  - Senior IBM Mainframe Hardware & Infrastructure Engineer (z16/z17) Remote Long Term Specifically, this is Mainframe Engin...
+
+- [Technical Writer](https://www.adzuna.com/details/5999726481?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Chisolm, Montgomery County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999726141?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | State House, Lancaster County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999722666?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Des Moines, Polk County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999717727?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Cammack Village, Pulaski County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999714618?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Washington, D.C., US
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
+
+- [Technical Writer](https://www.adzuna.com/details/5999713854?utm_medium=api&utm_source=632a28fd)
+  - Company: GovCIO | Boise, Ada County
+  - United States Secret Fully remote IT Infrastructure & Network Engineering & Operations Overview GovCIO is currently hiri...
